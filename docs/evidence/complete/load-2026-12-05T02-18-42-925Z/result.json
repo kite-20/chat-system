@@ -1,0 +1,299 @@
+{
+  "status": "FAIL",
+  "startedWith": 20,
+  "activeConnectionsAtEnd": 20,
+  "connectionsByGateway": [
+    9,
+    11
+  ],
+  "senderCount": 10,
+  "conversationCount": 10,
+  "configuredRate": 100,
+  "configuredSeconds": 30,
+  "logicalMessages": 3000,
+  "generated": 3000,
+  "sendDurationSeconds": 29.992164499999998,
+  "actualSendRate": 100.02612515678888,
+  "receiptCount": 2991,
+  "errors": [
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "21ba4e49-ab11-4420-a3e9-8e0f7f48e85f",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "e62fb35c-7729-45a4-a827-f7d630d22f99",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "bb251b0e-35a5-4a1b-b5b1-6d80fefc884c",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "5b49df36-5496-464a-90b0-1fcc4ced1de6",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "0494def6-ce3d-4bcf-a503-19599abca972",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "a248f2ad-945a-48fc-aa9c-58e95917e6df",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "167ee793-1432-4097-8ba9-817bc7591a62",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "2d83ba8d-5386-4ae4-b4ec-b1b6248a552e",
+      "retryAfterMs": null
+    },
+    {
+      "code": "DATABASE_UNAVAILABLE",
+      "message": "数据库暂时不可用，消息未确认保存，请稍后重试",
+      "clientMessageId": "588bb3c3-9067-4ce4-ad56-d0ff44977f06",
+      "retryAfterMs": null
+    }
+  ],
+  "realtimeBeforeSync": 2991,
+  "syncSavedCount": 2991,
+  "missingAfterSync": 9,
+  "syncPages": 60,
+  "failureRate": 0.003,
+  "receiptP99Ms": 64888.73219999999,
+  "realtimeP50Ms": 33114.8673,
+  "realtimeP95Ms": 62211.5469,
+  "realtimeP99Ms": 65020.865600000005,
+  "realtimeSampleCount": 2991,
+  "peakPending": 2071,
+  "final": [
+    {
+      "checkedAt": "2026-12-05T02:20:29.329735390Z",
+      "gateway": {
+        "queueDepth": 0,
+        "noSubscriber": 0,
+        "queueCapacity": 512,
+        "received": 2979,
+        "nodeId": "gateway-a",
+        "invalid": 0,
+        "processInstance": "ecd4a8b5-5905-4b0d-9139-bfeb28ee145a",
+        "directoryFresh": true,
+        "dropped": 0,
+        "subscribed": true,
+        "failures": 0,
+        "enabled": true,
+        "sent": 2974
+      },
+      "rateLimit": {
+        "capacity": 200,
+        "allowed": 2983,
+        "refillPerSecond": 120,
+        "limited": 0,
+        "enabled": true,
+        "unavailable": 0
+      },
+      "authenticatedConnections": 9,
+      "transportConnections": 9,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "outbound": {
+        "queued": 0,
+        "active": 0,
+        "callerRuns": 0,
+        "completed": 15152
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 6136
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 3000,
+        "sampled": 0,
+        "expired": 1500,
+        "evicted": 0,
+        "pending": 1500
+      }
+    },
+    {
+      "checkedAt": "2026-12-05T02:20:29.269304271Z",
+      "gateway": {
+        "noSubscriber": 0,
+        "queueCapacity": 512,
+        "received": 2974,
+        "nodeId": "gateway-b",
+        "invalid": 0,
+        "processInstance": "6b0b6d9a-289f-4d69-bc9c-97ae540e1d48",
+        "directoryFresh": true,
+        "dropped": 0,
+        "subscribed": true,
+        "failures": 0,
+        "enabled": true,
+        "sent": 2979,
+        "queueDepth": 0
+      },
+      "rateLimit": {
+        "capacity": 200,
+        "allowed": 2970,
+        "refillPerSecond": 120,
+        "limited": 0,
+        "enabled": true,
+        "unavailable": 0
+      },
+      "authenticatedConnections": 11,
+      "transportConnections": 11,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "outbound": {
+        "queued": 0,
+        "active": 0,
+        "callerRuns": 0,
+        "completed": 21141
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 6136
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 3000,
+        "sampled": 0,
+        "expired": 1500,
+        "evicted": 0,
+        "pending": 1500
+      }
+    }
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 0.029380599999999504,
+      "generated": 1,
+      "receipts": 0,
+      "realTimeUnique": 0,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:18:49.179395470Z",
+          "gateway": {
+            "queueDepth": 0,
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 1486,
+            "nodeId": "gateway-a",
+            "invalid": 0,
+            "processInstance": "ecd4a8b5-5905-4b0d-9139-bfeb28ee145a",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true,
+            "failures": 0,
+            "enabled": true,
+            "sent": 1476
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 1487,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 7616
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 3145
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 1501,
+            "sampled": 0,
+            "expired": 1500,
+            "evicted": 0,
+            "pending": 1
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:18:49.180250005Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 1476,
+            "nodeId": "gateway-b",
+            "invalid": 0,
+            "processInstance": "6b0b6d9a-289f-4d69-bc9c-97ae540e1d48",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true,
+            "failures": 0,
+            "enabled": true,
+            "sent": 1486,
+            "queueDepth": 0
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 1476,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 10605
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 3145
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 1500,
+            "sampled": 0,
+            "expired": 1500,
+            "evicted": 0,
+            "pending": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Two gateways on this shared Docker Desktop host; aggregate rate across independent sender connections and group conversations; node-client SEND to receiver frame, no browser rendering or durable ACK included.",
+  "finishedAt": "2026-12-05T02:20:29.339Z"
+}

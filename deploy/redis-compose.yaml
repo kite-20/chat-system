@@ -1,0 +1,17 @@
+name: chujian-chat-redis
+services:
+  redis:
+    image: redis:7.4.7-alpine@sha256:02f2cc4882f8bf87c79a220ac958f58c700bdec0dfb9b9ea61b62fb0e8f1bfcf
+    command: [redis-server, --save, '', --appendonly, 'no', --maxmemory, 64mb, --maxmemory-policy, noeviction]
+    ports:
+      - '127.0.0.1:6380:6379'
+    mem_limit: 128m
+    cpus: 0.5
+    tmpfs:
+      - /data:size=64m,mode=1777
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 2s
+      retries: 5

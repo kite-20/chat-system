@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-05T13:35:17.1196037Z",
+  "command": "scripts/check.ps1",
+  "tests": 130.0,
+  "failures": 0.0,
+  "errors": 0.0,
+  "skipped": 0.0,
+  "freshDatabase": true,
+  "details": "backend-tests.json",
+  "historicalInterruptedAttempt": "backend-disk-interrupted.json"
+}

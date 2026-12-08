@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-06T00:31:11.6227131Z",
+  "backendTests": 132.0,
+  "testedApplicationEntries": 148,
+  "running": [
+    {
+      "service": "gateway-a",
+      "jarSha256": "eb65bdb01b384887703db849dc967709f1c41886d82173dec4c9942dd342bed7",
+      "applicationEntries": 148,
+      "testedApplicationEntriesIdentical": true
+    },
+    {
+      "service": "gateway-b",
+      "jarSha256": "eb65bdb01b384887703db849dc967709f1c41886d82173dec4c9942dd342bed7",
+      "applicationEntries": 148,
+      "testedApplicationEntriesIdentical": true
+    }
+  ],
+  "scope": "Windows Maven verify JAR application classes/resources compared byte-for-byte with Linux-built runtime JARs; package metadata may differ."
+}

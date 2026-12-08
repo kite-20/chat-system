@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-05T07:56:27.6741156Z",
+  "originalContainers": 34,
+  "originalVolumes": 16,
+  "originalContainerIdsPreserved": true,
+  "originalVolumeNamesPreserved": true,
+  "databaseReadSucceeded": true,
+  "containerWriteSucceeded": true,
+  "backupSha256": "9b114d80f412609fbb79941d53830fa363ab95b825820808cfec7f6b8995c9dd",
+  "actualDockerDisk": "D:\\DockerData\\disk\\docker_data.vhdx",
+  "mechanism": "NTFS directory junction at the original Docker disk directory; unsupported settings removed",
+  "activeProject": "D:\\CodexWork\\chat-system",
+  "freeCBytes": 22905757696,
+  "scope": "Inventory, original volume identity, chat database read, container filesystem write and original active-container restoration; not a functional audit of unrelated applications."
+}

@@ -1,0 +1,2028 @@
+{
+  "status": "PASS",
+  "criteria": {
+    "allSendsSaved": true,
+    "allRealtimeDelivered": true,
+    "connectionsSustained": true,
+    "rateWithinFivePercent": true,
+    "realtimeLatencyTarget": true
+  },
+  "startedWith": 500,
+  "activeConnectionsAtEnd": 500,
+  "connectionsByGateway": [
+    249,
+    251
+  ],
+  "senderCount": 10,
+  "receiverCount": 3,
+  "receiverUsers": 3,
+  "groupMembers": 4,
+  "establishedDemoFriendships": [],
+  "idleConnections": 487,
+  "conversationCount": 10,
+  "configuredRate": 100,
+  "configuredSeconds": 60,
+  "logicalMessages": 6000,
+  "generated": 6000,
+  "sendDurationSeconds": 60.00094289999999,
+  "actualSendRate": 99.99842852469575,
+  "receiptCount": 6000,
+  "errors": [],
+  "realtimeBeforeSync": 6000,
+  "receiverCountsBeforeSync": [
+    6000,
+    6000,
+    6000
+  ],
+  "expectedDeviceDeliveries": 18000,
+  "deviceDeliveries": 18000,
+  "realtimeDrainSeconds": 0.15665509999998903,
+  "realtimeFailureRate": 0,
+  "syncSavedCount": 6000,
+  "missingAfterSync": 0,
+  "syncPages": 120,
+  "failureRate": 0,
+  "receiptP99Ms": 159.7740999999951,
+  "realtimeP50Ms": 201.0627999999997,
+  "realtimeP95Ms": 296.39340000000084,
+  "realtimeP99Ms": 378.31729999999516,
+  "receiverP99Ms": [
+    373.51780000000144,
+    379.94109999999637,
+    374.3194000000003
+  ],
+  "latencyTargetMs": 500,
+  "realtimeSampleCount": 18000,
+  "peakPending": 34,
+  "final": [
+    {
+      "checkedAt": "2026-12-05T15:21:17.318459901Z",
+      "gateway": {
+        "noSubscriber": 0,
+        "dropped": 0,
+        "sent": 9000,
+        "queueDepth": 0,
+        "directoryFresh": true,
+        "activeDeliveries": 0,
+        "queueCapacity": 512,
+        "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+        "deliveryThreads": 4,
+        "nodeId": "gateway-a",
+        "failures": 0,
+        "enabled": true,
+        "invalid": 0,
+        "received": 9000,
+        "subscribed": true
+      },
+      "rateLimit": {
+        "enabled": true,
+        "unavailable": 0,
+        "capacity": 200,
+        "allowed": 9000,
+        "refillPerSecond": 120,
+        "limited": 0
+      },
+      "authenticatedConnections": 249,
+      "transportConnections": 249,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "publishers": {
+        "active": 0,
+        "limit": 12
+      },
+      "polling": {
+        "emptyProbes": 14548,
+        "claimed": 9219
+      },
+      "pipelineTimings": {
+        "OUTBOX_CLAIM": {
+          "p99RecentMs": 55.775063,
+          "maxMs": 314.826829,
+          "p50RecentMs": 3.819806,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 45.392721,
+          "count": 35640
+        },
+        "MQ_PUBLISH": {
+          "p99RecentMs": 31.508365,
+          "maxMs": 88.611186,
+          "p50RecentMs": 10.875622,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 24.990789,
+          "count": 9219
+        },
+        "MQ_CONSUME": {
+          "p99RecentMs": 160.595889,
+          "maxMs": 385.924951,
+          "p50RecentMs": 86.130662,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 130.789429,
+          "count": 9000
+        },
+        "LOCAL_RECIPIENTS": {
+          "p99RecentMs": 8.934626,
+          "maxMs": 230.583383,
+          "p50RecentMs": 1.87733,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 5.103479,
+          "count": 18000
+        },
+        "LOCAL_ENQUEUE": {
+          "p99RecentMs": 5.633031,
+          "maxMs": 99.255748,
+          "p50RecentMs": 1.032672,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 2.445752,
+          "count": 18000
+        },
+        "RELAY_QUEUE": {
+          "p99RecentMs": 0.727432,
+          "maxMs": 230.262894,
+          "p50RecentMs": 0.067749,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 0.293443,
+          "count": 9000
+        },
+        "RELAY_DELIVER": {
+          "p99RecentMs": 18.83214,
+          "maxMs": 286.139746,
+          "p50RecentMs": 4.16694,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 11.759823,
+          "count": 9000
+        },
+        "OUTBOUND_BEFORE_QUEUE": {
+          "p99RecentMs": 3.202769,
+          "maxMs": 121.926683,
+          "p50RecentMs": 0.639401,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 1.70485,
+          "count": 33646
+        },
+        "OUTBOUND_DELIVER": {
+          "p99RecentMs": 3.41599,
+          "maxMs": 71.825292,
+          "p50RecentMs": 0.658712,
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 1.538024,
+          "count": 33646
+        }
+      },
+      "localDelivery": {
+        "targetedSessions": 18000,
+        "skippedUnsubscribedSessions": 3000000
+      },
+      "databasePool": {
+        "total": 32,
+        "idle": 32,
+        "waiting": 0,
+        "active": 0
+      },
+      "outbound": {
+        "callerRuns": 48,
+        "completed": 33598,
+        "queued": 0,
+        "active": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 493197
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 9000,
+        "sampled": 0,
+        "expired": 4780,
+        "evicted": 0,
+        "pending": 4220
+      }
+    },
+    {
+      "checkedAt": "2026-12-05T15:21:17.318377510Z",
+      "gateway": {
+        "failures": 0,
+        "enabled": true,
+        "invalid": 0,
+        "received": 9000,
+        "subscribed": true,
+        "noSubscriber": 0,
+        "dropped": 0,
+        "sent": 9000,
+        "queueDepth": 0,
+        "directoryFresh": true,
+        "activeDeliveries": 0,
+        "queueCapacity": 512,
+        "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+        "deliveryThreads": 4,
+        "nodeId": "gateway-b"
+      },
+      "rateLimit": {
+        "capacity": 200,
+        "allowed": 9000,
+        "refillPerSecond": 120,
+        "limited": 0,
+        "enabled": true,
+        "unavailable": 0
+      },
+      "authenticatedConnections": 251,
+      "transportConnections": 251,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "publishers": {
+        "limit": 12,
+        "active": 0
+      },
+      "polling": {
+        "emptyProbes": 14633,
+        "claimed": 8781
+      },
+      "pipelineTimings": {
+        "OUTBOX_CLAIM": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 45.941949,
+          "count": 35470,
+          "p99RecentMs": 58.802372,
+          "maxMs": 288.438688,
+          "p50RecentMs": 3.997368
+        },
+        "MQ_PUBLISH": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 25.34565,
+          "count": 8781,
+          "p99RecentMs": 31.514895,
+          "maxMs": 74.397053,
+          "p50RecentMs": 10.782246
+        },
+        "MQ_CONSUME": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 135.473664,
+          "count": 9000,
+          "p99RecentMs": 172.451723,
+          "maxMs": 383.427615,
+          "p50RecentMs": 89.132291
+        },
+        "LOCAL_RECIPIENTS": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 8.661839,
+          "count": 18000,
+          "p99RecentMs": 17.991185,
+          "maxMs": 120.68433,
+          "p50RecentMs": 3.19134
+        },
+        "LOCAL_ENQUEUE": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 4.755571,
+          "count": 18000,
+          "p99RecentMs": 10.268912,
+          "maxMs": 116.78735,
+          "p50RecentMs": 1.779949
+        },
+        "RELAY_QUEUE": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 0.34273,
+          "count": 9000,
+          "p99RecentMs": 1.171925,
+          "maxMs": 318.076187,
+          "p50RecentMs": 0.06691
+        },
+        "RELAY_DELIVER": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 17.942511,
+          "count": 9000,
+          "p99RecentMs": 29.916975,
+          "maxMs": 218.091913,
+          "p50RecentMs": 6.497523
+        },
+        "OUTBOUND_BEFORE_QUEUE": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 1.822189,
+          "count": 51683,
+          "p99RecentMs": 4.911584,
+          "maxMs": 80.361755,
+          "p50RecentMs": 0.619706
+        },
+        "OUTBOUND_DELIVER": {
+          "recentCapacity": 2048,
+          "recentSamples": 2048,
+          "p95RecentMs": 1.495164,
+          "count": 51683,
+          "p99RecentMs": 3.519455,
+          "maxMs": 69.498951,
+          "p50RecentMs": 0.66513
+        }
+      },
+      "localDelivery": {
+        "skippedUnsubscribedSessions": 3012000,
+        "targetedSessions": 36000
+      },
+      "databasePool": {
+        "waiting": 0,
+        "active": 0,
+        "total": 32,
+        "idle": 32
+      },
+      "outbound": {
+        "active": 0,
+        "callerRuns": 2,
+        "completed": 51681,
+        "queued": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 493197
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 9000,
+        "sampled": 0,
+        "expired": 4780,
+        "evicted": 0,
+        "pending": 4220
+      }
+    }
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 0.09389410000000134,
+      "generated": 1,
+      "receipts": 1,
+      "realTimeUnique": 1,
+      "receiverCounts": [
+        1,
+        1,
+        1
+      ],
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T15:20:15.203460397Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 5998,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-a",
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 6002,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 6001,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 249,
+          "transportConnections": 249,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "active": 0,
+            "limit": 12
+          },
+          "polling": {
+            "emptyProbes": 13648,
+            "claimed": 6155
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "p99RecentMs": 44.822868,
+              "maxMs": 181.390827,
+              "p50RecentMs": 2.903913,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 36.274605,
+              "count": 27516
+            },
+            "MQ_PUBLISH": {
+              "p99RecentMs": 25.616275,
+              "maxMs": 88.611186,
+              "p50RecentMs": 10.659085,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 19.898067,
+              "count": 6155
+            },
+            "MQ_CONSUME": {
+              "p99RecentMs": 155.398979,
+              "maxMs": 279.882466,
+              "p50RecentMs": 83.405419,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 121.031389,
+              "count": 5998
+            },
+            "LOCAL_RECIPIENTS": {
+              "p99RecentMs": 5.916172,
+              "maxMs": 230.583383,
+              "p50RecentMs": 1.180853,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.696487,
+              "count": 12000
+            },
+            "LOCAL_ENQUEUE": {
+              "p99RecentMs": 0.078931,
+              "maxMs": 99.255748,
+              "p50RecentMs": 0.016305,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.026886,
+              "count": 12000
+            },
+            "RELAY_QUEUE": {
+              "p99RecentMs": 0.726374,
+              "maxMs": 230.262894,
+              "p50RecentMs": 0.06687,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.294646,
+              "count": 6002
+            },
+            "RELAY_DELIVER": {
+              "p99RecentMs": 10.622652,
+              "maxMs": 286.139746,
+              "p50RecentMs": 1.968087,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 5.357529,
+              "count": 6002
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "p99RecentMs": 3.444118,
+              "maxMs": 121.926683,
+              "p50RecentMs": 0.00222,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.319,
+              "count": 23231
+            },
+            "OUTBOUND_DELIVER": {
+              "p99RecentMs": 2.403648,
+              "maxMs": 71.825292,
+              "p50RecentMs": 0.012107,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.115231,
+              "count": 23231
+            }
+          },
+          "localDelivery": {
+            "targetedSessions": 12000,
+            "skippedUnsubscribedSessions": 1512000
+          },
+          "databasePool": {
+            "total": 32,
+            "idle": 31,
+            "waiting": 0,
+            "active": 1
+          },
+          "outbound": {
+            "callerRuns": 5,
+            "completed": 23226,
+            "queued": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 487197
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 6001,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 3001
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T15:20:15.204117460Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 5998,
+            "subscribed": true,
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 6002,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-b"
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 6000,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 251,
+          "transportConnections": 251,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "limit": 12,
+            "active": 0
+          },
+          "polling": {
+            "emptyProbes": 13710,
+            "claimed": 5845
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 36.119598,
+              "count": 27416,
+              "p99RecentMs": 45.19,
+              "maxMs": 153.136436,
+              "p50RecentMs": 2.850212
+            },
+            "MQ_PUBLISH": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 21.201431,
+              "count": 5845,
+              "p99RecentMs": 27.063306,
+              "maxMs": 74.397053,
+              "p50RecentMs": 10.840442
+            },
+            "MQ_CONSUME": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 126.935646,
+              "count": 6002,
+              "p99RecentMs": 153.349679,
+              "maxMs": 337.145061,
+              "p50RecentMs": 85.965039
+            },
+            "LOCAL_RECIPIENTS": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 4.862324,
+              "count": 12000,
+              "p99RecentMs": 11.288916,
+              "maxMs": 120.68433,
+              "p50RecentMs": 1.872802
+            },
+            "LOCAL_ENQUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.582428,
+              "count": 12000,
+              "p99RecentMs": 2.941504,
+              "maxMs": 116.78735,
+              "p50RecentMs": 0.756623
+            },
+            "RELAY_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.351782,
+              "count": 5998,
+              "p99RecentMs": 0.909698,
+              "maxMs": 318.076187,
+              "p50RecentMs": 0.068372
+            },
+            "RELAY_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 9.744283,
+              "count": 5998,
+              "p99RecentMs": 15.916926,
+              "maxMs": 218.091913,
+              "p50RecentMs": 3.571847
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.099545,
+              "count": 35263,
+              "p99RecentMs": 1.884529,
+              "maxMs": 80.361755,
+              "p50RecentMs": 0.416633
+            },
+            "OUTBOUND_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.065498,
+              "count": 35263,
+              "p99RecentMs": 1.792491,
+              "maxMs": 69.498951,
+              "p50RecentMs": 0.478269
+            }
+          },
+          "localDelivery": {
+            "skippedUnsubscribedSessions": 1518000,
+            "targetedSessions": 24000
+          },
+          "databasePool": {
+            "waiting": 0,
+            "active": 1,
+            "total": 32,
+            "idle": 31
+          },
+          "outbound": {
+            "active": 0,
+            "callerRuns": 1,
+            "completed": 35262,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 487197
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 6000,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 3000
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 12.109907500000002,
+      "generated": 1201,
+      "receipts": 1201,
+      "realTimeUnique": 1195,
+      "receiverCounts": [
+        1195,
+        1195,
+        1195
+      ],
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T15:20:27.192920870Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 6587,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-a",
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 6596,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 6600,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 249,
+          "transportConnections": 249,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "active": 10,
+            "limit": 12
+          },
+          "polling": {
+            "emptyProbes": 13820,
+            "claimed": 6806
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "p99RecentMs": 53.502704,
+              "maxMs": 181.390827,
+              "p50RecentMs": 3.574016,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 44.921202,
+              "count": 29162
+            },
+            "MQ_PUBLISH": {
+              "p99RecentMs": 28.695852,
+              "maxMs": 88.611186,
+              "p50RecentMs": 10.933865,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 21.531853,
+              "count": 6802
+            },
+            "MQ_CONSUME": {
+              "p99RecentMs": 141.133808,
+              "maxMs": 279.882466,
+              "p50RecentMs": 84.32798,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 119.478256,
+              "count": 6586
+            },
+            "LOCAL_RECIPIENTS": {
+              "p99RecentMs": 7.571552,
+              "maxMs": 230.583383,
+              "p50RecentMs": 1.551519,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 4.280564,
+              "count": 13183
+            },
+            "LOCAL_ENQUEUE": {
+              "p99RecentMs": 3.60365,
+              "maxMs": 99.255748,
+              "p50RecentMs": 0.731297,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.956844,
+              "count": 13183
+            },
+            "RELAY_QUEUE": {
+              "p99RecentMs": 0.608986,
+              "maxMs": 230.262894,
+              "p50RecentMs": 0.068053,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.281373,
+              "count": 6596
+            },
+            "RELAY_DELIVER": {
+              "p99RecentMs": 12.694268,
+              "maxMs": 286.139746,
+              "p50RecentMs": 2.26206,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 7.00658,
+              "count": 6596
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "p99RecentMs": 4.297662,
+              "maxMs": 121.926683,
+              "p50RecentMs": 0.646218,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.814493,
+              "count": 25213
+            },
+            "OUTBOUND_DELIVER": {
+              "p99RecentMs": 4.038636,
+              "maxMs": 71.825292,
+              "p50RecentMs": 0.66255,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.578604,
+              "count": 25212
+            }
+          },
+          "localDelivery": {
+            "targetedSessions": 13183,
+            "skippedUnsubscribedSessions": 1805384
+          },
+          "databasePool": {
+            "total": 32,
+            "idle": 16,
+            "waiting": 0,
+            "active": 16
+          },
+          "outbound": {
+            "callerRuns": 5,
+            "completed": 25207,
+            "queued": 0,
+            "active": 1
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 2
+            },
+            {
+              "status": "PROCESSING",
+              "total": 12
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 488380
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 6601,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 3601
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T15:20:27.199792960Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 6587,
+            "subscribed": true,
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 6597,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-b"
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 6600,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 251,
+          "transportConnections": 251,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "limit": 12,
+            "active": 4
+          },
+          "polling": {
+            "emptyProbes": 13884,
+            "claimed": 6389
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 44.459829,
+              "count": 29052,
+              "p99RecentMs": 55.011257,
+              "maxMs": 153.136436,
+              "p50RecentMs": 3.383842
+            },
+            "MQ_PUBLISH": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 22.530604,
+              "count": 6388,
+              "p99RecentMs": 29.082527,
+              "maxMs": 74.397053,
+              "p50RecentMs": 11.067264
+            },
+            "MQ_CONSUME": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 123.30685,
+              "count": 6595,
+              "p99RecentMs": 149.052705,
+              "maxMs": 337.145061,
+              "p50RecentMs": 85.620764
+            },
+            "LOCAL_RECIPIENTS": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 7.249661,
+              "count": 13184,
+              "p99RecentMs": 11.767404,
+              "maxMs": 120.68433,
+              "p50RecentMs": 2.736856
+            },
+            "LOCAL_ENQUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 3.30432,
+              "count": 13184,
+              "p99RecentMs": 6.691892,
+              "maxMs": 116.78735,
+              "p50RecentMs": 1.378936
+            },
+            "RELAY_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.350159,
+              "count": 6587,
+              "p99RecentMs": 1.094204,
+              "maxMs": 318.076187,
+              "p50RecentMs": 0.068556
+            },
+            "RELAY_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 11.576871,
+              "count": 6587,
+              "p99RecentMs": 17.207081,
+              "maxMs": 218.091913,
+              "p50RecentMs": 4.181458
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.901147,
+              "count": 38429,
+              "p99RecentMs": 3.604901,
+              "maxMs": 80.361755,
+              "p50RecentMs": 0.645553
+            },
+            "OUTBOUND_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.676245,
+              "count": 38429,
+              "p99RecentMs": 3.857463,
+              "maxMs": 69.498951,
+              "p50RecentMs": 0.678417
+            }
+          },
+          "localDelivery": {
+            "skippedUnsubscribedSessions": 1812816,
+            "targetedSessions": 26368
+          },
+          "databasePool": {
+            "waiting": 0,
+            "active": 11,
+            "total": 32,
+            "idle": 21
+          },
+          "outbound": {
+            "active": 1,
+            "callerRuns": 1,
+            "completed": 38428,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 3
+            },
+            {
+              "status": "PROCESSING",
+              "total": 10
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 488382
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 6600,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 3600
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 24.121572400000005,
+      "generated": 2401,
+      "receipts": 2401,
+      "realTimeUnique": 2397,
+      "receiverCounts": [
+        2397,
+        2397,
+        2397
+      ],
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T15:20:39.195120002Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 7193,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-a",
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 7192,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 7200,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 249,
+          "transportConnections": 249,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "active": 7,
+            "limit": 12
+          },
+          "polling": {
+            "emptyProbes": 13986,
+            "claimed": 7421
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "p99RecentMs": 75.700465,
+              "maxMs": 314.826829,
+              "p50RecentMs": 4.356032,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 49.560881,
+              "count": 30676
+            },
+            "MQ_PUBLISH": {
+              "p99RecentMs": 32.31258,
+              "maxMs": 88.611186,
+              "p50RecentMs": 11.482131,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 22.819062,
+              "count": 7421
+            },
+            "MQ_CONSUME": {
+              "p99RecentMs": 163.020857,
+              "maxMs": 385.924951,
+              "p50RecentMs": 85.467896,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 126.293722,
+              "count": 7189
+            },
+            "LOCAL_RECIPIENTS": {
+              "p99RecentMs": 12.890858,
+              "maxMs": 230.583383,
+              "p50RecentMs": 1.84479,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 5.890257,
+              "count": 14386
+            },
+            "LOCAL_ENQUEUE": {
+              "p99RecentMs": 6.040223,
+              "maxMs": 99.255748,
+              "p50RecentMs": 1.026702,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.619321,
+              "count": 14386
+            },
+            "RELAY_QUEUE": {
+              "p99RecentMs": 0.74336,
+              "maxMs": 230.262894,
+              "p50RecentMs": 0.068053,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.283935,
+              "count": 7192
+            },
+            "RELAY_DELIVER": {
+              "p99RecentMs": 17.066972,
+              "maxMs": 286.139746,
+              "p50RecentMs": 3.125593,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 8.86466,
+              "count": 7192
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "p99RecentMs": 5.433308,
+              "maxMs": 121.926683,
+              "p50RecentMs": 0.649011,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.034854,
+              "count": 27259
+            },
+            "OUTBOUND_DELIVER": {
+              "p99RecentMs": 4.101189,
+              "maxMs": 71.825292,
+              "p50RecentMs": 0.648318,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.560181,
+              "count": 27259
+            }
+          },
+          "localDelivery": {
+            "targetedSessions": 14386,
+            "skippedUnsubscribedSessions": 2103728
+          },
+          "databasePool": {
+            "total": 32,
+            "idle": 17,
+            "waiting": 0,
+            "active": 15
+          },
+          "outbound": {
+            "callerRuns": 5,
+            "completed": 27254,
+            "queued": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 5
+            },
+            {
+              "status": "PROCESSING",
+              "total": 9
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 489580
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 7201,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 4201
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T15:20:39.195040742Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 7191,
+            "subscribed": true,
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 7192,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 2,
+            "queueCapacity": 512,
+            "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-b"
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 7200,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 251,
+          "transportConnections": 251,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "limit": 12,
+            "active": 8
+          },
+          "polling": {
+            "emptyProbes": 14048,
+            "claimed": 6971
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 48.417842,
+              "count": 30518,
+              "p99RecentMs": 73.26542,
+              "maxMs": 288.438688,
+              "p50RecentMs": 4.433773
+            },
+            "MQ_PUBLISH": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 23.830971,
+              "count": 6969,
+              "p99RecentMs": 37.377091,
+              "maxMs": 74.397053,
+              "p50RecentMs": 11.660822
+            },
+            "MQ_CONSUME": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 133.881909,
+              "count": 7191,
+              "p99RecentMs": 169.324723,
+              "maxMs": 383.427615,
+              "p50RecentMs": 88.381087
+            },
+            "LOCAL_RECIPIENTS": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 9.055043,
+              "count": 14384,
+              "p99RecentMs": 14.674405,
+              "maxMs": 120.68433,
+              "p50RecentMs": 3.178389
+            },
+            "LOCAL_ENQUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 4.209946,
+              "count": 14384,
+              "p99RecentMs": 7.9017,
+              "maxMs": 116.78735,
+              "p50RecentMs": 1.733878
+            },
+            "RELAY_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.349172,
+              "count": 7194,
+              "p99RecentMs": 2.949674,
+              "maxMs": 318.076187,
+              "p50RecentMs": 0.067977
+            },
+            "RELAY_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 13.396473,
+              "count": 7192,
+              "p99RecentMs": 19.929188,
+              "maxMs": 218.091913,
+              "p50RecentMs": 5.145872
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.287491,
+              "count": 41673,
+              "p99RecentMs": 5.399543,
+              "maxMs": 80.361755,
+              "p50RecentMs": 0.677148
+            },
+            "OUTBOUND_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.874794,
+              "count": 41673,
+              "p99RecentMs": 5.057115,
+              "maxMs": 69.498951,
+              "p50RecentMs": 0.705531
+            }
+          },
+          "localDelivery": {
+            "skippedUnsubscribedSessions": 2111616,
+            "targetedSessions": 28768
+          },
+          "databasePool": {
+            "waiting": 0,
+            "active": 16,
+            "total": 32,
+            "idle": 16
+          },
+          "outbound": {
+            "active": 0,
+            "callerRuns": 1,
+            "completed": 41672,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 5
+            },
+            {
+              "status": "PROCESSING",
+              "total": 9
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 489580
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 7200,
+            "sampled": 0,
+            "expired": 3000,
+            "evicted": 0,
+            "pending": 4200
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 36.1647243,
+      "generated": 3601,
+      "receipts": 3601,
+      "realTimeUnique": 3598,
+      "receiverCounts": [
+        3597,
+        3598,
+        3597
+      ],
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T15:20:51.269223905Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 7795,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-a",
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 7796,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 7801,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 249,
+          "transportConnections": 249,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "active": 10,
+            "limit": 12
+          },
+          "polling": {
+            "emptyProbes": 14127,
+            "claimed": 8045
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "p99RecentMs": 72.545016,
+              "maxMs": 314.826829,
+              "p50RecentMs": 4.573383,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 49.121678,
+              "count": 32249
+            },
+            "MQ_PUBLISH": {
+              "p99RecentMs": 34.464256,
+              "maxMs": 88.611186,
+              "p50RecentMs": 11.739652,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 25.091179,
+              "count": 8039
+            },
+            "MQ_CONSUME": {
+              "p99RecentMs": 162.691763,
+              "maxMs": 385.924951,
+              "p50RecentMs": 86.667038,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 131.009601,
+              "count": 7794
+            },
+            "LOCAL_RECIPIENTS": {
+              "p99RecentMs": 13.6957,
+              "maxMs": 230.583383,
+              "p50RecentMs": 1.949223,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 6.537047,
+              "count": 15591
+            },
+            "LOCAL_ENQUEUE": {
+              "p99RecentMs": 7.168167,
+              "maxMs": 99.255748,
+              "p50RecentMs": 1.088957,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.953711,
+              "count": 15591
+            },
+            "RELAY_QUEUE": {
+              "p99RecentMs": 0.658655,
+              "maxMs": 230.262894,
+              "p50RecentMs": 0.067207,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.279961,
+              "count": 7796
+            },
+            "RELAY_DELIVER": {
+              "p99RecentMs": 20.15185,
+              "maxMs": 286.139746,
+              "p50RecentMs": 3.786769,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 10.754723,
+              "count": 7796
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "p99RecentMs": 4.388292,
+              "maxMs": 121.926683,
+              "p50RecentMs": 0.664576,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.122303,
+              "count": 29552
+            },
+            "OUTBOUND_DELIVER": {
+              "p99RecentMs": 3.445689,
+              "maxMs": 71.825292,
+              "p50RecentMs": 0.662559,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.688081,
+              "count": 29552
+            }
+          },
+          "localDelivery": {
+            "targetedSessions": 15591,
+            "skippedUnsubscribedSessions": 2402568
+          },
+          "databasePool": {
+            "total": 32,
+            "idle": 23,
+            "waiting": 0,
+            "active": 9
+          },
+          "outbound": {
+            "callerRuns": 48,
+            "completed": 29504,
+            "queued": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 1
+            },
+            {
+              "status": "PROCESSING",
+              "total": 11
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 490786
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 7801,
+            "sampled": 0,
+            "expired": 3477,
+            "evicted": 0,
+            "pending": 4324
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T15:20:51.241922910Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 7794,
+            "subscribed": true,
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 7793,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-b"
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 7800,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 251,
+          "transportConnections": 251,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "limit": 12,
+            "active": 4
+          },
+          "polling": {
+            "emptyProbes": 14219,
+            "claimed": 7555
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 48.470698,
+              "count": 32097,
+              "p99RecentMs": 66.27162,
+              "maxMs": 288.438688,
+              "p50RecentMs": 4.585783
+            },
+            "MQ_PUBLISH": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 25.19832,
+              "count": 7554,
+              "p99RecentMs": 41.089162,
+              "maxMs": 74.397053,
+              "p50RecentMs": 12.09009
+            },
+            "MQ_CONSUME": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 137.406322,
+              "count": 7790,
+              "p99RecentMs": 175.841851,
+              "maxMs": 383.427615,
+              "p50RecentMs": 89.203757
+            },
+            "LOCAL_RECIPIENTS": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 10.179935,
+              "count": 15587,
+              "p99RecentMs": 17.398141,
+              "maxMs": 120.68433,
+              "p50RecentMs": 3.357542
+            },
+            "LOCAL_ENQUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 4.862741,
+              "count": 15587,
+              "p99RecentMs": 10.228059,
+              "maxMs": 116.78735,
+              "p50RecentMs": 1.878214
+            },
+            "RELAY_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.332913,
+              "count": 7794,
+              "p99RecentMs": 3.14052,
+              "maxMs": 318.076187,
+              "p50RecentMs": 0.068179
+            },
+            "RELAY_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 15.429645,
+              "count": 7794,
+              "p99RecentMs": 25.49494,
+              "maxMs": 218.091913,
+              "p50RecentMs": 6.064781
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.282203,
+              "count": 45169,
+              "p99RecentMs": 5.460918,
+              "maxMs": 80.361755,
+              "p50RecentMs": 0.688709
+            },
+            "OUTBOUND_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.722394,
+              "count": 45169,
+              "p99RecentMs": 4.351297,
+              "maxMs": 69.498951,
+              "p50RecentMs": 0.701639
+            }
+          },
+          "localDelivery": {
+            "skippedUnsubscribedSessions": 2411407,
+            "targetedSessions": 31174
+          },
+          "databasePool": {
+            "waiting": 0,
+            "active": 11,
+            "total": 32,
+            "idle": 21
+          },
+          "outbound": {
+            "active": 1,
+            "callerRuns": 2,
+            "completed": 45168,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 4
+            },
+            {
+              "status": "PROCESSING",
+              "total": 10
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 490784
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 7800,
+            "sampled": 0,
+            "expired": 3476,
+            "evicted": 0,
+            "pending": 4324
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 48.153955100000005,
+      "generated": 4801,
+      "receipts": 4801,
+      "realTimeUnique": 4790,
+      "receiverCounts": [
+        4788,
+        4790,
+        4788
+      ],
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T15:21:03.203211519Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 8382,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 0,
+            "queueCapacity": 512,
+            "processInstance": "102217d1-1a4f-4491-bbfc-72f8324195f0",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-a",
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 8389,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 8400,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 249,
+          "transportConnections": 249,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "active": 9,
+            "limit": 12
+          },
+          "polling": {
+            "emptyProbes": 14283,
+            "claimed": 8659
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "p99RecentMs": 72.299305,
+              "maxMs": 314.826829,
+              "p50RecentMs": 5.221243,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 50.328285,
+              "count": 33860
+            },
+            "MQ_PUBLISH": {
+              "p99RecentMs": 32.984441,
+              "maxMs": 88.611186,
+              "p50RecentMs": 11.481044,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 24.990789,
+              "count": 8656
+            },
+            "MQ_CONSUME": {
+              "p99RecentMs": 168.534324,
+              "maxMs": 385.924951,
+              "p50RecentMs": 88.009727,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 134.440643,
+              "count": 8382
+            },
+            "LOCAL_RECIPIENTS": {
+              "p99RecentMs": 10.868055,
+              "maxMs": 230.583383,
+              "p50RecentMs": 1.998531,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 5.913569,
+              "count": 16772
+            },
+            "LOCAL_ENQUEUE": {
+              "p99RecentMs": 5.715244,
+              "maxMs": 99.255748,
+              "p50RecentMs": 1.100139,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.924811,
+              "count": 16772
+            },
+            "RELAY_QUEUE": {
+              "p99RecentMs": 0.807053,
+              "maxMs": 230.262894,
+              "p50RecentMs": 0.067644,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.305523,
+              "count": 8389
+            },
+            "RELAY_DELIVER": {
+              "p99RecentMs": 20.224525,
+              "maxMs": 286.139746,
+              "p50RecentMs": 4.200238,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 12.425187,
+              "count": 8389
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "p99RecentMs": 4.37796,
+              "maxMs": 121.926683,
+              "p50RecentMs": 0.68352,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.221695,
+              "count": 31571
+            },
+            "OUTBOUND_DELIVER": {
+              "p99RecentMs": 3.729064,
+              "maxMs": 71.825292,
+              "p50RecentMs": 0.695619,
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.866893,
+              "count": 31571
+            }
+          },
+          "localDelivery": {
+            "targetedSessions": 16772,
+            "skippedUnsubscribedSessions": 2695456
+          },
+          "databasePool": {
+            "total": 32,
+            "idle": 15,
+            "waiting": 0,
+            "active": 17
+          },
+          "outbound": {
+            "callerRuns": 48,
+            "completed": 31523,
+            "queued": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 5
+            },
+            {
+              "status": "PROCESSING",
+              "total": 15
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 491969
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 8401,
+            "sampled": 0,
+            "expired": 4076,
+            "evicted": 0,
+            "pending": 4325
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T15:21:03.213625653Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "invalid": 0,
+            "received": 8382,
+            "subscribed": true,
+            "noSubscriber": 0,
+            "dropped": 0,
+            "sent": 8389,
+            "queueDepth": 0,
+            "directoryFresh": true,
+            "activeDeliveries": 1,
+            "queueCapacity": 512,
+            "processInstance": "93434cbd-e0dd-40db-bb1a-7746d2b90a10",
+            "deliveryThreads": 4,
+            "nodeId": "gateway-b"
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 8400,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 251,
+          "transportConnections": 251,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "publishers": {
+            "limit": 12,
+            "active": 11
+          },
+          "polling": {
+            "emptyProbes": 14393,
+            "claimed": 8131
+          },
+          "pipelineTimings": {
+            "OUTBOX_CLAIM": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 49.303917,
+              "count": 33688,
+              "p99RecentMs": 69.472948,
+              "maxMs": 288.438688,
+              "p50RecentMs": 4.794114
+            },
+            "MQ_PUBLISH": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 25.69019,
+              "count": 8122,
+              "p99RecentMs": 44.152406,
+              "maxMs": 74.397053,
+              "p50RecentMs": 11.57795
+            },
+            "MQ_CONSUME": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 142.066252,
+              "count": 8389,
+              "p99RecentMs": 185.787224,
+              "maxMs": 383.427615,
+              "p50RecentMs": 92.166522
+            },
+            "LOCAL_RECIPIENTS": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 10.340972,
+              "count": 16771,
+              "p99RecentMs": 17.251146,
+              "maxMs": 120.68433,
+              "p50RecentMs": 3.466319
+            },
+            "LOCAL_ENQUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 5.354652,
+              "count": 16771,
+              "p99RecentMs": 12.305594,
+              "maxMs": 116.78735,
+              "p50RecentMs": 1.910311
+            },
+            "RELAY_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 0.354054,
+              "count": 8383,
+              "p99RecentMs": 2.574736,
+              "maxMs": 318.076187,
+              "p50RecentMs": 0.066529
+            },
+            "RELAY_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 17.630058,
+              "count": 8382,
+              "p99RecentMs": 28.440919,
+              "maxMs": 218.091913,
+              "p50RecentMs": 6.645009
+            },
+            "OUTBOUND_BEFORE_QUEUE": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 2.131955,
+              "count": 48377,
+              "p99RecentMs": 4.749188,
+              "maxMs": 80.361755,
+              "p50RecentMs": 0.672033
+            },
+            "OUTBOUND_DELIVER": {
+              "recentCapacity": 2048,
+              "recentSamples": 2048,
+              "p95RecentMs": 1.756253,
+              "count": 48377,
+              "p99RecentMs": 4.640463,
+              "maxMs": 69.498951,
+              "p50RecentMs": 0.689658
+            }
+          },
+          "localDelivery": {
+            "skippedUnsubscribedSessions": 2705979,
+            "targetedSessions": 33542
+          },
+          "databasePool": {
+            "waiting": 0,
+            "active": 19,
+            "total": 32,
+            "idle": 13
+          },
+          "outbound": {
+            "active": 0,
+            "callerRuns": 2,
+            "completed": 48375,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 1
+            },
+            {
+              "status": "PROCESSING",
+              "total": 19
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 491969
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 8400,
+            "sampled": 0,
+            "expired": 4075,
+            "evicted": 0,
+            "pending": 4325
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Two gateways on this shared Docker Desktop host; aggregate logical send rate; each receiving device must receive every logical message before SQL sync. Latency samples include every unique message/device pair, from Node SEND to that device frame, excluding browser rendering and durable ACK.",
+  "finishedAt": "2026-12-05T15:21:17.447Z"
+}

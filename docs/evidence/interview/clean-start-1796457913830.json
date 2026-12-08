@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "sourceDirectory": "fresh source snapshot",
+  "project": "chat-clean-1796457913830",
+  "copiedFiles": 335,
+  "retainedExistingDemoData": true,
+  "scope": "Fresh source directory and new Compose volumes on the same Windows Docker Desktop host; Linux container compilation; Docker image/build caches may be reused. Not native Linux/macOS host validation.",
+  "checks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials",
+    "Source container build and all services healthy on separate ports"
+  ],
+  "error": "Command failed: cmd.exe /d /c npm.cmd ci --no-audit --no-fund",
+  "finishedAt": "2026-12-05T08:06:57.331Z"
+}

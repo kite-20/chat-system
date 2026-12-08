@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多端即时通信系统开发实战手册</title>
+<style>
+:root{color-scheme:light;--ink:#202424;--muted:#626b68;--line:#d9dfdc;--paper:#fff;--accent:#176e51;--soft:#f2f6f4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:26px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;font-size:16px;line-height:1.9;letter-spacing:0}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e5af39;outline-offset:3px}
+.rail{position:fixed;inset:0 auto 0 0;width:292px;background:#f7f9f8;border-right:1px solid var(--line);padding:26px 20px;overflow:auto;z-index:5}
+.brand{font-size:18px;font-weight:700;line-height:1.5;margin:0 0 5px}
+.edition{font-size:12px;color:var(--muted);margin:0 0 22px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+input{width:100%;min-width:0;border:1px solid #bdc9c3;border-radius:4px;padding:9px 10px;background:white;font:inherit;font-size:14px}
+#status{font-size:12px;min-height:24px;color:var(--muted);margin:6px 0 14px}
+nav{display:grid;gap:4px}
+nav a{font-size:13px;line-height:1.6;text-decoration:none;color:#424e48;padding:7px 9px;border-left:3px solid transparent}
+nav a:hover{background:#eaf0ed}
+nav a[aria-current=true]{border-color:var(--accent);background:#e7f0eb;color:#124e3a}
+.tools{display:flex;gap:10px;margin-top:20px}
+.tools button,.tools a{font-size:13px;background:white;border:1px solid var(--line);border-radius:4px;padding:6px 10px;cursor:pointer;text-decoration:none;color:#394a42}
+main{margin-left:292px;max-width:1190px;padding:52px 64px 100px}
+h1,h2,h3{color:#000;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
+h1{font-size:32px;margin:0 0 22px}
+h2{font-size:25px;margin:0 0 24px}
+h3{font-size:19px;margin:28px 0 12px}
+p{margin:0 0 18px}
+.introduction{padding-bottom:28px}
+.introduction>p:first-of-type{font-size:19px;color:#45594f;margin-bottom:28px}
+.chapter{border-top:1px solid var(--line);padding:37px 0 30px}
+ul,ol{padding-left:26px;margin:0 0 22px}
+li{margin-bottom:8px}
+li>p{margin:0}
+pre{background:var(--soft);padding:20px 22px;border:1px solid #e2e8e4;border-radius:4px;overflow:auto;font-size:13px;line-height:1.75;tab-size:4;margin:20px 0 24px}
+pre code{padding:0;background:none;white-space:pre}
+code{font-family:Consolas,"Microsoft YaHei",monospace;font-size:.88em;background:#eef3f0;padding:2px 4px;border-radius:3px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0 26px;line-height:1.8;table-layout:auto}
+th,td{border:1px solid #d9d9d9;padding:12px 14px;vertical-align:middle;overflow-wrap:anywhere}
+th{background:#eaf0ec;color:#000;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#fafcfb}
+td:first-child{min-width:110px}
+.chapter[hidden],nav a[hidden]{display:none}
+.mobile-title{display:none}
+footer{color:var(--muted);font-size:13px;margin-top:30px}
+@media(min-width:1450px){main{margin-left:calc(292px + (100vw - 1450px)/4)}}
+@media(max-width:1050px){.rail{width:248px;padding:22px 15px}main{margin-left:248px;padding:36px 30px 70px}}
+@media(max-width:760px){.rail{position:relative;width:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:20px}.edition{margin-bottom:14px}nav{max-height:220px;overflow:auto}.tools{margin-top:12px}main{margin:0;padding:29px 20px 55px}h1{font-size:27px}h2{font-size:22px}h3{font-size:18px}body{font-size:15px}th,td{padding:9px;font-size:12px}td:first-child{min-width:65px}pre{padding:14px;font-size:11px}.chapter{padding:28px 0 22px}}
+@media print{@page{size:A4;margin:20mm 18mm}html{scroll-behavior:auto}.rail{display:none}main{margin:0;padding:0;max-width:none}body{font-size:10.5pt;line-height:1.7}h1{font-size:23pt}h2{font-size:18pt}h3{font-size:13pt}h1,h2,h3{break-after:avoid}p,li{orphans:3;widows:3}.chapter{padding:22px 0 15px}.chapter[hidden]{display:block!important}table{font-size:9pt}thead{display:table-header-group}tr{break-inside:avoid}th,td{padding:7px 9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:8pt;padding:12px;break-inside:auto}pre code{white-space:pre-wrap}a{color:inherit;text-decoration:none}footer{font-size:9pt}}
+</style>
+</head>
+<body>
+<aside class="rail" aria-label="文档目录">
+<p class="brand">多端即时通信系统<br>开发实战手册</p>
+<p class="edition">2026 年 11 月 17 日 · 23 章</p>
+<label for="search">搜索正文与章节</label>
+<input id="search" type="search" placeholder="例如 Outbox、ACK、行锁" autocomplete="off">
+<p id="status" role="status">23 章 · 结合实际源码与验收记录</p>
+<nav aria-label="章节"><a href="#chapter-1" data-nav="1">1 项目背景与真正要解决的问题</a>
+<a href="#chapter-2" data-nav="2">2 技术栈与每种技术的职责</a>
+<a href="#chapter-3" data-nav="3">3 总体架构与一条消息的完整旅程</a>
+<a href="#chapter-4" data-nav="4">4 从需求到代码的开发顺序</a>
+<a href="#chapter-5" data-nav="5">5 数据库设计与关键编号</a>
+<a href="#chapter-6" data-nav="6">6 登录 设备与连接鉴权</a>
+<a href="#chapter-7" data-nav="7">7 Netty 与 STOMP 怎样配合</a>
+<a href="#chapter-8" data-nav="8">8 一条消息怎样正确保存</a>
+<a href="#chapter-9" data-nav="9">9 发送状态与重试幂等</a>
+<a href="#chapter-10" data-nav="10">10 好友与群聊怎样实现</a>
+<a href="#chapter-11" data-nav="11">11 历史分页与断线补齐</a>
+<a href="#chapter-12" data-nav="12">12 浏览器本地事务与刷新恢复</a>
+<a href="#chapter-13" data-nav="13">13 设备 ACK 协议</a>
+<a href="#chapter-14" data-nav="14">14 事务 Outbox 怎样防止投递任务丢失</a>
+<a href="#chapter-15" data-nav="15">15 RocketMQ 怎样接入可靠消息链路</a>
+<a href="#chapter-16" data-nav="16">16 Redis 连接登记与多端路由</a>
+<a href="#chapter-17" data-nav="17">17 慢客户端隔离与资源边界</a>
+<a href="#chapter-18" data-nav="18">18 Docker 部署与亲手验收</a>
+<a href="#chapter-19" data-nav="19">19 测试证据与性能结果</a>
+<a href="#chapter-20" data-nav="20">20 实际迭代与排障复盘</a>
+<a href="#chapter-21" data-nav="21">21 对照源码的学习与重建路线</a>
+<a href="#chapter-22" data-nav="22">22 面试讲解与简历表述</a>
+<a href="#chapter-23" data-nav="23">23 源码导航与术语速查</a></nav>
+<div class="tools"><button type="button" id="print">打印文档</button><a href="project-handbook-2026-11-17.md" download>Markdown</a></div>
+</aside>
+<main><header class="introduction"><h1 id="heading-1">多端即时通信系统开发实战手册</h1>
+<p>从需求分析到消息可靠性 多端同步与部署验证</p>
+<p>版本日期：2026 年 11 月 17 日。适合有 Java 基础、希望读懂并继续开发本项目的学习者。</p>
+<p>这套系统叫“初见”，是一个支持登录、好友申请、单聊、群聊、历史记录和多个浏览器设备同步的文字聊天项目。当前实现已经把消息保存、后台投递、本地缓存、设备确认和断线补齐串起来，也保留了真实测试记录。它采用单 Java 进程部署，尚未实现跨节点消息转发；目标性能“500 连接、100 条消息每秒、持续 30 分钟、P99 180ms”仍未通过。</p>
+<p>阅读时始终围绕一个问题：<strong>Alice 在电脑 A1 上发了一句话，Bob 为什么能收到，Alice 的电脑 A2 为什么也能看到，任何一端断线后又怎样找回？</strong> 理解这条链路，才能把各个技术组件连成一个系统。</p>
+<p>正文里的会话号、消息号和序号示例均用于说明机制，不要求与你数据库的实际编号一致。代码片段注明“简化”时，只展示关键逻辑；完整行为以链接中的源码为准。本文按便于学习的顺序还原实现过程，实际迭代记录见第 20 章。</p>
+</header>
+<section class="chapter" data-chapter="1"><h2 id="chapter-1">1 项目背景与真正要解决的问题</h2>
+<h3 id="heading-2">1.1 为什么做聊天系统</h3>
+<p>聊天看起来只是“发送文本，再显示文本”，实际涉及多个独立系统：浏览器内存、浏览器本地数据库、网络连接、Java 服务、MySQL 和消息队列。它们不会同时成功，也不会同时失败。</p>
+<p>例如，MySQL 已经提交了“你好”，但发给发送者的确认在网络中丢失。此时页面看到超时，不能据此认定保存失败。如果用户重新发送时换了一个请求编号，数据库就可能出现两条“你好”。再如，Bob 页面上已经显示消息，但浏览器本地事务随后失败；如果此刻提前告诉服务器“设备已经处理”，重开浏览器时就可能缺失消息。</p>
+<p>这个项目的价值在于，把这些“结果不一致”的情况显式处理，而不只完成正常网络下的聊天。</p>
+<h3 id="heading-3">1.2 项目面向什么场景</h3>
+<p>当前场景是小规模文字聊天和工程学习。普通用户能够登录、搜索用户、申请好友、打开单聊、创建群聊、查询历史；群主能够邀请和移除成员、解散群；同一用户能够在多个独立浏览器身份中登录，并分别维护同步进度。</p>
+<p>“多端”在当前实现里主要指多个浏览器设备身份，不是已经开发了 Android、iOS 和桌面原生客户端。群人数上限为 50，消息正文最多 2000 个 Java/JavaScript UTF-16 单元。项目没有实现语音视频、附件、消息撤回、用户已读、公网注册运营流程或超大群。</p>
+<h3 id="heading-4">1.3 先理解五个业务承诺</h3>
+<ol>
+<li><strong>保存可核实。</strong> 页面显示“已保存”时，含消息和待投递事件的 MySQL 事务已经提交。</li>
+<li><strong>重试保持同一身份。</strong> 同一次发送失败或结果未知时，继续使用原 <code>clientMessageId</code>，避免重复入库。</li>
+<li><strong>读取和发送有权限边界。</strong> 非成员、已退出群成员和已撤销设备不能继续借旧请求访问消息。</li>
+<li><strong>实时连接允许失败。</strong> WebSocket 提升及时性；断线后的完整性依靠数据库历史和同步协议恢复。</li>
+<li><strong>设备进度分别记录。</strong> A1 收到不等于 A2 收到；一个设备 ACK 不等于用户已读。</li>
+</ol>
+<p>这些承诺都有实现条件和边界。后文会解释它们如何落到表、事务、连接和测试里。</p>
+</section>
+<section class="chapter" data-chapter="2"><h2 id="chapter-2">2 技术栈与每种技术的职责</h2>
+<p>不要先背“用了哪些中间件”，先问每个组件解决了哪个具体问题。</p>
+<table>
+<thead>
+<tr>
+<th>技术</th>
+<th>项目中的实际用途</th>
+<th>需要掌握的知识</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Java 21</td>
+<td>后端业务、并发、每连接虚拟线程</td>
+<td>集合、异常、线程、锁、接口、record</td>
+</tr>
+<tr>
+<td>Spring Boot 3.5.16</td>
+<td>应用启动、HTTP 接口、依赖注入、事务与定时任务</td>
+<td>Controller、Service、Bean、事务代理</td>
+</tr>
+<tr>
+<td>MyBatis 3.0.5</td>
+<td>用注解 SQL 读写 MySQL</td>
+<td>参数绑定、结果映射、事务连接</td>
+</tr>
+<tr>
+<td>MySQL 8.4</td>
+<td>用户、会话、消息、设备、ACK 和 Outbox 的事实存储</td>
+<td>唯一索引、联合索引、行锁、事务</td>
+</tr>
+<tr>
+<td>Flyway 11.20.3</td>
+<td>通过 V1 到 V8 逐步升级数据库</td>
+<td>迁移脚本、历史校验、数据兼容</td>
+</tr>
+<tr>
+<td>Netty</td>
+<td>接收 WebSocket 连接，处理传输和连接资源限制</td>
+<td>Channel、Pipeline、事件循环、有界队列</td>
+</tr>
+<tr>
+<td>Spring WebSocket 和 STOMP</td>
+<td>解析实时应用协议，分发 SEND 与用户私有订阅</td>
+<td>CONNECT、SUBSCRIBE、SEND、目的地</td>
+</tr>
+<tr>
+<td>RocketMQ 5.3.2</td>
+<td>把 Outbox 事件传递给实时推送消费者</td>
+<td>生产、消费、重试、重复、消费进度</td>
+</tr>
+<tr>
+<td>Redis 7.4.7 与 Jedis</td>
+<td>可重建的在线连接登记和候选索引</td>
+<td>TTL、Lua、所有权、降级</td>
+</tr>
+<tr>
+<td>Vue 3.5.44 与 TypeScript</td>
+<td>聊天、好友、群组、设备页面与状态协调</td>
+<td>响应式状态、组件、异步请求</td>
+</tr>
+<tr>
+<td>IndexedDB</td>
+<td>浏览器持久保存消息快照、草稿和未确认发送</td>
+<td>本地事务、complete、abort、缓存隔离</td>
+</tr>
+<tr>
+<td>Docker Compose 与 Nginx</td>
+<td>编排完整演示环境，统一网页和接口入口</td>
+<td>容器、网络、数据卷、反向代理</td>
+</tr>
+<tr>
+<td>JUnit 与 Spring Boot Test</td>
+<td>验证后端行为及真实数据库交互</td>
+<td>事务回滚、并发、鉴权、失败测试</td>
+</tr>
+<tr>
+<td>Playwright 与 Gatling 3.16.0</td>
+<td>浏览器验收、真实接收、连接与负载生成</td>
+<td>场景、样本、断言、P99、证据</td>
+</tr>
+</tbody></table>
+<p>版本来自当前项目声明或部署配置，不代表对外推荐的“最新版本”。Netty、Jedis 等依赖由 Spring Boot 的依赖管理协调，不能只根据一个直接依赖推测完整运行版本。</p>
+<p><strong>几个容易混淆的关系。</strong> Spring Boot 是应用组织方式，Netty 是实时连接入口，它们一起运行在一个 Java 进程中。WebSocket 是传输通道，STOMP 是通道里的应用消息格式。RocketMQ 的消息队列和 Spring 的用户私有订阅队列不是同一个组件。MySQL 存业务事实，Redis 只给出可能在线的连接候选。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/pom.xml">后端依赖声明</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/package.json">前端依赖声明</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/loadtest/pom.xml">负载测试依赖声明</a>。</p>
+</section>
+<section class="chapter" data-chapter="3"><h2 id="chapter-3">3 总体架构与一条消息的完整旅程</h2>
+<h3 id="heading-5">3.1 系统由哪些部分组成</h3>
+<pre><code class="language-text">浏览器 A1                 浏览器 A2                  浏览器 B
+Vue + IndexedDB          Vue + IndexedDB           Vue + IndexedDB
+     \                       |                         /
+                 Nginx 统一入口 5180
+                    /                 \
+             /api HTTP                /ws WebSocket
+                 |                          |
+         Spring Boot 8080               Netty 8081
+                 |                          |
+                 +---- 同一个 Java 进程 -----+
+                              |
+                    STOMP 与业务 Service
+                      /                 \
+             MySQL 业务与进度         Redis 连接候选
+                      |
+                  Outbox 扫描
+                      |
+                  RocketMQ
+                      |
+                同进程 MQ 消费者
+                      |
+             权限复查与用户私有队列
+                      |
+              Netty 向各端推送
+</code></pre>
+<p>这是便于理解的组件图。消息保存不需要先成功写 Redis；消费者选择候选连接时才会使用 Redis。设备 ACK 通过 HTTP 回到 Java，再写 MySQL。</p>
+<h3 id="heading-6">3.2 用一次发送串起所有组件</h3>
+<p>假设 Alice 的 A1 和 A2 都已登录，Bob 的 B 也在线，三端都已订阅自己的私有消息队列。</p>
+<ol>
+<li>A1 生成随机 <code>clientMessageId</code>，记录正文和会话编号，将页面发送状态设为“发送中”。</li>
+<li>A1 通过 STOMP 向 <code>/app/chat/send</code> 发送 JSON。</li>
+<li>Netty 接受完整文本帧，先放入该连接有上限的入站队列。</li>
+<li>该连接的虚拟线程顺序取帧，交给 Spring STOMP 层。</li>
+<li>拦截器检查登录与目的地；Controller 调用 <code>ChatService.sendAuthenticated</code>。</li>
+<li>Service 锁定有效登录和会话行，检查成员身份，判断是否为重复请求。</li>
+<li>新消息分配下一个会话序号，在同一个 MySQL 事务内写 <code>messages</code> 和 <code>outbox_events</code>。</li>
+<li>事务成功后，Controller 给发送者发 <code>SAVED</code> 回执。正常消息广播由 Outbox 负责。</li>
+<li>后台工作线程领取 Outbox 事件，向 RocketMQ 发布。同步发送返回 <code>SEND_OK</code> 后，尝试把事件标为 <code>PUBLISHED</code>。</li>
+<li>MQ 消费者收到事件，查回 MySQL 的真实消息，筛选有效接收用户，再向用户私有消息队列提交。</li>
+<li>出站拦截器继续复查每个设备登录和消息可见范围，Netty 尝试发送。</li>
+<li>A1、A2、B 按数据库消息 ID 去重，按会话 <code>seq</code> 排序；缺口由同步接口补齐。</li>
+<li>各端把消息和连续游标在同一个 IndexedDB 事务中提交。</li>
+<li>本地事务成功后，各端领取服务端批次，核对磁盘中的消息，再提交自己的设备 ACK。</li>
+</ol>
+<p>任何一个箭头都可能失败，所以系统保留了重试、去重和补齐，而不是依赖“正常情况下一次走完”。</p>
+<h3 id="heading-7">3.3 五种完成状态不能混为一谈</h3>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>能说明什么</th>
+<th>不能说明什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>SAVED</code></td>
+<td>消息事务已提交</td>
+<td>对方已收到</td>
+</tr>
+<tr>
+<td><code>PUBLISHED</code></td>
+<td>MQ 返回 SEND_OK 且状态更新成功</td>
+<td>消费完成</td>
+</tr>
+<tr>
+<td>消费者 <code>RETURN_SUCCESS</code> 审计</td>
+<td>本次消费者即将返回成功</td>
+<td>Broker 已推进 offset 或浏览器已收到</td>
+</tr>
+<tr>
+<td>WebSocket 已提交写入</td>
+<td>已尝试向连接发送</td>
+<td>对端应用已处理并持久保存</td>
+</tr>
+<tr>
+<td>设备 ACK</td>
+<td>当前设备代次的批次声明经服务端接受</td>
+<td>用户已读、其他设备也已处理</td>
+</tr>
+</tbody></table>
+</section>
+<section class="chapter" data-chapter="4"><h2 id="chapter-4">4 从需求到代码的开发顺序</h2>
+<h3 id="heading-8">4.1 第一步先做最小可运行链路</h3>
+<p>开始时先做健康接口、页面启动和数据库连接。健康接口让你区分“应用起不来”和“聊天业务出错”；前后端分开启动，能够观察接口、浏览器和日志。</p>
+<p>随后实现登录和两个演示账号，再实现固定用户之间的单聊、消息持久化和历史查询。此时先把“发一条消息、另一个窗口看到、刷新后还在”做通。若最小链路不稳定，加入 MQ 或 Redis 只会让问题更难定位。</p>
+<h3 id="heading-9">4.2 第二步补业务规则</h3>
+<p>先加发送状态、原编号重试和历史分页，再加好友申请与单聊创建，接着做群聊和成员权限。群聊完成后，一套会话与消息模型就同时承载单聊、群聊，避免为群消息重新做一套保存和查询协议。</p>
+<p>然后解决断线补齐、多设备身份、设备撤销、浏览器缓存和设备 ACK。到这一步，系统已经涉及端到端的状态协调。</p>
+<h3 id="heading-10">4.3 第三步补工程组件和证据</h3>
+<p>把直接推送改为事务 Outbox，再通过 RocketMQ 解耦保存与推送；增加 Redis 可重建连接登记；增加 Netty 实时入口和慢连接限制；最后做完整 Docker 部署、浏览器可靠性测试及容量测量。</p>
+<p>这个顺序体现一个原则：<strong>先知道自己在修哪种失败，再加入对应机制。</strong> Outbox 解决“消息保存后投递任务丢失”；客户端幂等解决“保存结果未知后重复提交”；设备 ACK 解决“不同设备的持久处理进度”；它们互相配合，但不能互相替代。</p>
+</section>
+<section class="chapter" data-chapter="5"><h2 id="chapter-5">5 数据库设计与关键编号</h2>
+<h3 id="heading-11">5.1 先分清六个常见编号</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>谁产生</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>conversationId</code></td>
+<td>服务端数据库</td>
+<td>标识一个单聊或群聊</td>
+</tr>
+<tr>
+<td><code>clientMessageId</code></td>
+<td>发送端浏览器</td>
+<td>标识一次逻辑发送，重试保持不变</td>
+</tr>
+<tr>
+<td><code>messages.id</code></td>
+<td>MySQL 自增</td>
+<td>标识已保存消息，供去重和关联</td>
+</tr>
+<tr>
+<td><code>messages.seq</code></td>
+<td>会话事务内递增</td>
+<td>表示同一会话的顺序与同步位置</td>
+</tr>
+<tr>
+<td><code>deviceId</code></td>
+<td>服务端</td>
+<td>标识用户的一个浏览器设备身份</td>
+</tr>
+<tr>
+<td><code>generation</code></td>
+<td>当前协议下由客户端提出并由服务端建立绑定</td>
+<td>区分某个登录和成员范围内的缓存实例</td>
+</tr>
+</tbody></table>
+<p><code>messages.id</code> 是全局消息表的标识；<code>seq</code> 只在一个会话内有意义。会话甲的 seq=20 和会话乙的 seq=20 不冲突。时间戳用于显示和分析，消息排序以 <code>seq</code> 为准。</p>
+<p>后端把很多 long 类型编号序列化为字符串；前端比较序号使用 <code>BigInt</code>，避免把 Java long 直接当 JavaScript Number 处理而损失精度。</p>
+<h3 id="heading-12">5.2 业务表怎样关联</h3>
+<pre><code class="language-text">users
+ ├── login_sessions ── devices
+ ├── friendships
+ ├── friend_requests
+ └── conversation_members ── conversations
+                                  ├── messages ── outbox_events
+                                  │                 ├── mq_publication_attempts
+                                  │                 └── mq_consumption_attempts
+                                  └── device_sync_generations
+                                           └── device_sync_batches
+</code></pre>
+<p>图中表达关联，不是所有外键和字段的完整清单。</p>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>主要字段或约束</th>
+<th>业务含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>users</code></td>
+<td>username 唯一、password_hash</td>
+<td>账号与昵称</td>
+</tr>
+<tr>
+<td><code>login_sessions</code></td>
+<td>token_hash、device_id、browser_state_id、expires_at、revoked_at</td>
+<td>有效登录与登录范围</td>
+</tr>
+<tr>
+<td><code>devices</code></td>
+<td>user_id 与 client_device_key 唯一</td>
+<td>设备身份、活动与撤销</td>
+</tr>
+<tr>
+<td><code>conversations</code></td>
+<td>type、last_seq、direct_pair_key、group_name、status</td>
+<td>统一承载单聊和群聊</td>
+</tr>
+<tr>
+<td><code>conversation_members</code></td>
+<td>会话与用户联合主键、joined_seq、membership_version、status</td>
+<td>成员权限和本次加入的可见起点</td>
+</tr>
+<tr>
+<td><code>messages</code></td>
+<td>会话与序号唯一、发送者与客户端编号唯一</td>
+<td>消息事实与幂等边界</td>
+</tr>
+<tr>
+<td><code>friend_requests</code></td>
+<td>申请客户端编号唯一、待处理用户对唯一</td>
+<td>申请状态与重复控制</td>
+</tr>
+<tr>
+<td><code>friendships</code></td>
+<td>user_id 与 friend_id 联合主键</td>
+<td>双向关系各保存一行</td>
+</tr>
+<tr>
+<td><code>outbox_events</code></td>
+<td>message_id 唯一、status、lease_token、lease_until</td>
+<td>消息对应的后台投递任务</td>
+</tr>
+<tr>
+<td><code>device_sync_generations</code></td>
+<td>用户、设备、登录、会话、成员版本、ack_seq</td>
+<td>当前缓存代次的确认进度</td>
+</tr>
+<tr>
+<td><code>device_sync_batches</code></td>
+<td>generation 与范围唯一</td>
+<td>服务端实际发放的可确认批次</td>
+</tr>
+<tr>
+<td>两张 MQ 审计表</td>
+<td>event_id、状态、时间、MQ 消息 ID</td>
+<td>发布与消费尝试证据</td>
+</tr>
+</tbody></table>
+<p>另有 <code>websocket_tickets</code> 保存一次性连接票据的哈希和过期时间。</p>
+<h3 id="heading-13">5.3 消息表为什么需要两个唯一约束</h3>
+<pre><code class="language-sql">UNIQUE (conversation_id, seq)
+UNIQUE (sender_id, client_message_id)
+INDEX idx_messages_history (conversation_id, seq DESC)
+</code></pre>
+<p>第一个约束保证同一会话不能出现两条相同序号的消息。第二个约束保证同一发送者的同一逻辑发送不能保存两次。历史索引支持“在某会话中，查询比指定序号更早的消息”。</p>
+<p>代码在事务里先查重复请求，用于返回既有消息并检测内容冲突；数据库唯一约束则是并发情况下的最终防线。不能因为写了 <code>if (previous == null)</code> 就省掉唯一约束。</p>
+<p><code>payload_hash</code> 保存由会话编号和正文算出的 SHA-256。如果相同客户端编号改了正文或会话，服务端返回冲突，不会把它当成合法重试。</p>
+<h3 id="heading-14">5.4 Flyway 怎样记录项目成长</h3>
+<p>V1 建用户与登录；V2 建会话、成员、消息与票据；V3 加好友；V4 扩展群与成员版本；V5 加设备及撤销；V6 加设备 ACK；V7 加事务 Outbox；V8 加 RocketMQ 发布状态及审计。</p>
+<p>这组迁移说明项目是逐步扩展的。后续升级应新增迁移并处理数据兼容，不能直接修改已经执行过的旧迁移来假装所有环境都重新建库。旧数据中的 <code>COMPLETED</code> 记录有早期直接推送语义，不能拿来证明 MQ 已发布。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/resources/db/migration">数据库迁移目录</a>。</p>
+</section>
+<section class="chapter" data-chapter="6"><h2 id="chapter-6">6 登录 设备与连接鉴权</h2>
+<h3 id="heading-15">6.1 登录使用什么方案</h3>
+<p>当前采用数据库登录会话和 HttpOnly Cookie，没有使用 JWT，也没有把密码或登录 token 放进 Redis。</p>
+<p>用户提交账号、密码、浏览器生成的设备键与设备名。<code>AuthService.login</code> 查账号，用 BCrypt 校验密码；校验通过后生成 32 字节安全随机 token，把 token 的 SHA-256 哈希存入 MySQL，将明文 token 通过 <code>CHAT_SESSION</code> Cookie 发给浏览器。</p>
+<p>密码哈希和 token 哈希用途不同。BCrypt 用于校验用户输入密码；SHA-256 用于保存高随机会话 token 的摘要。数据库不需要保留明文 token 才能识别后续请求。</p>
+<p>Cookie 设置 <code>HttpOnly</code>、<code>SameSite=Strict</code>、<code>Path=/api</code>，登录有效期为 12 小时。本地演示采用 HTTP，当前 Cookie 没有设置 <code>Secure</code>。公网部署需要另外处理 HTTPS、Cookie 安全属性及完整上线配置，不能把本地演示直接称为生产级登录体系。</p>
+<h3 id="heading-16">6.2 登录用户 用户设备与连接是三层概念</h3>
+<p>Alice 是一个用户；A1、A2 是她的不同设备；A1 中多个页面可能各自建立 WebSocket，但共享同一个浏览器登录。</p>
+<p>同一设备新登录会撤销该设备旧会话，另一个设备的登录继续有效。登录返回的公开 <code>loginId</code> 对应 <code>browser_state_id</code>，用来隔离本次页面和缓存状态。它不是登录凭证。</p>
+<p>前端请求带 <code>X-Chat-Login</code>，服务端对照当前 Cookie 对应的登录范围。这样，旧页面在 Cookie 轮换后不会无意中借新 Cookie 操作另一个登录身份。前端也会忽略已经过时的异步响应。</p>
+<h3 id="heading-17">6.3 WebSocket 为什么需要一次性票据</h3>
+<p>浏览器实时连接与 <code>/api</code> Cookie 的路径和传递方式不同，项目没有把长期登录 token 塞进 WebSocket URL。</p>
+<p>前端先通过已登录 HTTP 请求调用 <code>/api/ws-tickets</code>，获得有效期 60 秒的一次性票据。连接 <code>/ws</code> 后，在 STOMP CONNECT 的 <code>x-chat-ticket</code> 头中提交票据。服务端事务内锁定并删除票据，再根据票据关联的登录检查身份，创建 <code>SocketUser</code>。</p>
+<p>票据使用一次后不能重复使用。WebSocket TCP 握手成功也不等于用户已经通过应用层鉴权；Netty 另有鉴权超时限制。</p>
+<h3 id="heading-18">6.4 为什么发送和出站时还检查登录</h3>
+<p>连接建立后，用户可能退出登录，也可能从 A1 撤销 A2。若只在 CONNECT 检查一次，旧连接可能继续操作。</p>
+<p>项目在实时入站拦截器、实际业务处理以及出站处理前继续检查登录。设备撤销事务提交后会触发事件，尝试关闭相关连接；即使关闭动作失败，后续数据库鉴权仍会拒绝访问。发送事务还锁有效登录行，让撤销与排队发送有明确的先后关系。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/auth/AuthService.java">AuthService</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/auth/AuthController.java">AuthController</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/auth/AuthRequestFilter.java">AuthRequestFilter</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/WebSocketTicketService.java">WebSocketTicketService</a>。</p>
+</section>
+<section class="chapter" data-chapter="7"><h2 id="chapter-7">7 Netty 与 STOMP 怎样配合</h2>
+<h3 id="heading-19">7.1 为什么保留两个端口</h3>
+<p>8080 处理登录、好友、群、历史、同步和 ACK 等 HTTP 请求；8081 由 Netty 接收 <code>/ws</code> 实时连接。在 Docker 中，浏览器只访问 5180，Nginx 根据路径转发，因此页面不用直接管理两个后端地址。</p>
+<p>这不是两个后端微服务。二者属于同一个 Java 应用，复用同一套业务 Service、数据库和鉴权逻辑。</p>
+<h3 id="heading-20">7.2 实时协议如何分工</h3>
+<p>WebSocket 提供长连接双向传输，STOMP 约定消息命令、头和目的地。Spring 把目的地映射到处理方法。</p>
+<table>
+<thead>
+<tr>
+<th>STOMP 目的地</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/app/chat/send</code></td>
+<td>客户端提交一条发送</td>
+</tr>
+<tr>
+<td><code>/app/chat/ready</code></td>
+<td>订阅建立后的就绪往返</td>
+</tr>
+<tr>
+<td><code>/user/queue/messages</code></td>
+<td>当前用户的消息</td>
+</tr>
+<tr>
+<td><code>/user/queue/receipts</code></td>
+<td>当前用户的保存确认</td>
+</tr>
+<tr>
+<td><code>/user/queue/errors</code></td>
+<td>当前用户的业务错误</td>
+</tr>
+<tr>
+<td><code>/user/queue/ready</code></td>
+<td>当前连接就绪响应</td>
+</tr>
+</tbody></table>
+<p>客户端不能随意向别人的队列或任意会话主题订阅。服务端使用用户私有目的地，并在实际出站时检查消息权限。</p>
+<p>前端先订阅四个私有队列，再发 READY。收到 READY 后才显示实时已连接，避免仅 CONNECTED 就误以为所有订阅已准备好。</p>
+<h3 id="heading-21">7.3 Netty Pipeline 做了什么</h3>
+<p><code>NettyWebSocketServer</code> 建立接收线程组和 I/O 线程组，并为连接装配 Pipeline：HTTP 解码、HTTP 聚合、升级请求校验、写入保护、WebSocket 协议处理、帧聚合、STOMP 桥接。</p>
+<p><code>UpgradeGuard</code> 检查请求方法、路径和浏览器 Origin。握手后创建 <code>NettyWebSocketSession</code>，把 Netty 的异步 Channel 适配为 Spring 需要的 WebSocketSession，再把帧交给原有 STOMP 层。</p>
+<p><strong>不要在 Netty I/O 线程里执行阻塞 SQL。</strong> 这些线程负责很多连接的收发；某条 SQL 卡住时，不能连带拖住其他连接。</p>
+<h3 id="heading-22">7.4 每连接虚拟线程与有界队列</h3>
+<p>每个连接有一个 <code>NettyStompConnection</code>、一个有界入站队列和一个 Java 虚拟线程。I/O 线程只负责接收和入队，虚拟线程按序处理该连接帧。</p>
+<p>第七轮使用 <code>ConnectionInboundExecutor</code>，让 Spring 入站处理继续在该连接工作线程内完成，避免再次放到一个共享单线程队列。这样，A 连接的慢处理不必阻塞 B 连接的 READY；同一连接内仍保持 SUBSCRIBE、READY、SEND 的先后关系。</p>
+<p>虚拟线程可以使阻塞等待不必为每条连接长期占一个独立平台线程，但它不会增加数据库吞吐，也不会取消连接池、行锁或 CPU 限制。当前容量失败就说明“用了虚拟线程”不等于“吞吐目标已达到”。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/transport/NettyWebSocketServer.java">NettyWebSocketServer</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/transport/NettyStompConnection.java">NettyStompConnection</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/ChatWebSocketConfig.java">ChatWebSocketConfig</a>。</p>
+</section>
+<section class="chapter" data-chapter="8"><h2 id="chapter-8">8 一条消息怎样正确保存</h2>
+<h3 id="heading-23">8.1 Controller 负责入口 Service 负责规则</h3>
+<p><code>ChatSocketController</code> 接收 SEND，解析会话编号，从服务器 Principal 获取真实发送者，调用 Service，最后返回保存回执。</p>
+<p>请求正文不提供可信的发送者身份。即使攻击者在 JSON 中填写别人的 userId，业务也不能据此替换当前用户。</p>
+<p><code>ChatService.sendAuthenticated</code> 先锁定有效登录，再调用消息保存逻辑。<code>send</code> 检查客户端编号、正文长度、会话是否存在、是否为有效成员，然后执行幂等判断和写入。</p>
+<h3 id="heading-24">8.2 事务内部的关键顺序</h3>
+<p>下面是<strong>简化逻辑</strong>，用于对照完整源码：</p>
+<pre><code class="language-java">@Transactional
+public StoredMessage sendAuthenticated(SocketUser sender, Request request) {
+    lockAndCheckActiveLogin(sender);
+    long lastSeq = lockConversation(request.conversationId());
+    requireCurrentMember(sender, request.conversationId());
+    Message old = findBySenderAndClientId(sender, request.clientMessageId());
+    if (old != null) {
+        requireSameConversationAndPayload(old, request);
+        requireStillReadable(old, sender);
+        return old;
+    }
+    long nextSeq = lastSeq + 1;
+    updateConversationSequence(nextSeq);
+    Message saved = insertMessage(nextSeq, request);
+    insertOutbox(saved.id());
+    return saved;
+}
+</code></pre>
+<p>会话序号来自 <code>SELECT last_seq FROM conversations WHERE id=? FOR UPDATE</code>。事务持有会话行锁，分配序号、更新 <code>last_seq</code>、插入消息与 Outbox，最后一起提交。任一步失败，前面写入也回滚。</p>
+<p>例如 Alice 和 Bob 同时发消息，先获得锁的一方分配 101，后获得锁的一方读取已提交值后分配 102。系统不要求根据两台电脑的本地时间判断谁先发。</p>
+<h3 id="heading-25">8.3 为什么锁也是性能代价</h3>
+<p>会话行锁让发送、成员变化、历史权限快照和 ACK 检查有明确顺序，但同一会话的相关事务会竞争同一行。</p>
+<p>当前 ACK 也要锁登录和会话。高频发送时，消息保存和确认可能互相等待。重复鉴权会增加查询次数。这些是需要测量的潜在成本，不能只因代码里有锁就断定它是已证实的唯一性能根因。</p>
+<h3 id="heading-26">8.4 Spring 事务有一个重要细节</h3>
+<p>事务由 Spring 代理建立。当前 Controller 从 Bean 外部调用已标注事务的 <code>sendAuthenticated</code>，因此进入方法后已经在事务中；它内部调用 <code>send</code> 时继续使用这个已有事务。</p>
+<p>不要误解为“在同一对象里调用另一个带注解方法，就一定会再经过事务代理”。继续开发时，要先看实际外部入口是否有事务，不要机械地给私有方法加注解。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/ChatSocketController.java">ChatSocketController</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/ChatService.java">ChatService</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/ChatMapper.java">ChatMapper</a>。</p>
+</section>
+<section class="chapter" data-chapter="9"><h2 id="chapter-9">9 发送状态与重试幂等</h2>
+<h3 id="heading-27">9.1 为什么需要结果未知</h3>
+<p>页面有“发送中”“已保存”“结果未知”“发送失败”等状态。没有在规定时间内收到确认，不能直接解释为数据库没有保存。</p>
+<pre><code class="language-text">新建逻辑发送
+    |
+    v
+发送中 ---- 收到保存回执或既有消息回显 ----&gt; 已保存
+    |
+    +---- 超时或在途断线 ----&gt; 结果未知
+    |
+    +---- 明确错误 ----------&gt; 发送失败
+
+结果未知或可重试失败 -- 使用原 clientMessageId --&gt; 再次发送
+</code></pre>
+<p>前端发送确认超时目前为 8 秒。确认回来时通过原编号匹配消息，不能清空用户已经开始写的下一条草稿。</p>
+<h3 id="heading-28">9.2 保存了但确认丢了会发生什么</h3>
+<p>假设消息 M 已入库，SAVED 回执丢失。用户点击“原编号重试”，服务端找到 <code>(sender_id, client_message_id)</code> 对应旧行，校验会话和 payload_hash 一致后返回原消息，不再插入，也不再新建 Outbox。</p>
+<p>如果用户主动重新输入同样文字并点击发送，前端会产生新的客户端编号，业务把它视为另一条消息。这是正确行为，因为相同正文并不能证明相同意图。</p>
+<h3 id="heading-29">9.3 三个层次的去重</h3>
+<p>服务端保存去重由发送者与客户端编号唯一约束控制；Outbox 一条消息一个事件由 <code>message_id</code> 唯一控制；客户端收到 MQ 重投或补齐结果时按数据库消息 ID 合并。</p>
+<p>这支持“重复请求只保存一次”和“重复送到页面后只显示一条”，不等于整个网络系统实现了端到端恰好一次。MQ、WebSocket 与 HTTP 仍可能重复传输。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/views/ChatView.vue">ChatView 发送与回执逻辑</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/api/chat.ts">前端实时客户端</a>。</p>
+</section>
+<section class="chapter" data-chapter="10"><h2 id="chapter-10">10 好友与群聊怎样实现</h2>
+<h3 id="heading-30">10.1 好友申请是一台状态机</h3>
+<p>好友申请从 <code>PENDING</code> 进入 <code>ACCEPTED</code> 或 <code>REJECTED</code>。只有收件人能处理；已拒绝不能再改成接受；重复提交相同决定可以返回原结果。</p>
+<p>同一申请人的 <code>client_request_id</code> 唯一，避免超时重试产生多条同一申请。数据库还通过生成列 <code>pending_pair_key</code>，限制同一对用户同时只有一条待处理申请，申请结束后则允许新申请。</p>
+<p>接受时在同一个事务内写两条关系：Alice→Bob 和 Bob→Alice，再更新申请状态。写操作先按用户 ID 的固定顺序锁两条用户行，减少双方同时操作时交叉加锁的风险。</p>
+<h3 id="heading-31">10.2 单聊为什么只建立一个</h3>
+<p>两人的用户 ID 排序后组成 <code>minId:maxId</code>，存入唯一的 <code>direct_pair_key</code>。Alice 点“发消息”和 Bob 点“发消息”得到同一键，因此打开同一单聊。</p>
+<p>单聊创建先验证双向好友关系，再查已有会话；没有才插入会话和两个成员。当前没有删除好友功能，不要把好友申请、接受和查询概括为已经做完所有社交管理能力。</p>
+<h3 id="heading-32">10.3 群聊复用同一套消息模型</h3>
+<p>群聊仍是 <code>conversations</code> 中的一行，只是 <code>type=GROUP</code>，额外保存群名、群主、状态和创建请求信息。<code>conversation_members</code> 保存角色、状态、加入起点和成员版本。</p>
+<p>创建群时至少选一名好友，最多 49 名，群主自动加入，总人数上限 50。创建请求也带随机编号和 payload_hash，响应丢失时原编号重试不会多建一个群；相同群名则允许存在多个独立群。</p>
+<p>群主可邀请自己的好友、移除成员和解散群。普通成员可退出。当前不支持转让群主，群主不能直接退出或移除自己。</p>
+<h3 id="heading-33">10.4 joined_seq 与 membership_version 的作用</h3>
+<p>假设群最后序号是 100，Carol 这时被邀请，她的 <code>joined_seq</code> 设为 101。查询、补齐、重试结果返回和实时出站都需要遵守 <code>seq &gt;= joined_seq</code>，所以 Carol 看不到加入前的消息。</p>
+<p>Carol 退出后再加入，旧成员行重新激活时 <code>membership_version</code> 增加，<code>joined_seq</code> 重新设置。旧版本的本地草稿、缓存和 ACK 不能冒充本次身份。</p>
+<p>这里要区分“禁止服务端继续提供历史”和“删除已经合法下载的副本”。退出或撤权无法保证远程抹去用户以前保存的所有内容。</p>
+<h3 id="heading-34">10.5 为什么加入和发送要锁同一会话行</h3>
+<p>如果加入读 last_seq 和发送递增 seq 完全独立，边界可能模糊：一条消息究竟属于加入前还是加入后？共同的会话行锁给出明确提交顺序，确定新成员从哪个序号开始有权读取。</p>
+<p>成员被移除后，不能只把页面按钮隐藏。HTTP 查询、实时入站和实际出站都必须检查当前成员状态。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/friend/FriendService.java">FriendService</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/group/GroupService.java">GroupService</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/group/GroupMapper.java">GroupMapper</a>。</p>
+</section>
+<section class="chapter" data-chapter="11"><h2 id="chapter-11">11 历史分页与断线补齐</h2>
+<h3 id="heading-35">11.1 查旧历史与补新消息方向不同</h3>
+<p>“加载更早消息”向更小的序号查询，使用 <code>beforeSeq</code>；断线补齐向更大的序号查询，使用 <code>afterSeq</code>。不要用一个最大序号变量同时代表两种分页方向。</p>
+<p>历史查询关键条件如下，<strong>片段省略了实际权限关联与返回字段</strong>：</p>
+<pre><code class="language-sql">WHERE conversation_id = :conversationId
+  AND seq &lt; :beforeSeq
+ORDER BY seq DESC
+LIMIT :pageSizePlusOne
+</code></pre>
+<p>联合索引先限定会话，再定位序号范围；<code>limit+1</code> 判断是否有下一页。后端取到倒序结果后，返回给页面时按序号升序排列，便于聊天阅读。前端通常每页 50 条；后端历史查询限制最多 100 条。</p>
+<p>与深 OFFSET 分页相比，这种方式用上一页边界继续定位，不需要把页码转换为越来越大的跳过数量。索引是否被实际优化器采用，应结合执行计划核实，不能只因为写了索引就宣称任意查询都快。</p>
+<h3 id="heading-36">11.2 为什么不能把最大已见序号作为同步位置</h3>
+<p>假设本地连续到 100，断线期间产生 101 到 104，重连时实时先收到 105。页面可以显示 105，但连续游标必须仍为 100。</p>
+<pre><code class="language-text">本地存在       98  99  100              105
+本地缺失                  101 102 103 104
+连续游标                100
+最大已见序号                              105
+</code></pre>
+<p>补齐接口从 100 后面取回消息，合并后若 101 到 105 都存在，游标才能推进到 105。若直接跳到 105，再请求 <code>afterSeq=105</code>，缺失的四条就永远被跳过。</p>
+<h3 id="heading-37">11.3 固定 throughSeq 怎样避免追不完</h3>
+<p>补齐第一批时，服务端捕获本轮上界，例如 225。客户端后续页都请求到 225 为止：101～150、151～200、201～225。期间出现的 226 以后消息留到下一轮。</p>
+<p>没有固定上界时，持续聊天会让终点不断增长，补齐任务可能无法判定完成。每一页仍要复查权限与 <code>membershipVersion</code>，不能把旧游标当成永久授权。</p>
+<h3 id="heading-38">11.4 首次打开为什么只取最新一页</h3>
+<p>首次没有缓存时，项目先取最新 50 条并建立基线。假设会话有 500 条，首屏是 451～500，基线是 450，当前连续范围是从基线之后到 500。</p>
+<p>这不表示设备实际下载过 1～450。旧历史是有意没有首次下载的部分，用户可以继续向前分页。断线补齐的完整性应围绕已建立的本地范围来理解，不能说“每个设备启动时都自动拥有全部历史”。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/api/conversationSync.ts">ConversationSync</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/ChatService.java">ChatService 的 history 与 sync</a>。</p>
+</section>
+<section class="chapter" data-chapter="12"><h2 id="chapter-12">12 浏览器本地事务与刷新恢复</h2>
+<h3 id="heading-39">12.1 为什么不能只放 Vue 内存</h3>
+<p>内存状态在刷新或关闭页面后消失。sessionStorage 能辅助同标签页刷新，但不足以承担跨浏览器关闭后的完整消息快照。项目使用 IndexedDB 保存消息、连续游标、历史分页状态、草稿和未确认发送。</p>
+<p>本地数据库名为 <code>chujian-cache-v1</code>，包含 <code>scopes</code>、<code>grants</code>、<code>conversations</code>、<code>ui</code> 四个 object store。可以把 object store 类比为浏览器中的表，但不要把它与 MySQL 当作同一个事务系统。</p>
+<h3 id="heading-40">12.2 缓存为什么需要这么多隔离字段</h3>
+<p>缓存绑定用户、设备、本次登录、会话、成员版本和缓存代次。账号相同但设备不同，进度不同；设备相同但换了登录，不能沿用旧页面状态；群相同但重新加入，权限范围也不同。</p>
+<p>页面先向服务端确认有效登录和可访问会话，再恢复缓存。当前不是“断网时先展示所有旧聊天”的离线产品模式，因为旧缓存本身不能证明当前权限仍有效。</p>
+<h3 id="heading-41">12.3 保存消息与保存游标必须在一起</h3>
+<p><code>LocalCache.saveSnapshot</code> 先检查登录范围与成员授权，再与旧快照合并，按消息 ID 去重，重新计算连续游标，将消息和游标写入同一条快照记录。</p>
+<p>成功的判定是 IndexedDB <strong>整个事务的 <code>complete</code></strong>，而不是某次 <code>put</code> 请求的 <code>success</code>。后面的写入失败可能使整个事务中止；若在单条请求成功时提前推进确认，就会出现“游标已前进，消息却没留下”。</p>
+<p>本地写使用 <code>durability: &#39;strict&#39;</code> 提示浏览器优先持久性，但它仍不等于物理磁盘永不损坏、系统永不清理数据。</p>
+<h3 id="heading-42">12.4 为什么第六轮要改快照保存调度</h3>
+<p>收到一条实时消息就保存一次完整快照，会在高频消息下产生大量重复序列化和本地事务排队。</p>
+<p>当前 <code>ChatView.saveCache</code> 对每个会话只保留一个在途快照保存。同一轮变化先合并；保存期间再收到消息，当前提交完成后再保存最新状态。快照版本未变化则跳过。</p>
+<p>这不是跳过消息，而是让后一个完整快照覆盖保存期间积累的状态。关键是本地持久游标只在保存成功后更新，不能用合并调度作为提前 ACK 的理由。</p>
+<h3 id="heading-43">12.5 撤销和迟到写入怎样处理</h3>
+<p>本地事务包含 <code>scopes/grants</code>，清理和保存通过同一组 store 串行。退出、成员失效时留下范围关闭或授权失效的标记，后来的旧页面保存会被拒绝，避免刚清理的数据又被迟到请求写回来。</p>
+<p>BroadcastChannel 只通知其他页面重新核验状态，不作为授权来源。一个页面收到“权限变化”消息，仍需要服务器确认。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/api/localCache.ts">LocalCache</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/views/ChatView.vue">ChatView 保存调度</a>。</p>
+</section>
+<section class="chapter" data-chapter="13"><h2 id="chapter-13">13 设备 ACK 协议</h2>
+<h3 id="heading-44">13.1 三个位置必须分开</h3>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th>所在位置</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cursor</code></td>
+<td>浏览器内存</td>
+<td>从本地基线起连续收齐的位置</td>
+</tr>
+<tr>
+<td><code>durableCursor</code></td>
+<td>本地提交成功后的页面状态</td>
+<td>对应已提交快照的位置</td>
+</tr>
+<tr>
+<td><code>ack_seq</code></td>
+<td>MySQL 设备代次记录</td>
+<td>服务端已接受的本设备连续批次确认</td>
+</tr>
+</tbody></table>
+<p>一般处理顺序是先内存收齐，再本地提交，再服务端 ACK。服务端 ACK 请求已提交但响应丢失时，页面显示状态可能落后于真实数据库状态，因此不能只看页面数字判断实际进度。</p>
+<h3 id="heading-45">13.2 为什么不是客户端直接报一个数字</h3>
+<p>客户端直接说“我已经到 100000”，服务端无法知道这是否属于当前身份、当前缓存代次或实际发放过的范围。项目通过 generation 和 batchId 约束声明。</p>
+<p>generation 绑定用户、设备、登录、会话和成员版本；batchId 对应服务端实际发放的 from_seq 到 to_seq。初始化基线由服务端查询最新一页决定，客户端不能随意选择一个很大的 baseline。</p>
+<h3 id="heading-46">13.3 完整确认过程</h3>
+<ol>
+<li><code>DeviceAck.confirm</code> 从 <code>LocalCache.committed</code> 读取已提交快照，不拿内存 cursor 代替。</li>
+<li>查询当前服务端代次；需要初始化时提交 generation 和 expectedGeneration。</li>
+<li>expectedGeneration 相当于比较条件，保证迟到初始化不能覆盖更晚建立的代次。</li>
+<li>客户端领取最多 50 条的批次，得到 batchId、范围和消息。</li>
+<li>再次读已提交快照，确认本地连续游标达到批次结束，且每条 seq 对应的数据库消息 ID 一致。</li>
+<li>提交 generation、batchId、membershipVersion 与 throughSeq。</li>
+<li>服务端锁有效登录和会话，校验身份、当前成员、当前代次、批次归属和可衔接范围。</li>
+<li>用 <code>GREATEST(ack_seq, submittedSeq)</code> 推进，提交后返回。</li>
+</ol>
+<p>这套协议不把浏览器当成不可伪造的证明设备。服务端能验证凭证、绑定和批次范围，不能证明客户端代码未被篡改、用户实际阅读或存储以后不会被清除。</p>
+<h3 id="heading-47">13.4 两种不一致怎样恢复</h3>
+<p><strong>本地领先、服务端落后。</strong> 继续使用已提交快照核对服务端批次，再确认。ACK 响应丢失时保留同一批次重试；服务端只向前推进，重复确认不倒退。</p>
+<p><strong>服务端领先、本地落后。</strong> 不把服务端 ack_seq 直接覆盖为本地 cursor。完整但较旧的快照从本地位置继续补齐；本地缺失或损坏时建立新缓存代次，按初始化规则重新取最新一页，旧代次随后失效。</p>
+<p>浏览器清理缓存与 Java 接受 ACK 是两个独立事务，无法跨网络原子提交。generation 的意义在于让旧确认不控制新缓存的进度，而不是宣称消除了跨系统全部竞态。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/frontend/src/api/deviceAck.ts">DeviceAck</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/DeviceSyncService.java">DeviceSyncService</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/DeviceSyncMapper.java">DeviceSyncMapper</a>。</p>
+</section>
+<section class="chapter" data-chapter="14"><h2 id="chapter-14">14 事务 Outbox 怎样防止投递任务丢失</h2>
+<h3 id="heading-48">14.1 直接保存后发 MQ 有什么窗口</h3>
+<p>如果先提交消息，再调用 MQ，Java 可能在两步之间退出。消息存在，投递任务却没有可靠记录。反过来先发 MQ 再保存，可能 MQ 消费时消息不存在，甚至消息事务最终回滚。</p>
+<p>当前做法是在同一个 MySQL 事务里写消息和 Outbox。事务回滚时二者都不存在；提交后二者都存在，后台能继续发现任务。这里使用的是数据库事务 Outbox，不是 RocketMQ 事务消息或跨数据库与 MQ 的两阶段提交。</p>
+<h3 id="heading-49">14.2 事件状态怎样变化</h3>
+<pre><code class="language-text">PENDING -- 工作线程领取 --&gt; PROCESSING -- MQ SEND_OK 且更新成功 --&gt; PUBLISHED
+   ^                           |
+   |                           +-- 失败但仍可重试
+   +---------------------------+
+
+超过尝试上限 --&gt; FAILED -- 经检查后人工重放 --&gt; 再进入处理
+</code></pre>
+<p>PROCESSING 租约过期后也可能重新领取；达到尝试上限则进入 FAILED。当前默认最多尝试 5 次，退避基数 1 秒、上限 30 秒，租约 15 秒。失败不是无限自动重试，因此持续故障仍需要监控、检查和人工处置。</p>
+<h3 id="heading-50">14.3 SKIP LOCKED 与租约各解决什么</h3>
+<p><code>SELECT ... FOR UPDATE SKIP LOCKED</code> 在短事务里领取一个当前可处理事件。多个工作线程竞争时，跳过其他线程已经锁定的行。</p>
+<p>领取时写入随机 <code>lease_token</code> 和 <code>lease_until</code>。MQ 网络调用发生在领取事务结束后，避免网络等待长期占用数据库行锁。</p>
+<p>假设线程 A 卡住，租约到期后 B 重新领取。A 后来恢复并尝试写完成状态，更新条件必须同时匹配 PROCESSING、A 的令牌与未过期时间。旧令牌不匹配就无法覆盖 B 的新结果，这就是防止过期持有者写回。</p>
+<h3 id="heading-51">14.4 为什么第七轮改为四个发布工作线程</h3>
+<p>原先发布等待容易积压。当前默认最多四个线程，每个任务最多连续处理 20 个事件，使用 <code>SynchronousQueue</code>，不积累等待中的本地发布任务。</p>
+<p>重要的是<strong>工作线程真正开始执行后才领取数据库任务</strong>，防止大量已领取事件排在本地队列里，没发送就耗完租约。线程忙时轮询停止继续提交，而不是无限堆积。</p>
+<p>并行发布允许到达顺序变化，客户端仍必须排序、去重和补齐。四个线程也会增加空队列轮询开销，不应单纯认为线程越多越好。</p>
+<h3 id="heading-52">14.5 SEND_OK 后为什么还会重复</h3>
+<p>MQ 已经存储，Java 在更新 PUBLISHED 前退出，数据库仍显示未完成。租约到期后再次发布，同一个业务事件可能对应多个 MQ 副本。</p>
+<p>这就是 Outbox 的取舍：允许重复，避免依赖一次网络调用实现“绝不重复也绝不丢”。后续按原 messageId 处理，重复传播不能再次插入业务消息。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/outbox/OutboxQueue.java">OutboxQueue</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/outbox/OutboxWorker.java">OutboxWorker</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/outbox/OutboxMapper.java">OutboxMapper</a>。</p>
+</section>
+<section class="chapter" data-chapter="15"><h2 id="chapter-15">15 RocketMQ 怎样接入可靠消息链路</h2>
+<h3 id="heading-53">15.1 MQ 中传递什么</h3>
+<p>当前 MQ Envelope 包含版本、Outbox 事件 ID、数据库消息 ID。消费者收到后查回 MySQL，验证事件存在、消息关联一致和 delivery_mode 正确，再获取真实正文。</p>
+<p>因此不能用任意 MQ JSON 拼一个正文就绕过数据库消息与权限。MySQL 仍是业务事实来源。</p>
+<h3 id="heading-54">15.2 生产端成功怎样判断</h3>
+<p>使用 <code>DefaultMQProducer</code> 同步发送，等待返回状态。仅 <code>SEND_OK</code> 才作为本次成功发送的依据，随后记录发布结果并更新 Outbox。</p>
+<p>项目将 SDK 的同步发送失败重试次数设置为 0，让失败进入受控 Outbox 尝试与审计流程。但网络超时依然可能表示“服务端已接收、客户端没拿到结果”，因此不能用这个配置宣称不再出现重复。</p>
+<h3 id="heading-55">15.3 消费端为什么查库后再推送</h3>
+<p>使用 <code>DefaultMQPushConsumer</code>，CLUSTERING 消费模型，并发消费线程固定为 4，单次批大小为 1。消费到事件后查真实消息、检查关联，调用 <code>OutboxPublisher</code>。</p>
+<p><code>OutboxPublisher</code> 找出有权接收的在线用户，按用户名去重，向 Spring 用户私有队列提交。具体设备在出站阶段继续复查。</p>
+<p>重复消费不会再向 <code>messages</code> 写一条新消息；它可能重复提交实时帧，浏览器通过相同 messageId 合并。消费审计是尝试记录，不是一张“有了这行就绝不再次推送”的全局去重表。</p>
+<h3 id="heading-56">15.4 消费成功与设备 ACK 是两条进度</h3>
+<p>消费者返回成功意味着本次 Java 消费逻辑结束，不会等所有设备 ACK 再向 MQ 返回。离线设备由同步接口补齐，不能让一台关机设备长期拖住整个消费者。</p>
+<p>Broker 的消费 offset 与重投情况才能补充证明 MQ 确认；客户端 ACK 则证明协议内某个设备的持久处理声明。二者用途不同。</p>
+<h3 id="heading-57">15.5 当前为什么不能直接扩成多网关</h3>
+<p>现在只有一个 Java 进程，MQ 消费与本地连接在同一进程。若直接启动多个后端并放进同一个 CLUSTERING 组，一条 MQ 消息通常由其中一个消费者处理，而接收用户可能连接在另一个节点。</p>
+<p>Redis 记录了节点字段，也不会自动把数据转发过去。跨节点需要另行设计定向转发、节点通道或其他分发方案，并处理节点故障、重复和权限；当前未实现。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/mq/RocketMqTransport.java">RocketMqTransport</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java">OutboxPublisher</a>。</p>
+</section>
+<section class="chapter" data-chapter="16"><h2 id="chapter-16">16 Redis 连接登记与多端路由</h2>
+<h3 id="heading-58">16.1 为什么不能只保存 userId 到一条连接</h3>
+<p>如果使用 <code>userId -&gt; connection</code>，A2 登录后会覆盖 A1。当前以连接为单位登记，并记录 userId、deviceId、loginId、connectionId、nodeId 和 processInstance。</p>
+<p>同一个用户允许多个设备，同一设备允许多个连接。进程实例编号随机生成，区分重启前后的记录，避免新进程错误清理旧进程以外的状态。</p>
+<h3 id="heading-59">16.2 Redis 存了哪些数据</h3>
+<p>连接记录为带 TTL 的 STRING，公开字段序列化为 JSON；本进程另有 ZSET 索引，以到期时间为 score。默认 TTL 45 秒，约每 10 秒核验和续期。</p>
+<pre><code class="language-text">chujian:chat:route:v1:&lt;node&gt;:&lt;process&gt;:conn:&lt;connection&gt;
+chujian:chat:route:v1:&lt;node&gt;:&lt;process&gt;:connections
+</code></pre>
+<p>Redis 不存密码、Cookie、WebSocket 票据或 sessionHash。连接 JSON 和 loginId 不能作为登录凭证。</p>
+<h3 id="heading-60">16.3 为什么用 Lua</h3>
+<p>注册、续期和删除需要比较记录所有权并同步维护连接键与索引。Lua 把比较和修改放在 Redis 的一次脚本执行中，避免“先 GET，随后另一个操作改了记录，再 DEL”这样的间隙。</p>
+<p>续期脚本只给值完全匹配的现有记录续期，不会直接创建不存在的连接；缺失时，Java 先确认本地传输与登录仍有效，再注册重建。删除也比较原记录，防止误删其他持有者的数据。</p>
+<h3 id="heading-61">16.4 Redis 挂了为什么仍能聊天</h3>
+<p><code>ConnectionRegistry.candidates</code> 先取 Redis 候选，再补入所有本地已知连接，使用集合合并。读取失败时短时退避并降级本地；恢复后后台协调器重新登记仍有效连接。</p>
+<p>无论 Redis 返回什么，最终仍查本地 Principal、真实 transport 与 MySQL 登录及成员权限。因此 Redis 索引缺失不会直接漏掉本地连接，脏记录也不会直接授予访问权限。</p>
+<p>这套设计强调可恢复和可验证。它没有证明减少了权限 SQL 或提高了容量，更没有完成跨节点路由。</p>
+<p><strong>要特别纠正一个简历表述：同步游标主要在浏览器 IndexedDB 和 MySQL 中，Redis 当前负责连接登记。</strong> 不能说“每个设备的可靠同步游标全放在 Redis”。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/routes/ConnectionRegistry.java">ConnectionRegistry</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/routes/RedisRouteStore.java">RedisRouteStore</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/resources/routes">Lua 脚本目录</a>。</p>
+</section>
+<section class="chapter" data-chapter="17"><h2 id="chapter-17">17 慢客户端隔离与资源边界</h2>
+<h3 id="heading-62">17.1 慢连接为什么会拖垮服务</h3>
+<p>客户端不读数据时，待发送帧会堆积；发送端产生速度超过处理速度时，待处理帧也会堆积。如果每层都用无界队列，堆积最终会变成内存耗尽，而不是明确的过载错误。</p>
+<p>项目同时限制连接总数、消息大小、入站帧数和字节、共享出站任务以及单连接写入积压。限制的是不同资源，不能用其中一层代替其他层。</p>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th>当前默认边界</th>
+<th>达到边界后的主要行为</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>TCP 连接准入</td>
+<td>512，包含尚未鉴权连接</td>
+<td>拒绝新增连接</td>
+</tr>
+<tr>
+<td>WebSocket 消息大小</td>
+<td>65536 字节</td>
+<td>协议或大小错误关闭</td>
+</tr>
+<tr>
+<td>每连接入站队列</td>
+<td>256 帧，262144 字节</td>
+<td>关闭异常积压连接</td>
+</tr>
+<tr>
+<td>共享出站执行器</td>
+<td>4 线程，200 个排队任务</td>
+<td>满时由提交者执行，形成压力</td>
+</tr>
+<tr>
+<td>每连接待写</td>
+<td>帧数与字节限制、Channel 可写检查</td>
+<td>关闭不可可靠写入的连接</td>
+</tr>
+<tr>
+<td>握手 鉴权 写入</td>
+<td>默认各有 10 秒相关限制</td>
+<td>超时关闭</td>
+</tr>
+</tbody></table>
+<p>实际判断还受协议开销、Netty 写缓冲水位等影响，不能把表中数字解释为每连接严格固定内存占用。</p>
+<h3 id="heading-63">17.2 关闭连接会不会永久丢消息</h3>
+<p>实时帧可能没送到，但已经入库的消息仍在 MySQL；正常客户端恢复连接后从自己的本地连续位置补齐。</p>
+<p>尚未入库的发送不会因为后来能补齐就自动成功。发送者必须保留原请求、确认结果，并在需要时使用原编号重试。因此保护策略与可靠恢复要一起设计。</p>
+<h3 id="heading-64">17.3 为什么不能只把队列调大</h3>
+<p>如果持续进入 100 条每秒，处理只能完成更少，队列只是延迟溢出并增加等待。稳定容量要求消费能力与负载相匹配；增大缓冲只能吸收合理突发。</p>
+<p>日志要记录关闭来源、队列帧数、字节、错误类型和时间，才能区分慢读、入站处理不足、鉴权超时或代理超时。项目避免在这些日志里记录消息正文、Cookie 和任意客户端关闭原因。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/transport/NettyGatewayProperties.java">NettyGatewayProperties</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/transport/NettyWebSocketSession.java">NettyWebSocketSession</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/transport/WebSocketWriteGuard.java">WebSocketWriteGuard</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/backend/src/main/java/com/example/chat/chat/BoundedChatExecutor.java">BoundedChatExecutor</a>。</p>
+</section>
+<section class="chapter" data-chapter="18"><h2 id="chapter-18">18 Docker 部署与亲手验收</h2>
+<h3 id="heading-65">18.1 完整环境如何组成</h3>
+<p>Compose 包含 Nginx 前端、Java 后端、MySQL、Redis、RocketMQ NameServer 和 Broker 六个常驻服务，另有一个为 Broker 存储目录准备权限的初始化容器。</p>
+<p>MySQL 和 Broker 使用独立数据卷；Redis 作为可重建索引不要求持久保存。启动按健康依赖等待，不能只因容器进程存在就判断业务已就绪。</p>
+<p>Nginx 对 <code>/api</code> 转发到 8080，对 <code>/ws</code> 转发到 8081，并设置 WebSocket 升级头和超时。后端容器替换后 IP 可能变化，配置使用 Docker DNS 解析恢复连接。</p>
+<h3 id="heading-66">18.2 启动步骤</h3>
+<p>先打开现有 Docker Desktop。在 PowerShell 中执行：</p>
+<pre><code class="language-powershell">Set-Location &#39;C:\Users\HW\Documents\Codex\2026-11-16\zhe\outputs\chat-system&#39;
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\start-stack.ps1 -SkipBuild
+</code></pre>
+<p><code>-SkipBuild</code> 复用已有构建。修改代码后需要去掉该参数进行构建，正常启动脚本不等于运行全部测试。</p>
+<p>浏览器访问 <code>http://127.0.0.1:5180/</code>。本地演示账号为 alice、bob、carol、dave，密码均为 <code>ChatDemo!2026</code>。这些是项目 README 中公开的本地演示凭据，不应作为公网账号配置。</p>
+<p>只读检查：</p>
+<pre><code class="language-powershell">powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\inspect-stack.ps1
+</code></pre>
+<p>停止完整演示环境并保留数据：</p>
+<pre><code class="language-powershell">powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\stop-stack.ps1
+</code></pre>
+<p>原开发环境在 5173，完整 Docker 环境在 5180，使用不同数据库。学习时先选一个环境，避免把一个页面的记录与另一个数据库混在一起。不要删除数据卷来“解决”启动或测试问题。</p>
+<h3 id="heading-67">18.3 三端手动验收</h3>
+<ol>
+<li>准备三个隔离浏览器身份：A1 登录 alice，A2 也登录 alice，B 登录 bob。使用独立持久浏览器配置文件；两个普通标签页通常共享 Cookie，不能自动算两台设备。</li>
+<li>打开同一个单聊，等“实时在线”和补齐完成。A1 发送一条，检查 A1、A2、B 中数据库消息编号相同且各显示一次。</li>
+<li>观察“已保存”“本地事务已保存至 N”“服务器已确认至 N”，解释三者分别在哪个系统提交。</li>
+<li>只将 A2 的浏览器网络设为 Offline，B 连续发送多条，检查 A1 仍收到。</li>
+<li>恢复 A2 网络，检查自动补齐且无重复；消息较少时可用 Network 中的 <code>/sync</code> 请求观察游标。</li>
+<li>A1 在设备管理中撤销 A2，检查 A2 不能继续使用旧连接，A1 与 B 继续可用。</li>
+<li>在好友和群聊页面验证申请、接受、建群、入群可见起点、移除后拒绝访问。</li>
+<li>刷新或重开原持久浏览器配置，检查登录仍有效时，缓存经权限核验后恢复。</li>
+</ol>
+<p>本操作会真实保存你发送的演示消息。不要把关闭全部隐私窗口后仍能恢复缓存当成保证，因为浏览器可能清理隐私会话存储。</p>
+<p>源码入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/deploy/stack-compose.yaml">Compose 配置</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/deploy/stack/nginx.conf">Nginx 配置</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/scripts/start-stack.ps1">启动脚本</a>。</p>
+</section>
+<section class="chapter" data-chapter="19"><h2 id="chapter-19">19 测试证据与性能结果</h2>
+<h3 id="heading-68">19.1 为什么只看页面正常还不够</h3>
+<p>页面上只有一条消息，可能只是内存去重，数据库已经重复；页面连续显示，可能本地事务没有提交；MQ 审计成功，可能 Broker 尚未确认；服务重启后能打开首页，也不代表设备进度和历史保持一致。</p>
+<p>所以验收需要交叉对照 SQL 行、实际 WebSocket 消息、IndexedDB 已提交记录、设备 ACK、MQ 进度、页面异常和数据清理。</p>
+<h3 id="heading-69">19.2 当前已经通过哪些验证</h3>
+<p>以第七轮最终构建和 2026 年 11 月 17 日凌晨的留存记录为准：</p>
+<table>
+<thead>
+<tr>
+<th>验证</th>
+<th>结果</th>
+<th>能支持的结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>全新目录编译后的相关 Java 测试</td>
+<td>58 项通过，0 失败和错误</td>
+<td>被选中的后端与传输回归通过</td>
+</tr>
+<tr>
+<td>真实 MQ 重复投递</td>
+<td>完整一次测试中 20 轮通过</td>
+<td>重复场景中的消息与客户端合并符合断言</td>
+</tr>
+<tr>
+<td>断线补齐</td>
+<td>完整一次测试中 20 轮通过</td>
+<td>单聊、群聊分别补齐 2500 条并核对</td>
+</tr>
+<tr>
+<td>IndexedDB 事务中止</td>
+<td>真实中止 3 次后回归通过</td>
+<td>失败时磁盘游标与 ACK 不提前</td>
+</tr>
+<tr>
+<td>后端容器替换与全栈重启</td>
+<td>通过</td>
+<td>该演示配置下数据、登录和进度恢复符合断言</td>
+</tr>
+<tr>
+<td>20 连接短测</td>
+<td>60 条消息的入库、WS、本地提交与 ACK 一致</td>
+<td>小规模短测链路完整</td>
+</tr>
+</tbody></table>
+<p>这些是具体范围内的证据，不是任意规模、任意故障组合或长期生产运行的保证。</p>
+<h3 id="heading-70">19.3 当前未通过的简历性能指标</h3>
+<p>500 个已鉴权连接能够建立，但开始目标 100 条每秒发送后，发送连接仍触发入站 256 帧上限并关闭，短时 Capacity 失败。目标 30 分钟 Full 因容量前置条件未通过，没有启动。</p>
+<p>最终构建新口径短测为 20 连接、60 条消息，约 4.924 条每秒，发送约 12.186 秒。P50 为 174.774ms，P95 为 213.924ms，P99 为 <strong>393.641ms</strong>。这不能替换成目标规模下的 P99，也没有达到 180ms。</p>
+<p>当前容器配额合计 4 CPU、4608MiB，宿主机共享；这不是一台经独立验证的专用 4 核 8GB 机器。容器配置和性能测量是两类证据。</p>
+<h3 id="heading-71">19.4 P99 到底在量什么</h3>
+<p>最终口径从服务端接受完整 WebSocket 文本帧进入连接队列时开始，到首个非发送者设备 ACK 的 MySQL 事务提交时结束，使用服务端单调时钟。</p>
+<p>它包括连接入站排队、STOMP 解码、鉴权、消息事务、Outbox/MQ、推送、浏览器本地提交和 ACK 请求处理。它不包括发送前客户端排队、此前网络传输与 WebSocket 分帧聚合；跨多个文本帧的 STOMP 消息采用完成该消息的文本帧时间，因此更早片段等待未计入。</p>
+<p>P99 表达样本中的高分位耗时，不是平均值，也不是最慢值。样本完整、负载完成和计时口径一致是解释它的前提。</p>
+<h3 id="heading-72">19.5 负载的实际形状</h3>
+<p>目标 500 连接场景是一个发送端、一个真实浏览器接收端，以及 498 个第三群成员的空闲设备连接。空闲连接会做 READY 往返保活与存活检查，但不代表 500 人同时活跃发送。</p>
+<p>Gatling 负责连接、定速发送与连接检查；浏览器负责真实接收、IndexedDB 提交与 ACK；脚本将多种记录汇总。不能仅靠 Gatling 发出了多少 SEND，就称端到端接收成功。</p>
+<h3 id="heading-73">19.6 重跑测试的方式和影响</h3>
+<pre><code class="language-powershell">powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify-round7.ps1 -Mode Smoke
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify-round7.ps1 -Mode Cache
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify-round7.ps1 -Mode Matrix
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify-round7.ps1 -Mode Capacity
+</code></pre>
+<p>这些不是本手册生成时新跑的测试，而是现有验收入口。脚本会生成新证据，部分模式替换后端或重启本套容器，测试期间不适合继续手工操作同一演示环境。Capacity 完整通过后才考虑 Full，不能把 Full 命令当作已经通过的结果。</p>
+<p>证据入口：<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/round7-capacity-2026-11-16.md">第七轮记录</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/evidence/round7-capacity-2026-11-16/validation-summary.json">最终汇总</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/evidence/round7-capacity-2026-11-16/final-tests.log">最终 Java 测试日志</a>、<a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/loadtest/src/test/java/com/example/chat/load/ChatStackSimulation.java">Gatling 场景</a>。</p>
+</section>
+<section class="chapter" data-chapter="20"><h2 id="chapter-20">20 实际迭代与排障复盘</h2>
+<h3 id="heading-74">20.1 原阶段与新电脑轮次是两套编号</h3>
+<p>原开发记录从 stage-0 到 stage-7c，描述功能逐步加入；新电脑迁移后的 round2 到 round7，描述恢复、传输、可靠性、部署和容量复验。不要把 stage-7c 和“第七轮”当成同一个阶段。</p>
+<p>本节按现有设计、迁移和验证记录梳理迭代顺序。不同阶段的实现、端口和测试条件应分别核对，避免用旧记录代替当前结论。</p>
+<table>
+<thead>
+<tr>
+<th>记录</th>
+<th>主要内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>stage-0 至 stage-3</td>
+<td>启动、登录、单聊、历史、发送确认与重试</td>
+</tr>
+<tr>
+<td>stage-4a 与 stage-4b</td>
+<td>好友、群聊、成员权限</td>
+</tr>
+<tr>
+<td>stage-5</td>
+<td>断线补齐与游标</td>
+</tr>
+<tr>
+<td>stage-6a 至 stage-6c</td>
+<td>设备、持久缓存、设备 ACK</td>
+</tr>
+<tr>
+<td>stage-7a 至 stage-7c</td>
+<td>Outbox、RocketMQ、Redis 登记</td>
+</tr>
+<tr>
+<td>恢复轮与 round2</td>
+<td>新电脑恢复、Netty 入口</td>
+</tr>
+<tr>
+<td>round3 与 round4</td>
+<td>慢连接保护、容量边界、分段测量</td>
+</tr>
+<tr>
+<td>round5</td>
+<td>完整 Docker 环境</td>
+</tr>
+<tr>
+<td>round6</td>
+<td>本地快照调度、保活、可靠性与负载验证</td>
+</tr>
+<tr>
+<td>round7</td>
+<td>关闭原因观测、入站调度、Outbox 并发、计时修正与回归</td>
+</tr>
+</tbody></table>
+<h3 id="heading-75">20.2 第七轮第一次失败说明了什么</h3>
+<p>首次容量复现中，发送连接积压到 256 帧，关闭码 1008；此前共享入站队列也达到 200 个任务。数据库最终保存 372 条，这些消息后来在浏览器本地提交并 ACK，其中实际 WebSocket 唯一消息为 227，其余经补齐进入缓存。</p>
+<p>它说明“最终补齐了已保存消息”和“目标负载完整完成”是两回事。计划 6000 条没有完成，不能把已 ACK 的 372 条延迟当作完整容量结果。</p>
+<p>Outbox 同时出现等待积压。根据观测，调整为连接工作线程内完成入站处理，并把 Outbox 改为受控并发发布。</p>
+<h3 id="heading-76">20.3 为什么优化后仍要承认失败</h3>
+<p>第二次容量复验中，共享入站拒绝记录为 0，Outbox 等待采样最多 2 条，但发送连接仍到 256 帧上限，只有 109 条完成入库与 ACK。局部积压改善并没有让目标场景通过。</p>
+<p>同时发现旧计时点位于取出连接队列之后，会漏算入站等待。最终改为入队时采集时间，后续短测采用新口径。因此不能拿两次旧样本 P99 与新短测做直接百分比改善宣传。</p>
+<h3 id="heading-77">20.4 测试工具也会有自己的故障</h3>
+<p>一次 Matrix 测试先完成 MQ 重复投递 20 轮，断线补齐第 19 轮辅助发送等待超时。辅助原生连接没有定时保活，日志出现异常断开；这些证据提示代理空闲超时等可能性，但没有证明唯一根因。</p>
+<p>随后给测试辅助连接加 READY 往返和关闭记录，限制失败截图等待时间，再从头完整运行 20 轮，而不是把前一次的 18 轮与后来的几轮拼成通过。</p>
+<p>排障时要区分产品代码、测试辅助连接、浏览器调度和基础环境。修复辅助工具不等于已经修复全部产品容量问题。</p>
+<h3 id="heading-78">20.5 下一步优化应该怎么做</h3>
+<p>先测单连接的每帧处理时间、重复鉴权 SQL、连接池等待、会话行锁等待、ACK 争用、空 Outbox 轮询与 CPU 配额影响。容量运行期间采集 SQL 摘要增量或合适的线程分析，再根据证据缩短热点路径。</p>
+<p>不要直接删鉴权、放大队列或改小负载来获得漂亮数字。涉及权限和顺序的改动，需要保留撤销、群成员边界、并发序号和设备 ACK 的回归。</p>
+</section>
+<section class="chapter" data-chapter="21"><h2 id="chapter-21">21 对照源码的学习与重建路线</h2>
+<h3 id="heading-79">21.1 第一遍按业务读</h3>
+<p>先运行三端演示，再读 <code>frontend/src/api/chat.ts</code>、<code>ChatSocketController</code>、<code>ChatService</code> 与 <code>ChatMapper</code>。目标是用自己的话讲出“发送 JSON 如何变成数据库消息”和“保存回执从哪里来”。</p>
+<p>随后读好友、群聊，再读 <code>ConversationSync</code>、<code>LocalCache</code>、<code>DeviceAck</code>。最后再读 Outbox、MQ、Redis 与 Netty。这样每次引入一个陌生组件，都能对应到已有业务问题。</p>
+<h3 id="heading-80">21.2 第二遍沿失败读</h3>
+<p>按以下场景逐个找到防线，先预测状态，再观察代码：</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>你应找到的关键位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>消息保存成功但回执丢失</td>
+<td>原 clientMessageId、数据库唯一约束、旧消息返回</td>
+</tr>
+<tr>
+<td>非成员猜到会话号</td>
+<td>Service 成员检查、SQL 可见范围</td>
+</tr>
+<tr>
+<td>成员被移除时消息已经排队</td>
+<td>出站 beforeHandle 再鉴权</td>
+</tr>
+<tr>
+<td>收到 105 但没有 101 至 104</td>
+<td>连续 cursor 与 <code>/sync</code></td>
+</tr>
+<tr>
+<td>IndexedDB 中止</td>
+<td>事务 complete/abort、durableCursor 不提前</td>
+</tr>
+<tr>
+<td>浏览器缓存被清掉</td>
+<td>generation 重建、不能直接采用服务端 ACK</td>
+</tr>
+<tr>
+<td>Outbox 发布成功后进程退出</td>
+<td>租约回收、重复发布、客户端去重</td>
+</tr>
+<tr>
+<td>Redis 重启清空</td>
+<td>本地补集、有效连接重新登记</td>
+</tr>
+<tr>
+<td>客户端不读取</td>
+<td>出站限制、关闭与重连补齐</td>
+</tr>
+</tbody></table>
+<h3 id="heading-81">21.3 真正动手完成的十二个练习</h3>
+<p>以下是学习任务，不是声称你已经完成的开发经历。建议在独立副本或明确隔离的练习环境操作，保留原数据和证据。</p>
+<ol>
+<li>不看正文画出一次发送的时序图，标出两个数据库系统和所有提交点。</li>
+<li>查询一个会话最新十条消息，对照 messageId、seq 和 clientMessageId，解释各自用途。</li>
+<li>重复提交同一逻辑发送，核对 SQL 只有一行；再改正文使用原编号，观察冲突。</li>
+<li>让一个非成员请求历史，解释为何错误响应不应泄露会话详细信息。</li>
+<li>给会话准备超过两页消息，观察 beforeSeq 变化和旧历史阅读位置。</li>
+<li>让一台设备断线，预测 afterSeq 与 throughSeq 的变化，再恢复验证。</li>
+<li>手动构造“先收到较大 seq”的学习输入，确认连续游标不会跨缺口；不要修改真实生产数据。</li>
+<li>用现有 Cache 验证入口观察本地事务中止，证明 ACK 未提前，再重试。</li>
+<li>撤销一台设备，找到数据库撤销、事务事件、连接关闭和后续请求拒绝的四处代码。</li>
+<li>跟踪一条 Outbox 从 PENDING 到 PUBLISHED，对照发布审计和消费审计，说明状态不同。</li>
+<li>阅读 Redis 四个 Lua 脚本，分别解释“先比较再修改”避免哪种竞态。</li>
+<li>只在练习分支或副本增加一个小能力，例如“会话内按消息号定位”，先写清权限和分页边界，再实现并验收。</li>
+</ol>
+<p>做完后，每个练习留下“预期、操作、实际结果、对应代码、未覆盖情况”。这比只记住术语更接近亲自开发的理解。</p>
+<h3 id="heading-82">21.4 从零重建时每一步怎样验收</h3>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>最小实现</th>
+<th>验收方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Boot 健康接口与 Vue 页面</td>
+<td>页面能请求接口，错误可定位</td>
+</tr>
+<tr>
+<td>2</td>
+<td>MySQL 和 Flyway</td>
+<td>重启不重建数据，迁移可核对</td>
+</tr>
+<tr>
+<td>3</td>
+<td>登录与退出</td>
+<td>正确密码成功，旧凭证退出后失败</td>
+</tr>
+<tr>
+<td>4</td>
+<td>最小单聊与历史</td>
+<td>双端实时、刷新与重启保留</td>
+</tr>
+<tr>
+<td>5</td>
+<td>原编号幂等</td>
+<td>同编号只入库一次，改内容冲突</td>
+</tr>
+<tr>
+<td>6</td>
+<td>好友与群成员模型</td>
+<td>非成员拒绝，重入历史边界正确</td>
+</tr>
+<tr>
+<td>7</td>
+<td>游标补齐</td>
+<td>断线多页，无缺失无重复</td>
+</tr>
+<tr>
+<td>8</td>
+<td>设备与撤销</td>
+<td>A1 撤销 A2，A1 不受影响</td>
+</tr>
+<tr>
+<td>9</td>
+<td>IndexedDB 与 ACK</td>
+<td>中止不提前确认，刷新可恢复</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Outbox 与 MQ</td>
+<td>故障恢复，重复不重复保存</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Redis 与 Netty 边界</td>
+<td>索引失效可恢复，慢连接受限</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Docker 与压力验证</td>
+<td>环境、负载、计时与失败证据齐全</td>
+</tr>
+</tbody></table>
+<p>不要在自己的练习里一次替换多个组件。每完成一个可观察行为就留一份验收记录，后续出了问题才能比较。</p>
+</section>
+<section class="chapter" data-chapter="22"><h2 id="chapter-22">22 面试讲解与简历表述</h2>
+<h3 id="heading-83">22.1 项目介绍参考</h3>
+<p>下面是一段基于本手册对应版本的讲解提纲。职责、实现范围和测试结论应分别对应源码与验证记录；当前版本以根目录 README 为准。</p>
+<p>“这个项目是一套多浏览器设备的文字聊天系统。后端用 Spring Boot 和 MyBatis，MySQL 保存会话、消息、成员和设备进度。实时连接由 Netty 接收，再交给 Spring STOMP 处理。发送时在同一 MySQL 事务中保存消息和 Outbox，后台把事件发布到 RocketMQ，消费者查询真实消息后向有权限的用户连接推送。”</p>
+<p>“我重点理解和验证的是异常情况下的状态一致性。发送结果未知时沿用客户端编号重试，数据库唯一约束防止重复保存；接收端按消息 ID 合并，用会话序号维护连续位置，断线后分页补齐。消息快照在 IndexedDB 事务成功后才进入设备 ACK 协议，各设备进度分开。Redis 负责可重建连接登记，目前是单后端节点。”</p>
+<p>“完整 Docker 部署和重复投递、断线补齐各 20 轮的验证已有记录。性能目标尚未通过，不能写 500 连接下持续 100 条每秒 30 分钟或 P99 180ms；目前还需要围绕单连接处理和数据库争用继续测量。”</p>
+<h3 id="heading-84">22.2 高频追问与回答要点</h3>
+<p><strong>为什么同时需要 clientMessageId 和 messageId？</strong> 前者在数据库写入之前就存在，用于重试同一发送；后者是保存后的业务消息身份，用于后续关联和接收合并。</p>
+<p><strong>为什么不能拿时间戳排序？</strong> 客户端时钟不同，服务端时间也不表达完整事务先后；会话事务内 seq 给出明确顺序。</p>
+<p><strong>同一会话高并发会不会有问题？</strong> 会话行锁串行分配序号，正确性容易说明，但热点会话吞吐受限，需要测量锁等待及事务耗时，当前不声称支持超大群。</p>
+<p><strong>历史为什么用游标？</strong> 会话与 seq 索引可定位范围，页面边界稳定，也避免深 OFFSET 的跳过成本；仍要遵守成员可见范围。</p>
+<p><strong>事务 Outbox 是不是分布式事务？</strong> 当前只是消息与事件在同一 MySQL 本地事务提交，MQ 在事务外重试，没有使 MySQL 与 MQ 原子提交。</p>
+<p><strong>Outbox 怎样避免两个线程乱改状态？</strong> 短事务锁行领取，SKIP LOCKED 减少争用，租约令牌和到期条件拒绝旧持有者写回。</p>
+<p><strong>为什么 MQ 还会重复？</strong> 确认丢失、发布状态未写回、消费确认失败都可能重投；系统允许重复传播，靠业务身份与客户端合并处理。</p>
+<p><strong>你实现了消息恰好一次吗？</strong> 实现了受唯一约束保护的重复发送只保存一次，以及客户端重复消息合并；没有端到端恰好一次承诺。</p>
+<p><strong>ACK 是不是已读？</strong> 不是。它是一个设备代次的持久处理声明；用户已读要另做产品协议。</p>
+<p><strong>为什么 ACK 之前还要重新读取 IndexedDB？</strong> 页面内存收到与事务提交不是同一事实，确认必须依据已提交快照并逐条核对批次。</p>
+<p><strong>服务端已经 ACK 到 500，新浏览器直接从 500 后补齐可以吗？</strong> 不能。进度绑定原缓存代次，新缓存没有那一段消息，应该按初始化规则建立新代次。</p>
+<p><strong>Redis 丢数据会不会丢聊天？</strong> Redis 存连接提示，消息与 ACK 在 MySQL，本地真实连接可作为补集，后台重建索引。</p>
+<p><strong>Redis 是不是已经实现分布式在线路由？</strong> 当前没有跨节点转发。保存 nodeId 只是后续设计所需信息，不是完成转发的证明。</p>
+<p><strong>为什么 Netty I/O 线程不查数据库？</strong> 阻塞查询会拖住共享事件循环；项目在连接自己的虚拟线程处理业务，并保留队列上限。</p>
+<p><strong>为什么不把队列设为无限？</strong> 过载会转变为内存与延迟问题，有限缓冲才能把异常连接隔离并使失败可观察。</p>
+<p><strong>P99 180ms 怎么测出来的？</strong> 当前没有测到这个结论。最终小规模短测 P99 为 393.641ms，目标容量与时长未通过。</p>
+<p><strong>最后一个性能瓶颈是什么？</strong> 已确认发送连接入站队列达到上限；具体事务、鉴权、ACK 与资源配额的贡献还需要容量期间采样，不能把猜测说成已定位 SQL 根因。</p>
+<p><strong>现在能不能直接公网发布？</strong> 当前是本地 Docker 演示，还需要 HTTPS、配置与凭证治理、监控备份、保留策略、安全与容量等正式上线工作。</p>
+<h3 id="heading-85">22.3 目前可以采用的简历文字</h3>
+<p>项目名称可写“多端即时通信系统”。日期按你的真实参与时间填写。</p>
+<p>“基于 Java、Spring Boot、MyBatis 和 MySQL 实现好友申请、单聊群聊、会话与消息模块；通过会话序号、联合索引和游标分页查询历史，校验成员身份及入群可见范围。”</p>
+<p>“采用事务 Outbox，在同一 MySQL 事务内保存消息与投递事件，后台经 RocketMQ 发布并处理失败重试；通过唯一约束防止重复保存，接收端按消息 ID 合并并按会话序号补齐。”</p>
+<p>“按设备区分登录与同步进度，使用 Redis 维护可重建连接登记，结合 IndexedDB 提交与设备 ACK 跟踪连续处理范围；通过 Netty 有界队列和写入限制隔离异常积压连接。”</p>
+<p>“完成 Docker Compose 部署，并在本地演示环境完成真实 MQ 重复投递与断线补齐各 20 轮验证。”</p>
+<p>当前应删去“专用 4 核 8GB、500 连接下 100 条每秒持续 30 分钟、P99 180ms”等未通过指标。也不应添加已读、跨节点转发、生产级高可用或无限自动重试。</p>
+</section>
+<section class="chapter" data-chapter="23"><h2 id="chapter-23">23 源码导航与术语速查</h2>
+<h3 id="heading-86">23.1 最重要的源码入口</h3>
+<p>下列路径相对于项目根目录。根目录为：</p>
+<pre><code class="language-text">C:\Users\HW\Documents\Codex\2026-11-16\zhe\outputs\chat-system
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>想理解的问题</th>
+<th>文件或目录</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>启动和依赖</td>
+<td><code>backend/pom.xml</code>、<code>ChatApplication.java</code></td>
+</tr>
+<tr>
+<td>登录与设备</td>
+<td><code>backend/src/main/java/com/example/chat/auth/</code></td>
+</tr>
+<tr>
+<td>消息保存与历史 SQL</td>
+<td><code>chat/ChatService.java</code>、<code>chat/ChatMapper.java</code></td>
+</tr>
+<tr>
+<td>实时权限</td>
+<td><code>chat/ChatSocketAuthorization.java</code></td>
+</tr>
+<tr>
+<td>STOMP 与执行器</td>
+<td><code>chat/ChatWebSocketConfig.java</code>、<code>ConnectionInboundExecutor.java</code></td>
+</tr>
+<tr>
+<td>传输与慢连接</td>
+<td><code>backend/src/main/java/com/example/chat/transport/</code></td>
+</tr>
+<tr>
+<td>好友与群</td>
+<td><code>friend/FriendService.java</code>、<code>group/GroupService.java</code></td>
+</tr>
+<tr>
+<td>Outbox</td>
+<td><code>backend/src/main/java/com/example/chat/outbox/</code></td>
+</tr>
+<tr>
+<td>MQ 生产与消费</td>
+<td><code>mq/RocketMqTransport.java</code></td>
+</tr>
+<tr>
+<td>Redis 连接登记</td>
+<td><code>routes/ConnectionRegistry.java</code>、<code>resources/routes/*.lua</code></td>
+</tr>
+<tr>
+<td>本地合并与补齐</td>
+<td><code>frontend/src/api/conversationSync.ts</code></td>
+</tr>
+<tr>
+<td>本地事务</td>
+<td><code>frontend/src/api/localCache.ts</code></td>
+</tr>
+<tr>
+<td>ACK 协调</td>
+<td><code>frontend/src/api/deviceAck.ts</code>、<code>chat/DeviceSyncService.java</code></td>
+</tr>
+<tr>
+<td>页面与发送状态</td>
+<td><code>frontend/src/views/ChatView.vue</code></td>
+</tr>
+<tr>
+<td>延迟采集</td>
+<td><code>chat/DeliveryLatencyRecorder.java</code></td>
+</tr>
+<tr>
+<td>部署与验收入口</td>
+<td><code>deploy/stack-compose.yaml</code>、<code>scripts/verify-round7.ps1</code></td>
+</tr>
+</tbody></table>
+<p>表中 <code>chat/</code>、<code>auth/</code>、<code>outbox/</code> 等 Java 包目录均位于 <code>backend/src/main/java/com/example/chat/</code>。数据库资源位于 <code>backend/src/main/resources/</code>。</p>
+<h3 id="heading-87">23.2 进一步阅读现有专题文档</h3>
+<p>本手册把当前链路串起来；以下文档保留更细的阶段操作与历史语义。旧文档中写“未新增 MQ、Redis”等，需要结合它所属阶段理解。</p>
+<ul>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/design-baseline.md">原始需求与设计基线</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/message-flow.md">消息保存流程</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/reliability-flow.md">重试与确认丢失</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/group-flow.md">群与成员边界</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/sync-flow.md">断线补齐</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/cache-flow.md">本地事务与刷新恢复</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/device-ack-flow.md">设备 ACK 与缓存代次</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/rocketmq-flow.md">RocketMQ 投递流程</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/redis-route-flow.md">Redis 连接登记</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/round6-load-2026-11-16.md">第六轮负载与回归</a></li>
+<li><a href="file:///C:/Users/HW/Documents/Codex/2026-11-16/zhe/outputs/chat-system/docs/round7-capacity-2026-11-16.md">第七轮容量与计时修正</a></li>
+</ul>
+<h3 id="heading-88">23.3 术语速查</h3>
+<table>
+<thead>
+<tr>
+<th>术语</th>
+<th>在本项目中的直白解释</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>幂等</td>
+<td>同一个逻辑请求重试，不能额外产生另一条业务结果</td>
+</tr>
+<tr>
+<td>联合索引</td>
+<td>按多个字段组织索引，这里重点是会话编号与序号</td>
+</tr>
+<tr>
+<td>游标分页</td>
+<td>带上一页边界继续查，不依赖深页码跳过</td>
+</tr>
+<tr>
+<td>行锁</td>
+<td>事务持有某条记录的锁，相关修改需按顺序执行</td>
+</tr>
+<tr>
+<td>Outbox</td>
+<td>和业务数据一起提交、供后台处理的事件表</td>
+</tr>
+<tr>
+<td>租约</td>
+<td>临时领取任务的有效期，过期后可以由新工作者接管</td>
+</tr>
+<tr>
+<td>令牌条件更新</td>
+<td>只有仍持当前领取令牌的任务才能写回状态</td>
+</tr>
+<tr>
+<td>消费 offset</td>
+<td>Broker 侧某消费组的处理位置</td>
+</tr>
+<tr>
+<td>背压</td>
+<td>让生产侧感受到处理侧来不及的压力</td>
+</tr>
+<tr>
+<td>连续游标</td>
+<td>基线之后没有缺口的最大位置</td>
+</tr>
+<tr>
+<td>generation</td>
+<td>某份缓存与设备进度的代次身份</td>
+</tr>
+<tr>
+<td>batchId</td>
+<td>服务器曾发放的一个可确认消息范围的编号</td>
+</tr>
+<tr>
+<td>降级</td>
+<td>某组件失败时使用受限但可继续工作的替代路径</td>
+</tr>
+<tr>
+<td>P99</td>
+<td>按既定统计方式得到的 99 百分位耗时</td>
+</tr>
+<tr>
+<td>验收证据</td>
+<td>能对应负载、环境、代码版本和结果的留存记录</td>
+</tr>
+</tbody></table>
+<h3 id="heading-89">23.4 学完后的自检</h3>
+<p>合上文档后，试着完整回答：Alice 点发送后有哪些持久化位置？哪一步失败会重试？重试沿用哪个编号？消息顺序由谁分配？Bob 的 ACK 为什么不能代表 Alice 的 A2？Redis 清空后消息在哪里？群成员重新加入为什么要换成员版本？目标负载失败时哪些数据能说明问题，哪些只是猜测？</p>
+<p>能把答案落到具体表、具体方法和一次实际操作，再亲手完成第 21 章的练习，你就不只是“听说过项目用了这些技术”，而是能够解释、调试并继续修改这套系统。</p>
+</section><footer>初见聊天系统 · 学习手册 · 2026 年 11 月 17 日</footer></main>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+const navs=[...document.querySelectorAll('[data-nav]')];
+const search=document.querySelector('#search');
+search.addEventListener('input',()=>{
+ const query=search.value.trim().toLocaleLowerCase();
+ let count=0;
+ chapters.forEach((chapter,index)=>{
+  const match=!query||chapter.textContent.toLocaleLowerCase().includes(query);
+  chapter.hidden=!match;navs[index].hidden=!match;if(match)count++;
+ });
+ document.querySelector('#status').textContent=query?count+' 章匹配，共 23 章':'23 章 · 结合实际源码与验收记录';
+});
+document.querySelector('#print').addEventListener('click',()=>window.print());
+navs.forEach(link=>link.addEventListener('click',()=>{navs.forEach(item=>item.removeAttribute('aria-current'));link.setAttribute('aria-current','true')}));
+const observer=new IntersectionObserver(entries=>{
+ const active=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];
+ if(active){navs.forEach(link=>link.removeAttribute('aria-current'));document.querySelector('[data-nav="'+active.target.dataset.chapter+'"]').setAttribute('aria-current','true')}
+},{rootMargin:'0px 0px -65% 0px'});
+chapters.forEach(chapter=>observer.observe(chapter));
+</script>
+</body>
+</html>

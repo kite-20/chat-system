@@ -1,0 +1,13 @@
+.tools/
+backend/target/
+**/target/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+docs/learning/.qa/
+*.log
+**/.idea/
+.env
+.env.*
+*.pem
+*.key

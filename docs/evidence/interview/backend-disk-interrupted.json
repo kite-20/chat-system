@@ -1,0 +1,244 @@
+{
+  "status": "FAIL",
+  "recordedAt": "2026-12-05T07:37:29.3029295Z",
+  "command": "scripts/check.ps1",
+  "scope": "Latest full-suite attempt; not a passing verification. Frontend stage was not reached in this invocation.",
+  "tests": 123.0,
+  "failures": 0.0,
+  "errors": 49.0,
+  "skipped": 0.0,
+  "sourceIdentity": [
+    {
+      "path": "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+      "sha256": "41bcb8f666a1b2af7ba885aa05fb4ff3333e97379951b626eb9c21366e553452"
+    },
+    {
+      "path": "backend/src/main/java/com/example/chat/health/OperationsAccess.java",
+      "sha256": "856bbf5de94718fa01751f91985462ca5779f1bf1aa32d9aa87538ca3bd4357d"
+    },
+    {
+      "path": "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+      "sha256": "b0959cd53b654b44bc302b04e9df050a60ea3cce1dca52d44c347c1d5d00d3e6"
+    },
+    {
+      "path": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "sha256": "b2b3200e72ec36a0b62821667d22cdf6680987ef65ea0e0bd6f2dbe42fc03010"
+    },
+    {
+      "path": "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+      "sha256": "c688a367c36779028f301a8e62ec67425be8765d3f0715603e4ab20975156c23"
+    },
+    {
+      "path": "backend/src/test/java/com/example/chat/chat/ChatReplyRoutingTest.java",
+      "sha256": "e270fbdfb56b0b7017e833eef68a5065530191461c6b1b8d2cce65755b215153"
+    }
+  ],
+  "suites": [
+    {
+      "name": "com.example.chat.auth.AuthIntegrationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.auth.DeviceIntegrationTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.auth.HttpOriginTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.ChatIntegrationTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.ChatReplyRoutingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.ChatSocketRecipientTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.DeliveryLatencyRecorderTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.DeviceAckIntegrationTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.MessageCapacityTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.SyncIntegrationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.chat.UserSendLimiterTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.friend.FriendIntegrationTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 12,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.group.GroupIntegrationTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 14,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.health.HealthControllerTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.health.MetricsAccessIntegrationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 3,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.health.OperationsAccessTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.outbox.OutboxDispatchCapacityTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.outbox.OutboxIntegrationTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 11,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.routes.ConnectionRegistryFallbackTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.routes.CrossGatewayRelayTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.routes.RedisRouteStoreTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.transport.NettyAdmissionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.transport.NettySlowReaderTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.transport.NettyTransportIntegrationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 7,
+      "skipped": 0,
+      "timestamp": ""
+    },
+    {
+      "name": "com.example.chat.transport.NettyTransportLimitsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": ""
+    }
+  ],
+  "environmentFailure": {
+    "observedHostDiskFreeBytes": 0,
+    "buildError": "Docker storage reported input/output error and read-only file system during isolated clean-source build.",
+    "testError": "MySQL communication/transaction errors, followed by Spring context failures.",
+    "classification": "Environment interruption; successful tests before the interruption do not establish a full-suite PASS."
+  }
+}

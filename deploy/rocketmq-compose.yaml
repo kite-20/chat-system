@@ -1,0 +1,39 @@
+name: chujian-chat-mq
+services:
+  store-init:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    user: '0:0'
+    command: sh -c 'chown 3000:3000 /home/rocketmq/store'
+    mem_limit: 64m
+    volumes:
+      - broker-store:/home/rocketmq/store
+  namesrv:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    command: sh mqnamesrv
+    environment:
+      JAVA_OPT_EXT: '-Xms64m -Xmx128m -Xmn32m'
+    mem_limit: 256m
+    ports:
+      - '127.0.0.1:9876:9876'
+    restart: unless-stopped
+  broker:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    command: sh mqbroker -c /home/rocketmq/broker.conf
+    environment:
+      JAVA_OPT_EXT: '-Xms128m -Xmx256m -Xmn64m -XX:MaxDirectMemorySize=128m'
+      NAMESRV_ADDR: namesrv:9876
+    mem_limit: 768m
+    depends_on:
+      namesrv:
+        condition: service_started
+      store-init:
+        condition: service_completed_successfully
+    ports:
+      - '127.0.0.1:10911:10911'
+      - '127.0.0.1:10909:10909'
+    volumes:
+      - ./rocketmq-broker.conf:/home/rocketmq/broker.conf:ro
+      - broker-store:/home/rocketmq/store
+    restart: unless-stopped
+volumes:
+  broker-store:

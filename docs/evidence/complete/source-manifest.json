@@ -1,0 +1,1122 @@
+﻿[
+    {
+        "path":  ".dockerignore",
+        "bytes":  195,
+        "sha256":  "0d2a7f23d9935e5e094a4f6b874131b293044b8d97a946d1b87034cd72deb828"
+    },
+    {
+        "path":  ".gitignore",
+        "bytes":  91,
+        "sha256":  "11d07e7da3e6d4f502ee48ebeaa54bb4cc54f6c14a8d7bcacc18c6c645154f50"
+    },
+    {
+        "path":  "AGENTS.md",
+        "bytes":  1070,
+        "sha256":  "42dc69694daf6402a1335b36b7b0d8a1f720585cbb41a45adf7808527a8ce64f"
+    },
+    {
+        "path":  "backend/.idea/.gitignore",
+        "bytes":  257,
+        "sha256":  "fa68341b0a4afd1753695723c6f1e0f9b0411d4d32c014822245354a9dc82137"
+    },
+    {
+        "path":  "backend/.idea/compiler.xml",
+        "bytes":  721,
+        "sha256":  "38d49d4f54f619b3c8c7689bffdb50b2829eadac14ba71c5de56626a548c7600"
+    },
+    {
+        "path":  "backend/.idea/encodings.xml",
+        "bytes":  191,
+        "sha256":  "72bf29f40c3272669f3f6f48e0aeb9ff0b17fec9e4e41a3ffb43c4e42777f891"
+    },
+    {
+        "path":  "backend/.idea/jarRepositories.xml",
+        "bytes":  864,
+        "sha256":  "cc0f059f93a44575e2a909e9dd630777feb04ad028081d592d5906e8f588de3b"
+    },
+    {
+        "path":  "backend/.idea/misc.xml",
+        "bytes":  478,
+        "sha256":  "6bec7c12f9218c8cc4679885306a2436cf02769c0cc710ea6befd11a7b92448a"
+    },
+    {
+        "path":  "backend/.idea/workspace.xml",
+        "bytes":  3341,
+        "sha256":  "44e5aa888831f77293e2fe6f70fef830fafca3c650f67016fcca6f2f105d5859"
+    },
+    {
+        "path":  "backend/pom.xml",
+        "bytes":  3151,
+        "sha256":  "84d1fb89a9e664cfbdf655f9ce9da562f05f1d1da3f29a2d9ee60b43a1f81333"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/ApiExceptionHandler.java",
+        "bytes":  2338,
+        "sha256":  "ee43358746db37e44ba24b42aa61d9f62e33fff2237fb8c62f3a1cbe1e666fab"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/AuthController.java",
+        "bytes":  2431,
+        "sha256":  "d63f73997e90cb3fc9ca13210c513f0a6c4c9f7706f8c9a540d69bc8c396f0b2"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/AuthException.java",
+        "bytes":  454,
+        "sha256":  "5a5e52cacf552e81779c919f1d3f2506c657406dfbd4d1f72fd3c5b4a826fcee"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/AuthRequestFilter.java",
+        "bytes":  2704,
+        "sha256":  "14a9bf47acc744cb011cee2ef86ed138c5835a04d7bd8458f6f16b9454eff9f9"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/AuthService.java",
+        "bytes":  6551,
+        "sha256":  "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/DemoAccountInitializer.java",
+        "bytes":  1341,
+        "sha256":  "df7dbe30817b115f7f15536666911b1ab0cb6ad51327edc96970a97d523c7db0"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/DeviceController.java",
+        "bytes":  804,
+        "sha256":  "a8ac4c3027c920ae75c9632f7ce2a295d5e8f5b6ce43ff2ddc755ff11520f097"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/DeviceMapper.java",
+        "bytes":  1988,
+        "sha256":  "75dcd604aa9b8ece766f78908365b745de94b365cb7003bc819afdbfe6ca6059"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/HttpOriginProperties.java",
+        "bytes":  1244,
+        "sha256":  "5932111b707c6f759afb39b0d2ef777e90e69b28b8b4bc02539c6c46c274af84"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/PasswordConfig.java",
+        "bytes":  437,
+        "sha256":  "a1e5fb014d92037bc79c313721e9a0fef0887c64e86537bb5ee83acc4e8eaa1d"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/SessionMapper.java",
+        "bytes":  2031,
+        "sha256":  "cf82e191232a70d650ecc9281b64577cdaabfc78abb740f4da7abad05640a6dd"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/SessionsRevoked.java",
+        "bytes":  181,
+        "sha256":  "2045f4ea5ae3dc6a9ff58b5399943679ff161038b9d69a7d320845beb174fd05"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/UserAccount.java",
+        "bytes":  208,
+        "sha256":  "d5cef53017485ade3faf022b61f8fedc5cdcb96339346927de58d9877a2d3b60"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/UserMapper.java",
+        "bytes":  1047,
+        "sha256":  "1345431a9f750c5e8603e524045e9ab3d1588e1346e97f965df1302a9a9fd362"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/UserView.java",
+        "bytes":  342,
+        "sha256":  "5c6b80e09af04ce0cd97a3622e89a0a774d19ddc2b41915f44c8c52de031e955"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/BoundedChatExecutor.java",
+        "bytes":  1127,
+        "sha256":  "e023a9fa098810fdd1b4f3e379fe443a71ea4129388cced1c27bd4da95ebd698"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChannelDiagnostics.java",
+        "bytes":  2738,
+        "sha256":  "a43ed961b2af8ebbbe4ffbfbefba41e2ea5f5784932ef2cae47caa562f730a6f"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatController.java",
+        "bytes":  2335,
+        "sha256":  "59c73b15b55e26463486efda868b7c6df8bdb0c9948332c40cbfe6cf9fdce8fd"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatDtos.java",
+        "bytes":  2233,
+        "sha256":  "ab5e1f47274ec0e0b71f368ca273a16558f86c22b1ecb4c34bc2758328d04cda"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatException.java",
+        "bytes":  735,
+        "sha256":  "76de89609e81686d6304e05c34ddc6150401cd36475c5240da0d914f6dda83cb"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+        "bytes":  7485,
+        "sha256":  "28acc1e83a8d98f367f735ca0bcd064bf46bd7ac571a67d6dd427420c0786f08"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatService.java",
+        "bytes":  8534,
+        "sha256":  "7ad782b33d8c105ac7d7dc5dadf8d88eca65449055f48b8a09f0f54fd1d5f6c0"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+        "bytes":  9236,
+        "sha256":  "a0dab8e0dbc2f28883c0f9fddf2d0e2022443bf51bdde68d2fd3d803b6918bfe"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+        "bytes":  3328,
+        "sha256":  "34a97dea4537b9ed50012a23ee5170b9522d68b0833e1005116b6d92d0f9b985"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatWebSocketConfig.java",
+        "bytes":  5960,
+        "sha256":  "d4b415fbff88b4e714f10ff0575d3daae008f10251ac160d1911abb4fec70946"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ConnectionInboundExecutor.java",
+        "bytes":  676,
+        "sha256":  "640bedb904944758b9d6d48d8560e4c663fe205133ad134068369557c53546a2"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/DeliveryLatencyRecorder.java",
+        "bytes":  7520,
+        "sha256":  "78e4a8520a020b6ad620bf56362cd686ca6a31792e488555113cbc78115e266e"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/DemoConversationInitializer.java",
+        "bytes":  1754,
+        "sha256":  "0ba088a200b3e4ec9534c07e2e3638ed91e735b7e6bdbcf68c8f747528c4801a"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/DeviceSyncController.java",
+        "bytes":  1659,
+        "sha256":  "254f79e018e15c66add176aefd443c025bc9c4174759339f5fb54e01f81b8f21"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/DeviceSyncMapper.java",
+        "bytes":  2293,
+        "sha256":  "9054659b48ad925bdfe2b3211e6bd1c8c7b24f695b134ef398c226834fb8f0e9"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/DeviceSyncService.java",
+        "bytes":  6030,
+        "sha256":  "a43d15643924a95aacbe5671c18de9ab001cf69862eb57f0b233fc8040ac73a2"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/MessageCapacityProperties.java",
+        "bytes":  609,
+        "sha256":  "905a9a6e885abff95677f914e2e71848c6dd657b6c07690ec9676edb9ad8f06f"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/UserDirectory.java",
+        "bytes":  439,
+        "sha256":  "cbdbba9dedea80420c20a4a785ed11ac8f8574e2a2238b4c4bcf1fcf38977161"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/UserSendLimiter.java",
+        "bytes":  3052,
+        "sha256":  "a5f6440a86f6591693ce25e053d8a67a00e4bb353ade15f389d251c8d20ef4d4"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/WebSocketTicketController.java",
+        "bytes":  1208,
+        "sha256":  "e72e6f9a22724fabf4ef71e1f58408f0333c4aba58074d22b41b66d9798e52af"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/WebSocketTicketMapper.java",
+        "bytes":  1107,
+        "sha256":  "f84a4237fa458d67317db8ab650515882a7145218900c888c5bfc032b440f52a"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/WebSocketTicketService.java",
+        "bytes":  1952,
+        "sha256":  "ccdfc9995bcb718154043d924cd5044558c2686df0bc688b0f93cde70ed9dade"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/ChatApplication.java",
+        "bytes":  375,
+        "sha256":  "bb96a3a153fd59765d3974be0a4824db62b80da30078d04a5604124a7f97404d"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/friend/FriendController.java",
+        "bytes":  2672,
+        "sha256":  "4095a17df944491cfc7025eee15a88cd3fc6b8d80979a582748240be6857e4b7"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/friend/FriendDtos.java",
+        "bytes":  628,
+        "sha256":  "13898d9ad77ea240e12ebf0b04f56d341fa88e301b54d2536146d8ff73f32d84"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/friend/FriendMapper.java",
+        "bytes":  3438,
+        "sha256":  "498a8f0b3fbf0af0b84bd2462cb81ca15083403c10bb809a578ebdca1481d1da"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/friend/FriendService.java",
+        "bytes":  6283,
+        "sha256":  "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/group/GroupController.java",
+        "bytes":  2074,
+        "sha256":  "f8f0f2245285bfb0f28ca969b643cf67955b3e890df2e87e70d8d6662948672d"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/group/GroupDtos.java",
+        "bytes":  443,
+        "sha256":  "10f13cd9755e6d71d1edd968880cf15a88add7ce8c26d75b9a377e9ca9b6cf0b"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/group/GroupMapper.java",
+        "bytes":  2559,
+        "sha256":  "a619eac5456052255d4b3f50dd79dc82297592729a28b8fca66efadeb495fe08"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/group/GroupService.java",
+        "bytes":  6842,
+        "sha256":  "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/health/HealthController.java",
+        "bytes":  571,
+        "sha256":  "3489e3765727c6ab26ab0815c2f26a4c8ec1ff43d2f69e04b07072a3e0e69d50"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/health/MetricsController.java",
+        "bytes":  3832,
+        "sha256":  "d281be517b89abcee63ee0310a3e1eb03cf4acf07423f60577e778636258e177"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/mq/MqAudit.java",
+        "bytes":  1667,
+        "sha256":  "7ee2d6c2357a947cf2a90a05a860496c3c7a8899860f3eda6bc2a7e6f79174ae"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+        "bytes":  8577,
+        "sha256":  "b9b8fb2b8f6615ccd5a0c9d6532efa307edbdbc3f361ee670dd9e78e39d4dbfa"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+        "bytes":  1080,
+        "sha256":  "ac5b47c0d896fc66a905c5006b06f9cdb2a81a28dc390709aeecf434b1f5d9be"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxConfig.java",
+        "bytes":  1050,
+        "sha256":  "a9603bb1471d8d33c5c7fa08c122f208595267695a5ef1ac4f1ae29e3d474600"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxFaults.java",
+        "bytes":  1689,
+        "sha256":  "aec2b37285c11445f3a0eb80f1c802a381b2ffbddf7e4a29ad39ad38014b2803"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+        "bytes":  3164,
+        "sha256":  "52e56947703e63607be15882cc0db4a853a34dbc96a8abb0b8f5e890506a4c0c"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java",
+        "bytes":  603,
+        "sha256":  "dab0ed65dbe227966923dfa42c16e3b80a100de4dbda19deec5b88bf4390b6cc"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+        "bytes":  2733,
+        "sha256":  "5e1b3cdbfaa8390f63d0e81ec99fb9765dfc88dc8c4cd9651058fd0619572d75"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+        "bytes":  4199,
+        "sha256":  "18de0cb07a8d2d12d94a00fd3b6940889bbafef59584441bc55cfa0a093c31c1"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/ConnectionRegistry.java",
+        "bytes":  9244,
+        "sha256":  "28b6e544a4ba38c8f98dca63b8d983d68c939d5174fa4e3ffcb834581e35f417"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+        "bytes":  9427,
+        "sha256":  "245e87d231385d424b728b5f60d2a3eaac9277777715218e609c320a96ae86bb"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/RedisRouteStore.java",
+        "bytes":  1527,
+        "sha256":  "3dadabf6a266d2e79affcf39e658786be49c562bb66882a0472c2a50dca97d78"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/SharedRedisClient.java",
+        "bytes":  1243,
+        "sha256":  "7a88ff83e2925ee318212e0822d12ef9eaefc5ecbbb64abf685a753079410599"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/transport/NettyGatewayProperties.java",
+        "bytes":  1748,
+        "sha256":  "2f5d0bd799dad1ed436241ddc827a6ccb95fd07c54362b9d319360cabc37ea35"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/transport/NettyStompConnection.java",
+        "bytes":  3998,
+        "sha256":  "0f9c216fff390763d39e5ec8fc659b9e31ca36382c8bfb67bc96dc754ef3b1db"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/transport/NettyWebSocketServer.java",
+        "bytes":  12029,
+        "sha256":  "3de734517dcb46422cb9a81eae9000028a8a0ff5ba3487b35170c69840a0910b"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/transport/NettyWebSocketSession.java",
+        "bytes":  6553,
+        "sha256":  "42447ad69a22f2dbab951a6a7576c5cc7221fba71e15b6ad645073c61225880c"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/transport/WebSocketWriteGuard.java",
+        "bytes":  1627,
+        "sha256":  "2489ddaec0b53b3ab0e6b7f7842e6608e9c7ab2738ab8ae63f091f922d6ffebc"
+    },
+    {
+        "path":  "backend/src/main/resources/application.properties",
+        "bytes":  1863,
+        "sha256":  "cc16f25589e5812f264bead6a66943e8e5baf4891d72b8cd4afcfd87678b5813"
+    },
+    {
+        "path":  "backend/src/main/resources/application-local.properties",
+        "bytes":  97,
+        "sha256":  "78a1ffbaedeb38b06509649d298a71897b3d82278aa3b517e2b57e88c6cdce66"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V1__users_and_login_sessions.sql",
+        "bytes":  789,
+        "sha256":  "1d12cb618a47fef8c0cdb5b5f97d32a7bfbc0c21ae69064c7f2d5813c39a126c"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V2__direct_conversation_messages.sql",
+        "bytes":  2310,
+        "sha256":  "ddb7c1a64619478df0fc6cde300a5f8d8eb019870546ea975c03b3795415e873"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V3__friends_and_requests.sql",
+        "bytes":  2710,
+        "sha256":  "b69be46bc6fd66ad4222c0cf91570c914961221fb9edcae81af7c4a15f210405"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V4__groups_and_membership.sql",
+        "bytes":  1093,
+        "sha256":  "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V5__devices_and_session_revocation.sql",
+        "bytes":  1559,
+        "sha256":  "fabd88035fa0c8bba9695540296decb1742f1cd669c120274c8515b4c98ce262"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V6__device_conversation_ack.sql",
+        "bytes":  1522,
+        "sha256":  "ce0293295f9416ef130f3737bab8f33fb153220998dc3c205aacb91537e45b40"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V7__transactional_outbox.sql",
+        "bytes":  1171,
+        "sha256":  "cc4e98d0d64d49ca352a9673c3db09df0c9e60b211fe82707a4b5030299b76ea"
+    },
+    {
+        "path":  "backend/src/main/resources/db/migration/V8__rocketmq_publication_and_consumption.sql",
+        "bytes":  1931,
+        "sha256":  "8d2f9e41ddff216360a5f011385e2795de3caee081261e6f33176ad9fd253f55"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/register.lua",
+        "bytes":  422,
+        "sha256":  "dedde28fdfc83c6adfbfc0da17a01efd3c3ba907682c4163483d489e7a190622"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/remove.lua",
+        "bytes":  162,
+        "sha256":  "256e39d0f13621294a6197959771b255a0ec30aed77d4583de41a3add22b964b"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/renew.lua",
+        "bytes":  369,
+        "sha256":  "60efeccd64f69ff9371c13c399351a33f231ba749ee515cda26ecf97b55cb879"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/select.lua",
+        "bytes":  408,
+        "sha256":  "3ea3a85dfab4e82e0f3243e0ee1a54262cb4c5926aa7ecf1d7c1253cc758c8f2"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/token-bucket.lua",
+        "bytes":  771,
+        "sha256":  "82dfeba02ef16f877bc901960f14dab0ffd04cc5619c6a31f8cb06e72e36f654"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/auth/AuthIntegrationTest.java",
+        "bytes":  6588,
+        "sha256":  "163b0b248ea7e6c6bb8bb6b6761c0b50c57fc9251dfa573c9d499f272b88dfad"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/auth/DeviceIntegrationTest.java",
+        "bytes":  10314,
+        "sha256":  "df8777bcc0bb0ba3cdced11ab7201d733fdb48881908a7a6520bb9cfb4916782"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/auth/HttpOriginTest.java",
+        "bytes":  2110,
+        "sha256":  "37de1580c512b595ece3dd54144c52d839c6839f285c74bc81c4e7fefc754e16"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/ChatIntegrationTest.java",
+        "bytes":  12356,
+        "sha256":  "c6058967a00a5b32c2bef781f0923cc1c155daffed5da9a8e774ff7235d209ef"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/ChatSocketRecipientTest.java",
+        "bytes":  5641,
+        "sha256":  "006095c7f9a4b276d470f4f9c2ba0780e32ba9a7b3845d574c56cb8c1f568b09"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/DeliveryLatencyRecorderTest.java",
+        "bytes":  4779,
+        "sha256":  "b921fd9cd5f286925acc196b5ec6a2a66d66a0fcb257c26eb433a3a7810c3573"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/DeviceAckIntegrationTest.java",
+        "bytes":  10269,
+        "sha256":  "fc0938b7c64b9f29e9f61168511b153095ba0967ce0cf587577dc2e8adcc3c72"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/MessageCapacityTest.java",
+        "bytes":  2066,
+        "sha256":  "8d2024acf49d90945d170239aa7342636f32c7e8f5e2625cc02d70698b3149ee"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/SyncIntegrationTest.java",
+        "bytes":  7740,
+        "sha256":  "92fff35c40f3d6a7514a203118948e7594e4d74cd700d237560c5bd249325b28"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/UserSendLimiterTest.java",
+        "bytes":  2608,
+        "sha256":  "6426765b871fb4d08be2ac8db71280812cad7ed53eab9b5113dab1c2c9e9216f"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/friend/FriendIntegrationTest.java",
+        "bytes":  13637,
+        "sha256":  "4a56bb8a1eba227ab9c4049894d11bf680e08e42032d2dd9069aa169d915c871"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/group/GroupIntegrationTest.java",
+        "bytes":  17879,
+        "sha256":  "0061b1f54403c51cc9e7df4f4af8fb0120bfc1625f91b1b964f13cff57daaf2c"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/health/HealthControllerTest.java",
+        "bytes":  1314,
+        "sha256":  "c94e9bb983c22f825f0d0481fbfd3a6a794eb49afda8d15fe73b95bac9d812d7"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/outbox/OutboxDispatchCapacityTest.java",
+        "bytes":  2045,
+        "sha256":  "dba9c15fc88adb84b929705817553eb5a86b6439b81afb640db683020010b3ef"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/outbox/OutboxIntegrationTest.java",
+        "bytes":  12719,
+        "sha256":  "bf32bebecd0dabe01f400df4713f18e2c20d63da835587743705c438c1a92dd9"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/routes/ConnectionRegistryFallbackTest.java",
+        "bytes":  2386,
+        "sha256":  "5440cc437d87b76b9b3c0d4d4a205902998bfeac23b4eff4e578557acfa472a6"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/routes/CrossGatewayRelayTest.java",
+        "bytes":  3346,
+        "sha256":  "d8736c7b024df034b13783c4ae74c2acae3d736a3a33275c9bcdaefad41df170"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/routes/RedisRouteStoreTest.java",
+        "bytes":  3346,
+        "sha256":  "5b3a9528582b50346b45e1745531d35a23a8496e7f7f672459b0e2787f9e9bfd"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/transport/NettyAdmissionTest.java",
+        "bytes":  2064,
+        "sha256":  "8c24d17eef8f889545df033e20f0d970fd2307b933b02bb7d58e688b4652a0c6"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/transport/NettySlowReaderTest.java",
+        "bytes":  7090,
+        "sha256":  "ffd31f1dac51f8121f84b14ab5f538d2aee65f612fe2369c5ac756cf3f97103f"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/transport/NettyTransportIntegrationTest.java",
+        "bytes":  13266,
+        "sha256":  "e1dfbc30f588a1147a4fca8eca1c07b11057f306423444f62e86fff26d9b581f"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/transport/NettyTransportLimitsTest.java",
+        "bytes":  4978,
+        "sha256":  "a991c0e529856fdfff3afaedfc2c0e3c94ae23d0291667afd2a4031df769dce1"
+    },
+    {
+        "path":  "backend/src/test/resources/application.properties",
+        "bytes":  550,
+        "sha256":  "21ea0a9d4e4a6f2274ab941737abb53feba9e275673358185fe80746260cbb49"
+    },
+    {
+        "path":  "deploy/cluster/broker.conf",
+        "bytes":  367,
+        "sha256":  "a82dc4a088a7e7e323a49b82abddb41904e7ada67eebe0441e4e4a36accc5304"
+    },
+    {
+        "path":  "deploy/cluster/frontend.Dockerfile",
+        "bytes":  258,
+        "sha256":  "8e5e7d9c42a184f7806d6cc5426594e3e33dcdb02d06f3ffd32adee116b7f378"
+    },
+    {
+        "path":  "deploy/cluster/nginx.conf",
+        "bytes":  2169,
+        "sha256":  "e0b3c8cd23e8cd5c7630629e3b9924e579a299260575991d187cb567fc634d02"
+    },
+    {
+        "path":  "deploy/cluster-compose.yaml",
+        "bytes":  5392,
+        "sha256":  "894730cae8c22e04b1ddeb7fcda2b0ffaec60e33dbbf740c3a1097cdeb3b1aca"
+    },
+    {
+        "path":  "deploy/compose.yaml",
+        "bytes":  777,
+        "sha256":  "01a35e654595152ffd3099d9afa2a917471cf41b6c8051cd6b63f60f524c60af"
+    },
+    {
+        "path":  "deploy/init-test-db.sql",
+        "bytes":  229,
+        "sha256":  "6a0a26a59e17890a02046ad5eb325f7015bd04c8b761b0195451de77103778b1"
+    },
+    {
+        "path":  "deploy/redis-compose.yaml",
+        "bytes":  510,
+        "sha256":  "25c0cf743c0c1781684629124bf95a8580de1b0f3e976f2dfa198f4ff8c4aa20"
+    },
+    {
+        "path":  "deploy/rocketmq-broker.conf",
+        "bytes":  457,
+        "sha256":  "af05661ae6180645b2c6c49594f9ad01eb2123ed6de295756198886ad8ed57ba"
+    },
+    {
+        "path":  "deploy/rocketmq-compose.yaml",
+        "bytes":  1289,
+        "sha256":  "81456689b282f8f109ce9f0d0004f1df13885fbef66bb3cb4797c371ee536575"
+    },
+    {
+        "path":  "deploy/stack/backend.Dockerfile",
+        "bytes":  278,
+        "sha256":  "2d89a5a20d8e680ecfb68f1c4bdffa7e6a9edc1f61694f543a566702d102fa9f"
+    },
+    {
+        "path":  "deploy/stack/broker.conf",
+        "bytes":  460,
+        "sha256":  "2fd14f8fa5f526c78de3caf240ee006bbc910486379bdcb2cac68b28c3319b88"
+    },
+    {
+        "path":  "deploy/stack/frontend.Dockerfile",
+        "bytes":  256,
+        "sha256":  "05c80433ac7d1756d69d3be3ee27912930fd533efc98662c92d249075a2a9a31"
+    },
+    {
+        "path":  "deploy/stack/nginx.conf",
+        "bytes":  1971,
+        "sha256":  "bfb73bb55b8300596041510f12813bfde2f220f0d51f4b41f7affd017a1231da"
+    },
+    {
+        "path":  "deploy/stack-benchmark.yaml",
+        "bytes":  181,
+        "sha256":  "bc098ef6af3e6dcf6d866a6051f73cd5902e7c0d5012edbfd8217a9fff64aa53"
+    },
+    {
+        "path":  "deploy/stack-compose.yaml",
+        "bytes":  4999,
+        "sha256":  "792047b760035f53432222b3538344026c9f2a834c2ea5adba1e1ae8f79075e8"
+    },
+    {
+        "path":  "frontend/.npmrc",
+        "bytes":  63,
+        "sha256":  "3db69030f9d06bdc893c3c03d06d1afda4d2582fee8039a91bcb4c24b8ed8c94"
+    },
+    {
+        "path":  "frontend/index.html",
+        "bytes":  360,
+        "sha256":  "5fed80ff9469a0858313668a622dd90af1418bd55fb874c2e961d06bc6844020"
+    },
+    {
+        "path":  "frontend/package.json",
+        "bytes":  1363,
+        "sha256":  "0a9b5e535a6e715d964e7f1298a2d20f96ae42db58aacf3840e8712dc404852c"
+    },
+    {
+        "path":  "frontend/package-lock.json",
+        "bytes":  50469,
+        "sha256":  "aee196a5dee1e811851c3017cb70829211672347a3e0ae3ff18745d02590a46a"
+    },
+    {
+        "path":  "frontend/src/api/auth.ts",
+        "bytes":  2609,
+        "sha256":  "8072b4966b16f294f253d33941f9a2439d2c172c7de67b0949dc746afc7bd4ee"
+    },
+    {
+        "path":  "frontend/src/api/chat.ts",
+        "bytes":  5871,
+        "sha256":  "c9cc3744671095865a6c35ecd71a1fa7cddb501dd4d76e38c5005f8dbeb4556a"
+    },
+    {
+        "path":  "frontend/src/api/conversationSync.ts",
+        "bytes":  6599,
+        "sha256":  "0275a2a5123e75083efc4026ae9e0f814f2e0d5d5eb93e5eb4bd27c34924c5ae"
+    },
+    {
+        "path":  "frontend/src/api/deviceAck.ts",
+        "bytes":  4433,
+        "sha256":  "4902e7776cc4ac217d1841db8fd212e0c5ba072f0b0a47371ee68e17063e3143"
+    },
+    {
+        "path":  "frontend/src/api/friends.ts",
+        "bytes":  1286,
+        "sha256":  "35c275d646ddc00df04c21d08ddb358dfc299af9c6d2cf272d94875207109fef"
+    },
+    {
+        "path":  "frontend/src/api/groups.ts",
+        "bytes":  1189,
+        "sha256":  "2ee92111e1ae0c2e95cddb01726757e2371a87209be8f25cf73217cd08e997a8"
+    },
+    {
+        "path":  "frontend/src/api/health.ts",
+        "bytes":  975,
+        "sha256":  "7812675d9a0adc8089dcacae482741a1a7bd809edc6035eeb7f619069c2ad4d5"
+    },
+    {
+        "path":  "frontend/src/api/localCache.ts",
+        "bytes":  18036,
+        "sha256":  "1aff265309d7ef69f0b3ef1f5a74e96b8b531dc6fbba91f161d6153efbcca0b9"
+    },
+    {
+        "path":  "frontend/src/api/sessionScope.ts",
+        "bytes":  1401,
+        "sha256":  "cc8e9e74261d40c4500f484f353306809280f0391c9923e6e15de8cba51e5a72"
+    },
+    {
+        "path":  "frontend/src/App.vue",
+        "bytes":  4724,
+        "sha256":  "d44cab11edf111e33526e2d84eca66d9fe5e074e47909be5344a020a871ed78c"
+    },
+    {
+        "path":  "frontend/src/main.ts",
+        "bytes":  111,
+        "sha256":  "0d42fb6bb74a51d647f20a0cd2bcdcc7b89b146f4cdfbf6f1f7b640e7e036119"
+    },
+    {
+        "path":  "frontend/src/style.css",
+        "bytes":  18788,
+        "sha256":  "6411bd078a3cd00bd06ad7cef259c57f94d4c6d1ec6baaf3c0766dbf3f376e56"
+    },
+    {
+        "path":  "frontend/src/views/ChatView.vue",
+        "bytes":  34425,
+        "sha256":  "7881cb6cf85eb5d7dffcb4a706a5ae6a9ac582ad64ff0bb5ed7e39e701d23a7f"
+    },
+    {
+        "path":  "frontend/src/views/DevicesPanel.vue",
+        "bytes":  2909,
+        "sha256":  "72999a8cb73f43af9b592f1ea388dd98c4fe32995dc112f6d8755ea7d4658c3f"
+    },
+    {
+        "path":  "frontend/src/views/FriendsPanel.vue",
+        "bytes":  8569,
+        "sha256":  "25dfb352529738b9bf53eb2e56450c1fdd5ae83e841ac31f49c4b3740573930a"
+    },
+    {
+        "path":  "frontend/src/views/GroupsPanel.vue",
+        "bytes":  8659,
+        "sha256":  "e74a42a45dc64be206a0c27b4ceca6ce0afe9a850ad70da7b3095b48233e0454"
+    },
+    {
+        "path":  "frontend/src/views/HealthView.vue",
+        "bytes":  4135,
+        "sha256":  "a27b0d30186690ef29ae34a97c4f6e85df5fcf6e4753f4cead307958ab47b323"
+    },
+    {
+        "path":  "frontend/tests/cache-reset.mjs",
+        "bytes":  827,
+        "sha256":  "92ef3b9c33b003b4bc6827e1b5b935b01de3a85ccf56adfe66df300825736d56"
+    },
+    {
+        "path":  "frontend/tests/cluster.mjs",
+        "bytes":  4929,
+        "sha256":  "cdefcf73661aab8d468f1726d5f24a060243724bc864e33aaec6e2f402d9ba00"
+    },
+    {
+        "path":  "frontend/tests/cluster-client.mjs",
+        "bytes":  6773,
+        "sha256":  "b7199171c08c9e785aa929ad39436747d53850cee78061d520f1059f1aab6ef2"
+    },
+    {
+        "path":  "frontend/tests/cluster-faults.mjs",
+        "bytes":  6394,
+        "sha256":  "2f85ac91acc9822a8240e2bd9e4e5f877161cdad0aab30150b5184dc31befec6"
+    },
+    {
+        "path":  "frontend/tests/cluster-load.mjs",
+        "bytes":  8456,
+        "sha256":  "ed71218f8f33c87dc1fe744663808d33f4d2505d972b154b036e1b1b72a8715c"
+    },
+    {
+        "path":  "frontend/tests/cluster-ui.mjs",
+        "bytes":  5309,
+        "sha256":  "e92a2b322fa3e6bea99e325d66ba6e2e6f5808ff1519be728897ecb717b02c7e"
+    },
+    {
+        "path":  "frontend/tests/load-evidence.mjs",
+        "bytes":  2799,
+        "sha256":  "3aec425565e466e32cce3b081311ef5f65ae6470446cbf8ca2248a846371468d"
+    },
+    {
+        "path":  "frontend/tests/load-evidence.test.mjs",
+        "bytes":  1823,
+        "sha256":  "76a9ad4dd0dd4fcc5f8ca3c0581e5ed8e89bc65549600f5baa11e2984d4442e5"
+    },
+    {
+        "path":  "frontend/tests/round3-delivery.mjs",
+        "bytes":  16849,
+        "sha256":  "c15e93cca3e6fe4bafa01c1bc3bd154cc0c094289ca33ed4de7660951ee55c09"
+    },
+    {
+        "path":  "frontend/tests/round5-stack.mjs",
+        "bytes":  23247,
+        "sha256":  "081fb4fb52c6c8f7acf0e1cd4ffb1a9269a76fcc5743a7dc669788dbf5506910"
+    },
+    {
+        "path":  "frontend/tests/round6-load.mjs",
+        "bytes":  17318,
+        "sha256":  "3730dc055ff07113dc79d38824ce59fe0902c7cd3e87e07e0da171e43e0c4cc9"
+    },
+    {
+        "path":  "frontend/tests/runtime.mjs",
+        "bytes":  709,
+        "sha256":  "c07cd9b18d3631728d4d16f8ae86af85fbc426150d6dcd8c18bf714c26ade08c"
+    },
+    {
+        "path":  "frontend/tests/stage0.mjs",
+        "bytes":  5009,
+        "sha256":  "0b336bbb53020015dba64f426d7bf4cdb793e946bd6dcdb18791fd1082544684"
+    },
+    {
+        "path":  "frontend/tests/stage1.mjs",
+        "bytes":  8694,
+        "sha256":  "77f7e7d6330451b56968c2e4092bb954afe6c386ad98286733f4dc2071317d18"
+    },
+    {
+        "path":  "frontend/tests/stage2.mjs",
+        "bytes":  16551,
+        "sha256":  "38e4c5120f486c93672c4bcd64c21ad8615bddfcd1f40d5456e60e209542904a"
+    },
+    {
+        "path":  "frontend/tests/stage3.mjs",
+        "bytes":  17271,
+        "sha256":  "08685c7b3779d141897708b25c5c17b418f50495a0222ef60cb45a74bc8fcd56"
+    },
+    {
+        "path":  "frontend/tests/stage4a.mjs",
+        "bytes":  19855,
+        "sha256":  "a0bde1789007cb77c2d96b65e5c54fbf48b35c8ebe0a9eb8c13d59b03238bb58"
+    },
+    {
+        "path":  "frontend/tests/stage4b.mjs",
+        "bytes":  27345,
+        "sha256":  "012bc802a19d9c2ba0ed0b1cb58c848af9cd4bda72321eff3a74a61213c76bd1"
+    },
+    {
+        "path":  "frontend/tests/stage5.mjs",
+        "bytes":  23524,
+        "sha256":  "1982e72608f05ec92b65a485f3d74c0d0f448f975933a52e4a73c1df4026242b"
+    },
+    {
+        "path":  "frontend/tests/stage6a.mjs",
+        "bytes":  23664,
+        "sha256":  "c1f97c3fb3d8c89e91926082f6bcae2546f37d9651d1b370aa83005a443af61d"
+    },
+    {
+        "path":  "frontend/tests/stage6a-migration.mjs",
+        "bytes":  3198,
+        "sha256":  "c52a29fffd9742c63eda55092668797b37430f0232be2d556bbb78e67ba03139"
+    },
+    {
+        "path":  "frontend/tests/stage6b.mjs",
+        "bytes":  34128,
+        "sha256":  "a54f653adea12b9a1e05537b6571e2bdf01ec5ed650ea0d5b8a4997c24ec98b4"
+    },
+    {
+        "path":  "frontend/tests/stage6c.mjs",
+        "bytes":  28834,
+        "sha256":  "c67e8892f491d8ba2ce2017b786c5c9114a9d285b0bf4c6aa479a0ac9a7e7cdc"
+    },
+    {
+        "path":  "frontend/tests/stage7a.mjs",
+        "bytes":  25733,
+        "sha256":  "107786f316648ab4bf4ba1267c09d7c361ff4caedcdf38d183eefc85e696e097"
+    },
+    {
+        "path":  "frontend/tests/stage7b.mjs",
+        "bytes":  29920,
+        "sha256":  "873db3dc128b904b44aaf501a50d1029b276bf59ac226953132f574a81b37339"
+    },
+    {
+        "path":  "frontend/tests/stage7c.mjs",
+        "bytes":  27662,
+        "sha256":  "2936a6ecbd53072ca445f11fe038645a55e86b9d844d207db285ade6c2f8c495"
+    },
+    {
+        "path":  "frontend/tsconfig.json",
+        "bytes":  377,
+        "sha256":  "d95920d7c4541b257245b1c39c67fc1a5130100dc3a680a0d8131edcff926139"
+    },
+    {
+        "path":  "frontend/vite.config.ts",
+        "bytes":  501,
+        "sha256":  "4b26e072ef951b2cd083ceeed23fcad327bf5a929be455285446a047f7306021"
+    },
+    {
+        "path":  "loadtest/pom.xml",
+        "bytes":  1714,
+        "sha256":  "0c9f959a695c81977cd3ab768d6bae3d90bac3e73c2b71eb190c94b6186098cb"
+    },
+    {
+        "path":  "loadtest/src/test/java/com/example/chat/load/ChatDeliverySimulation.java",
+        "bytes":  4121,
+        "sha256":  "bafc3ca03fc60068c8b83f447252cd1a67a2a27f8ec52dca09308228562894e9"
+    },
+    {
+        "path":  "loadtest/src/test/java/com/example/chat/load/ChatStackSimulation.java",
+        "bytes":  5996,
+        "sha256":  "5fd7695362b519a45f1320d8f5e6ff261002f49577bade777499864218db2442"
+    },
+    {
+        "path":  "README.md",
+        "bytes":  8685,
+        "sha256":  "b2910ba5b9470824778eb643577337731e46882f45523d999b875ab0bc76965b"
+    },
+    {
+        "path":  "README-history.md",
+        "bytes":  37801,
+        "sha256":  "8b224271065d41057be19d061d066cf7a7a3765da25a92201c522807c10b53a6"
+    },
+    {
+        "path":  "scripts/check.ps1",
+        "bytes":  585,
+        "sha256":  "70350ab52bc363ebaa5b4bb69c411e0c0b48e31c154b290aaaa6ff4a3597fefb"
+    },
+    {
+        "path":  "scripts/cluster-env.ps1",
+        "bytes":  351,
+        "sha256":  "af02e7ac130789ef4795390ec3ed8241e23515f3353e1d7ce21c9e32f21e5341"
+    },
+    {
+        "path":  "scripts/cluster-outbox.mjs",
+        "bytes":  1286,
+        "sha256":  "e1728a0a788553973a6c9158a4d829af4ac3fcaf07cd571e9620aba1699a53f0"
+    },
+    {
+        "path":  "scripts/database-env.ps1",
+        "bytes":  419,
+        "sha256":  "ef8d9363b0b78238af228391a04892a34f2b63191b77f8839c534e9561d24de1"
+    },
+    {
+        "path":  "scripts/inspect-database.mjs",
+        "bytes":  2291,
+        "sha256":  "93ba0b8b797717aa13c91ec94b527ad97bf6c4ad87c5158c77f5b2d5f19667e6"
+    },
+    {
+        "path":  "scripts/inspect-database.ps1",
+        "bytes":  255,
+        "sha256":  "e9673788b540ff6824739008ddd03834cd2ecb416c8383ebc5cf983676eab823"
+    },
+    {
+        "path":  "scripts/inspect-routes.mjs",
+        "bytes":  1580,
+        "sha256":  "ec3eb3be5c55f946981b1376f55b344dd2845b407d0fcebb192a6e0eab5d7a71"
+    },
+    {
+        "path":  "scripts/inspect-stack.ps1",
+        "bytes":  1921,
+        "sha256":  "4522dc7958542af8da70b6bd73d1818b7357c6d7017258b65326bf9e9f281818"
+    },
+    {
+        "path":  "scripts/java-env.ps1",
+        "bytes":  2081,
+        "sha256":  "2e9002e05570f36622ad79135b750a86ad7ed9d63ff57dabc47df562b526db23"
+    },
+    {
+        "path":  "scripts/mq.mjs",
+        "bytes":  3145,
+        "sha256":  "bc7c5afc2193ba9c4e54d6c1b55745bb618f8576b03d13ab27d4bc205e02771a"
+    },
+    {
+        "path":  "scripts/outbox.mjs",
+        "bytes":  4523,
+        "sha256":  "ebbebcfa3e68b09e46b853d0b2765a2d6e98b119049476d81d5e9d82fdf4c30e"
+    },
+    {
+        "path":  "scripts/package-source.ps1",
+        "bytes":  1875,
+        "sha256":  "553046c7255737dcb799da59de27064de0036df274fd00fa0ab8c514616672b0"
+    },
+    {
+        "path":  "scripts/run-round3-load.ps1",
+        "bytes":  2029,
+        "sha256":  "c151b794b4a2dd12bc2252c0db713377d6c3f13c89a0024b7ed1f57be2b65106"
+    },
+    {
+        "path":  "scripts/run-stack-load.ps1",
+        "bytes":  533,
+        "sha256":  "74494dbd051ba27e2a62c6cf00914c55a35aec23fa0fcf2ff9635dcec270c1b8"
+    },
+    {
+        "path":  "scripts/send-demo-messages.mjs",
+        "bytes":  4498,
+        "sha256":  "6b2367b43b550d08cbbaf9d0074c1e57fbf09b61def9648b2bf9e5950798ea71"
+    },
+    {
+        "path":  "scripts/setup-tools.ps1",
+        "bytes":  1940,
+        "sha256":  "185ddaff8807ffeac2ea5222f30eda4ea87d336d3609328f4114668f35fd0856"
+    },
+    {
+        "path":  "scripts/stack-env.ps1",
+        "bytes":  407,
+        "sha256":  "a7b9f89445771a2ed5ae2842054d8dc5c7faa20464e8d16959475310d367e88f"
+    },
+    {
+        "path":  "scripts/start.ps1",
+        "bytes":  3798,
+        "sha256":  "4b6e1d654210e6c0e4e93824f6b9b926682a76e7559f79926b154f40631f0f43"
+    },
+    {
+        "path":  "scripts/start-backend.ps1",
+        "bytes":  1416,
+        "sha256":  "f3ff2e2903526f91d7f0f9ab277f4dc4f3f71d45e466e603fb43ef47b392d7a2"
+    },
+    {
+        "path":  "scripts/start-cluster.ps1",
+        "bytes":  2952,
+        "sha256":  "de5cbda9b8c0d8d4e32469845a38e69317a84a2b700568207052cc3bdf8b9b07"
+    },
+    {
+        "path":  "scripts/start-database.ps1",
+        "bytes":  2799,
+        "sha256":  "96080e9c2d5bbb6c04f09c2fae166d72700e5aa84639dc9fd71a76a39895bee8"
+    },
+    {
+        "path":  "scripts/start-frontend.ps1",
+        "bytes":  418,
+        "sha256":  "6b2a8f9a5dc90a1ea730c377c2dcbd3d559e21c63298b17cb0c2ea32fc624ebe"
+    },
+    {
+        "path":  "scripts/start-redis.ps1",
+        "bytes":  763,
+        "sha256":  "363e50988d73bd2cd5cd700a502bd3cf17f2773a480897b76cdbb23113f28622"
+    },
+    {
+        "path":  "scripts/start-rocketmq.ps1",
+        "bytes":  1121,
+        "sha256":  "10f9358fe281df3cc31ac4c53a86014e54361a746731007753634d39f1b09702"
+    },
+    {
+        "path":  "scripts/start-stack.ps1",
+        "bytes":  2967,
+        "sha256":  "765abb5e7ca2d024e9e5051651ca907e3450bc01efff688d02c9c09c06eb84ba"
+    },
+    {
+        "path":  "scripts/stop.ps1",
+        "bytes":  867,
+        "sha256":  "04c4c7f930f2105bf829de218492efcefbd9a144731139cdf73b4440d6b2b76d"
+    },
+    {
+        "path":  "scripts/stop-cluster.ps1",
+        "bytes":  199,
+        "sha256":  "e92ca56b88954d7e219e9910326c3650cb3389fcea9df4f1c0019eaa3de6d8ec"
+    },
+    {
+        "path":  "scripts/stop-database.ps1",
+        "bytes":  334,
+        "sha256":  "f82a26e063d9413d3eb0e998ea2d2bb1338316de7a7cb134e4132deb48510fbe"
+    },
+    {
+        "path":  "scripts/stop-redis.ps1",
+        "bytes":  192,
+        "sha256":  "2896e843de46de82399b8a36e3c8b1a3886a2f9a5f10892aa18c279ec1f8f848"
+    },
+    {
+        "path":  "scripts/stop-rocketmq.ps1",
+        "bytes":  305,
+        "sha256":  "0136b8c5f5be310b0fc298b414d2b6b95b0ce4e78724adaf773fd0f16e79bb11"
+    },
+    {
+        "path":  "scripts/stop-stack.ps1",
+        "bytes":  238,
+        "sha256":  "03dc7163d7da2c002e291ada385b795585698eaac6949fe854024d897b81ee07"
+    },
+    {
+        "path":  "scripts/summarize-round7.mjs",
+        "bytes":  5666,
+        "sha256":  "35d7ef26f325b9507139c47edfe9c9ed69961e637541e629b4aeb61eda9852ab"
+    },
+    {
+        "path":  "scripts/verify-complete.ps1",
+        "bytes":  1335,
+        "sha256":  "63459be1de37fcaf142c5fb65cdcb2fd32e91966a15f07d4da683d384b3e3612"
+    },
+    {
+        "path":  "scripts/verify-lifecycle.ps1",
+        "bytes":  1624,
+        "sha256":  "ecdfc3b88ff031610e20925f42a548907470764469c6c389f387fef3fad48b17"
+    },
+    {
+        "path":  "scripts/verify-restoration.ps1",
+        "bytes":  2879,
+        "sha256":  "e21b873c66ff925db8bbe374046c2ebdd99d9a7c8bdb0561d11363077a3fd483"
+    },
+    {
+        "path":  "scripts/verify-round2-data.mjs",
+        "bytes":  3177,
+        "sha256":  "09b457ae0352d2822c8d4eab1e70dfa46c8deed25729a727d9073d3a86d87814"
+    },
+    {
+        "path":  "scripts/verify-round3-delivery.ps1",
+        "bytes":  2181,
+        "sha256":  "9081412823a0ce3dbc2751335f1f7f5dbf8a898ef5f36436c25fa861d9215ed3"
+    },
+    {
+        "path":  "scripts/verify-round4-delivery.ps1",
+        "bytes":  2788,
+        "sha256":  "d5070dc5cd2d515aa56c4cbdc7d411d0c609544bf7e4c723eb5ecf582738d55a"
+    },
+    {
+        "path":  "scripts/verify-round6.ps1",
+        "bytes":  6260,
+        "sha256":  "c9608783f065fdb531f6627ea1f3e227fdfb9f5a5e1c8115a049b66b0289f4e1"
+    },
+    {
+        "path":  "scripts/verify-round7.ps1",
+        "bytes":  194,
+        "sha256":  "0ff12b6134b7af11d6908b903a5a1889f5c155fde6a233ef56f8e92d4c768302"
+    },
+    {
+        "path":  "scripts/verify-stack.ps1",
+        "bytes":  1595,
+        "sha256":  "5e3fc958f3f78b7f393830e1072fe9c9c49a72629db21593fb85db1f4b76374c"
+    }
+]

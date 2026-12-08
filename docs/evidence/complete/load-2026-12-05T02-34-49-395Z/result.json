@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "generated": 0,
+  "receipts": 0,
+  "errorCount": 0,
+  "realtimeUnique": 0,
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n22 !== 20\n\n    at file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/tests/cluster-load.mjs:63:10\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)",
+  "samples": [],
+  "finishedAt": "2026-12-05T02:34:55.251Z"
+}

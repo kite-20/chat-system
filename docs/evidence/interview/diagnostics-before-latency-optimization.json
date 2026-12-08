@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    "A real message was saved and received across gateways while DEBUG was enabled",
+    "All four message-stage DEBUG markers were observed for the same SQL message ID without body or operations credential",
+    "Read-only trace CLI returned real message, Outbox and publication/consumption audit metadata without message body or local credentials"
+  ],
+  "messageId": "228797",
+  "stages": [
+    "MQ_SEND_OK",
+    "LOCAL_ENQUEUED",
+    "RELAY_SENT",
+    "RELAY_HANDLED"
+  ],
+  "restoredDefaultLogging": true,
+  "checkedAt": "2026-12-05T08:18:07.802Z",
+  "scope": "One real cross-gateway message, SQL trace and stage-log inspection; does not assert that enqueued logs prove device persistence or read state."
+}

@@ -1,0 +1,17 @@
+﻿{
+    "checkedAt":  "2026-12-05T04:46:49.0295805Z",
+    "sourceFileCount":  224,
+    "changedOrAddedFileCount":  50,
+    "testedApplicationEntries":  143,
+    "testedAndDeployedApplicationEntriesIdentical":  true,
+    "running":  [
+                    {
+                        "service":  "gateway-a",
+                        "jarSha256":  "d2d48942ee07d2e1fcdc4a9e6a82905c8d72c165c383d3c320409f0937d5b463"
+                    },
+                    {
+                        "service":  "gateway-b",
+                        "jarSha256":  "d2d48942ee07d2e1fcdc4a9e6a82905c8d72c165c383d3c320409f0937d5b463"
+                    }
+                ]
+}

@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-05T08:06:49.410Z",
+  "checks": [
+    "A-to-B real-time delivery and sender other-device delivery without HTTP sync",
+    "same-node devices receive message copies but receipts and send errors stay on the originating connection",
+    "B-to-A real-time delivery",
+    "cross-node idempotent retry saves exactly one message and one outbox event",
+    "one-use ticket issued on one gateway cannot be reused on the other",
+    "remote delivery and sync enforce current group membership",
+    "125 offline messages recovered over 3 fixed-bound pages without duplicates"
+  ],
+  "metrics": [
+    {
+      "checkedAt": "2026-12-05T08:06:49.247026630Z",
+      "gateway": {
+        "processInstance": "662a5bad-abab-45c7-9c0c-2d533dc4b72b",
+        "invalid": 0,
+        "nodeId": "gateway-a",
+        "received": 65,
+        "queueCapacity": 512,
+        "noSubscriber": 0,
+        "queueDepth": 0,
+        "sent": 65,
+        "enabled": true,
+        "failures": 0,
+        "subscribed": true,
+        "dropped": 0,
+        "directoryFresh": true
+      },
+      "rateLimit": {
+        "capacity": 200,
+        "unavailable": 0,
+        "enabled": true,
+        "limited": 0,
+        "refillPerSecond": 120,
+        "allowed": 129
+      },
+      "authenticatedConnections": 2,
+      "transportConnections": 2,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "publishers": {
+        "active": 6,
+        "limit": 8
+      },
+      "outbound": {
+        "queued": 0,
+        "completed": 394,
+        "callerRuns": 0,
+        "active": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 228792
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 130,
+        "sampled": 0,
+        "expired": 0,
+        "evicted": 0,
+        "pending": 130
+      }
+    },
+    {
+      "checkedAt": "2026-12-05T08:06:49.328313703Z",
+      "gateway": {
+        "sent": 65,
+        "queueDepth": 0,
+        "noSubscriber": 0,
+        "queueCapacity": 512,
+        "received": 65,
+        "nodeId": "gateway-b",
+        "invalid": 0,
+        "processInstance": "3c72c5b2-ad71-4827-a32a-0b37d0d55dc2",
+        "directoryFresh": true,
+        "dropped": 0,
+        "subscribed": true,
+        "failures": 0,
+        "enabled": true
+      },
+      "rateLimit": {
+        "capacity": 200,
+        "allowed": 1,
+        "refillPerSecond": 120,
+        "limited": 0,
+        "enabled": true,
+        "unavailable": 0
+      },
+      "authenticatedConnections": 2,
+      "transportConnections": 2,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "publishers": {
+        "limit": 8,
+        "active": 0
+      },
+      "outbound": {
+        "completed": 144,
+        "queued": 0,
+        "active": 0,
+        "callerRuns": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 228792
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 2,
+        "sampled": 0,
+        "expired": 0,
+        "evicted": 0,
+        "pending": 2
+      }
+    }
+  ]
+}

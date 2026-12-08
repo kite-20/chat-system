@@ -1,0 +1,610 @@
+{
+  "status": "LATENCY_TARGET_NOT_MET",
+  "checkedAt": "2026-12-05T15:08:07.226Z",
+  "latencyTargetMs": 500,
+  "latencyTargetMet": false,
+  "shortLoadLatencyTargetMet": true,
+  "oneSecondMilestoneMet": false,
+  "backend": {
+    "tests": 130,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "operationsChecks": 4,
+  "cleanStartChecks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials",
+    "Source container build and all services healthy on separate ports",
+    "All seven actual dual-gateway scenarios, including per-connection reply routing, passed on new database",
+    "Built frontend served through isolated Nginx entry"
+  ],
+  "matrix": [
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T14-29-53-534Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 1,
+      "groupMembers": 2,
+      "seconds": 60.00025049999999,
+      "rate": 99.99958250174306,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000
+      ],
+      "expectedDeviceDeliveries": 6000,
+      "deviceDeliveries": 6000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 325.20529999999417,
+      "receiverP99Ms": [
+        325.20529999999417
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T14-31-24-371Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 3,
+      "groupMembers": 4,
+      "seconds": 60.0648428,
+      "rate": 99.89204533471283,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 18000,
+      "deviceDeliveries": 18000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 264.5289000000048,
+      "receiverP99Ms": [
+        266.39830000000075,
+        262.66839999999866,
+        265.4852000000028
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T14-32-56-386Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 50,
+      "receivingDevices": 5,
+      "groupMembers": 4,
+      "seconds": 60.1095401,
+      "rate": 99.81776586575482,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 30000,
+      "deviceDeliveries": 30000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 310.03379999999015,
+      "receiverP99Ms": [
+        310.03379999999015,
+        302.713499999998,
+        309.6875,
+        302.6354999999967,
+        308.7583999999915
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    }
+  ],
+  "diagnosticsChecks": 3,
+  "defaultLoggingRestored": true,
+  "driveMigration": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-05T07:56:27.6741156Z",
+    "originalContainers": 34,
+    "originalVolumes": 16,
+    "originalContainerIdsPreserved": true,
+    "originalVolumeNamesPreserved": true,
+    "databaseReadSucceeded": true,
+    "containerWriteSucceeded": true,
+    "backupSha256": "9b114d80f412609fbb79941d53830fa363ab95b825820808cfec7f6b8995c9dd",
+    "actualDockerDisk": "D:\\DockerData\\disk\\docker_data.vhdx",
+    "mechanism": "NTFS directory junction at the original Docker disk directory; unsupported settings removed",
+    "activeProject": "D:\\CodexWork\\chat-system",
+    "freeCBytes": 22905757696,
+    "scope": "Inventory, original volume identity, chat database read, container filesystem write and original active-container restoration; not a functional audit of unrelated applications."
+  },
+  "functionalChecks": 7,
+  "uiChecks": 3,
+  "uiErrors": [],
+  "faultChecks": 3,
+  "recoveries": [
+    {
+      "dependency": "gateway-b",
+      "recoveryMs": 13011.0578,
+      "measurement": "SIGKILL request through restart, reconnect and SQL sequence recovery",
+      "recoveredMessages": 1
+    },
+    {
+      "dependency": "redis",
+      "recoveryMs": 10364.485499999999,
+      "measurement": "Redis restart request through fresh subscriptions and real-time original-ID retry receipt",
+      "rejectedBeforeRecovery": true
+    },
+    {
+      "dependency": "rocketmq",
+      "recoveryMs": 25448.355900000002,
+      "measurement": "Broker restart request through manual FAILED replay, PUBLISHED and receiver real-time frame",
+      "manualReplayRequired": true,
+      "replayCount": 1
+    }
+  ],
+  "applicationEntryIdentity": {
+    "checkedAt": "2026-12-05T13:35:22.0086848Z",
+    "backendTests": 130,
+    "testedApplicationEntries": 148,
+    "running": [
+      {
+        "service": "gateway-a",
+        "jarSha256": "fe1912aa3ecbe9f11e5b31b00d309cbf20667b4a1a99b5910b98e7eb06d77ce2",
+        "applicationEntries": 148,
+        "testedApplicationEntriesIdentical": true
+      },
+      {
+        "service": "gateway-b",
+        "jarSha256": "fe1912aa3ecbe9f11e5b31b00d309cbf20667b4a1a99b5910b98e7eb06d77ce2",
+        "applicationEntries": 148,
+        "testedApplicationEntriesIdentical": true
+      }
+    ],
+    "scope": "Windows Maven verify JAR application classes/resources compared byte-for-byte with Linux-built runtime JARs; package metadata may differ."
+  },
+  "githubWorkPerformed": false,
+  "currentFullLoad": {
+    "file": "docs/evidence/complete/load-2026-12-05T14-35-42-525Z/result.json",
+    "status": "FAIL",
+    "generated": 180000,
+    "deviceDeliveries": 900000,
+    "receiverCountsBeforeSync": [
+      180000,
+      180000,
+      180000,
+      180000,
+      180000
+    ],
+    "realtimeP99Ms": 2317.187900000019,
+    "receiverP99Ms": [
+      2328.809100000013,
+      2305.1282000000065,
+      2324.1607000000076,
+      2308.8838000000105,
+      2319.647399999987
+    ],
+    "criteria": {
+      "allSendsSaved": true,
+      "allRealtimeDelivered": true,
+      "connectionsSustained": true,
+      "rateWithinFivePercent": true,
+      "realtimeLatencyTarget": false
+    },
+    "actualSendRate": 99.99991748340142,
+    "sendDurationSeconds": 1800.0014853,
+    "progressEvidence": "docs/evidence/performance/load-2026-12-05T14-35-42-525Z-progress.json",
+    "peakCumulativeP99Ms": 6300.0425000000105,
+    "transientSamples": [
+      {
+        "elapsedSeconds": 210,
+        "generated": 21000,
+        "receipts": 21000,
+        "received": 20988,
+        "p99Ms": 6300.0425000000105
+      },
+      {
+        "elapsedSeconds": 240,
+        "generated": 24002,
+        "receipts": 24002,
+        "received": 23995,
+        "p99Ms": 6142.347299999994
+      },
+      {
+        "elapsedSeconds": 270,
+        "generated": 27001,
+        "receipts": 27001,
+        "received": 26989,
+        "p99Ms": 5992.80349999998
+      },
+      {
+        "elapsedSeconds": 300,
+        "generated": 30002,
+        "receipts": 30002,
+        "received": 29987,
+        "p99Ms": 5896.181400000001
+      },
+      {
+        "elapsedSeconds": 330,
+        "generated": 33001,
+        "receipts": 33001,
+        "received": 32913,
+        "p99Ms": 5812.412299999996
+      },
+      {
+        "elapsedSeconds": 360,
+        "generated": 36001,
+        "receipts": 36001,
+        "received": 35987,
+        "p99Ms": 5705.229000000021
+      },
+      {
+        "elapsedSeconds": 390,
+        "generated": 39002,
+        "receipts": 39002,
+        "received": 38990,
+        "p99Ms": 5615.729800000001
+      },
+      {
+        "elapsedSeconds": 420,
+        "generated": 42002,
+        "receipts": 42002,
+        "received": 41992,
+        "p99Ms": 5535.678199999995
+      },
+      {
+        "elapsedSeconds": 450,
+        "generated": 45001,
+        "receipts": 45001,
+        "received": 44989,
+        "p99Ms": 5410.243500000011
+      },
+      {
+        "elapsedSeconds": 480,
+        "generated": 48001,
+        "receipts": 48001,
+        "received": 47989,
+        "p99Ms": 5322.876199999999
+      },
+      {
+        "elapsedSeconds": 510,
+        "generated": 51001,
+        "receipts": 51001,
+        "received": 50998,
+        "p99Ms": 5228.076000000001
+      },
+      {
+        "elapsedSeconds": 540,
+        "generated": 54000,
+        "receipts": 54000,
+        "received": 53990,
+        "p99Ms": 5108.852899999998
+      },
+      {
+        "elapsedSeconds": 570,
+        "generated": 57002,
+        "receipts": 57002,
+        "received": 57000,
+        "p99Ms": 4991.054900000017
+      },
+      {
+        "elapsedSeconds": 600,
+        "generated": 60002,
+        "receipts": 60002,
+        "received": 59991,
+        "p99Ms": 4888.656900000002
+      },
+      {
+        "elapsedSeconds": 630,
+        "generated": 63001,
+        "receipts": 63001,
+        "received": 62994,
+        "p99Ms": 4791.692299999995
+      },
+      {
+        "elapsedSeconds": 660,
+        "generated": 66001,
+        "receipts": 66001,
+        "received": 65991,
+        "p99Ms": 4705.518100000016
+      },
+      {
+        "elapsedSeconds": 690,
+        "generated": 69001,
+        "receipts": 69001,
+        "received": 68991,
+        "p99Ms": 4605.931500000006
+      },
+      {
+        "elapsedSeconds": 720,
+        "generated": 72002,
+        "receipts": 72002,
+        "received": 71997,
+        "p99Ms": 4507.013299999991
+      },
+      {
+        "elapsedSeconds": 750,
+        "generated": 75001,
+        "receipts": 75001,
+        "received": 74993,
+        "p99Ms": 4378.432399999991
+      },
+      {
+        "elapsedSeconds": 780,
+        "generated": 78001,
+        "receipts": 78001,
+        "received": 77994,
+        "p99Ms": 4235.381699999998
+      },
+      {
+        "elapsedSeconds": 810,
+        "generated": 81001,
+        "receipts": 81001,
+        "received": 80997,
+        "p99Ms": 4116.868999999977
+      },
+      {
+        "elapsedSeconds": 840,
+        "generated": 84002,
+        "receipts": 84002,
+        "received": 83997,
+        "p99Ms": 3959.000800000009
+      },
+      {
+        "elapsedSeconds": 870,
+        "generated": 87001,
+        "receipts": 87001,
+        "received": 86999,
+        "p99Ms": 3835.466000000015
+      },
+      {
+        "elapsedSeconds": 900,
+        "generated": 90001,
+        "receipts": 90001,
+        "received": 89991,
+        "p99Ms": 3712.484599999996
+      },
+      {
+        "elapsedSeconds": 930,
+        "generated": 93002,
+        "receipts": 93002,
+        "received": 92993,
+        "p99Ms": 3571.024599999975
+      },
+      {
+        "elapsedSeconds": 960,
+        "generated": 96002,
+        "receipts": 96002,
+        "received": 95999,
+        "p99Ms": 3430.6900000000023
+      },
+      {
+        "elapsedSeconds": 990,
+        "generated": 99000,
+        "receipts": 99000,
+        "received": 98991,
+        "p99Ms": 3382.0215000000026
+      },
+      {
+        "elapsedSeconds": 1020,
+        "generated": 102002,
+        "receipts": 102002,
+        "received": 102001,
+        "p99Ms": 3327.6821000000054
+      },
+      {
+        "elapsedSeconds": 1050,
+        "generated": 105001,
+        "receipts": 105001,
+        "received": 104996,
+        "p99Ms": 3279.284400000004
+      },
+      {
+        "elapsedSeconds": 1080,
+        "generated": 108001,
+        "receipts": 108001,
+        "received": 107987,
+        "p99Ms": 3218.142200000002
+      },
+      {
+        "elapsedSeconds": 1110,
+        "generated": 111001,
+        "receipts": 111001,
+        "received": 110994,
+        "p99Ms": 3145.173700000014
+      },
+      {
+        "elapsedSeconds": 1140,
+        "generated": 114001,
+        "receipts": 114001,
+        "received": 113963,
+        "p99Ms": 3081.9550000000163
+      },
+      {
+        "elapsedSeconds": 1170,
+        "generated": 117001,
+        "receipts": 117001,
+        "received": 116992,
+        "p99Ms": 3004.8511
+      },
+      {
+        "elapsedSeconds": 1200,
+        "generated": 120002,
+        "receipts": 120002,
+        "received": 120002,
+        "p99Ms": 2950.8355000000156
+      },
+      {
+        "elapsedSeconds": 1230,
+        "generated": 123002,
+        "receipts": 123002,
+        "received": 123000,
+        "p99Ms": 2909.863100000017
+      },
+      {
+        "elapsedSeconds": 1260,
+        "generated": 126001,
+        "receipts": 126001,
+        "received": 125989,
+        "p99Ms": 2880.3476000000082
+      },
+      {
+        "elapsedSeconds": 1290,
+        "generated": 129001,
+        "receipts": 129001,
+        "received": 128997,
+        "p99Ms": 2839.1161999999895
+      },
+      {
+        "elapsedSeconds": 1320,
+        "generated": 132001,
+        "receipts": 132001,
+        "received": 131992,
+        "p99Ms": 2807.778099999996
+      },
+      {
+        "elapsedSeconds": 1350,
+        "generated": 135001,
+        "receipts": 135001,
+        "received": 134997,
+        "p99Ms": 2774.9076999999816
+      },
+      {
+        "elapsedSeconds": 1380,
+        "generated": 138001,
+        "receipts": 138001,
+        "received": 137991,
+        "p99Ms": 2738.604399999982
+      },
+      {
+        "elapsedSeconds": 1410,
+        "generated": 141001,
+        "receipts": 141001,
+        "received": 140996,
+        "p99Ms": 2706.7636000000057
+      },
+      {
+        "elapsedSeconds": 1440,
+        "generated": 144001,
+        "receipts": 144001,
+        "received": 144001,
+        "p99Ms": 2676.4238999999943
+      },
+      {
+        "elapsedSeconds": 1470,
+        "generated": 147002,
+        "receipts": 147002,
+        "received": 146995,
+        "p99Ms": 2642.034900000028
+      },
+      {
+        "elapsedSeconds": 1500,
+        "generated": 150002,
+        "receipts": 150002,
+        "received": 149993,
+        "p99Ms": 2606.622000000003
+      },
+      {
+        "elapsedSeconds": 1530,
+        "generated": 153001,
+        "receipts": 153001,
+        "received": 152993,
+        "p99Ms": 2570.191399999894
+      },
+      {
+        "elapsedSeconds": 1560,
+        "generated": 156001,
+        "receipts": 156001,
+        "received": 155988,
+        "p99Ms": 2540.2494000000006
+      },
+      {
+        "elapsedSeconds": 1590,
+        "generated": 159001,
+        "receipts": 159001,
+        "received": 158999,
+        "p99Ms": 2514.032600000006
+      },
+      {
+        "elapsedSeconds": 1620,
+        "generated": 162001,
+        "receipts": 162001,
+        "received": 161996,
+        "p99Ms": 2489.043399999995
+      },
+      {
+        "elapsedSeconds": 1650,
+        "generated": 165002,
+        "receipts": 165002,
+        "received": 164993,
+        "p99Ms": 2454.3433000000077
+      },
+      {
+        "elapsedSeconds": 1680,
+        "generated": 168000,
+        "receipts": 168000,
+        "received": 167993,
+        "p99Ms": 2427.498099999997
+      },
+      {
+        "elapsedSeconds": 1710,
+        "generated": 171001,
+        "receipts": 171001,
+        "received": 170995,
+        "p99Ms": 2393.522100000002
+      },
+      {
+        "elapsedSeconds": 1740,
+        "generated": 174001,
+        "receipts": 174001,
+        "received": 173997,
+        "p99Ms": 2365.1644999999553
+      },
+      {
+        "elapsedSeconds": 1770,
+        "generated": 177001,
+        "receipts": 177001,
+        "received": 176999,
+        "p99Ms": 2342.4955999999947
+      }
+    ]
+  },
+  "historicalFullLoad": {
+    "file": "docs/evidence/complete/load-2026-12-05T03-01-02-118Z/result.json",
+    "rerunOnThisRevision": false,
+    "scope": "Earlier revision baseline, not relabeled as a current-revision 30-minute run"
+  },
+  "limits": [
+    "Same shared Docker Desktop host; no native Linux/macOS host or cross-machine deployment tested",
+    "Fixed-rate short load matrix, not maximum-throughput discovery; demo accounts and device connections",
+    "Latency target is each device whole-run P99, not every rolling window or a maximum-delay guarantee; retain cumulative samples and transient spikes",
+    "Single MySQL/Redis/broker; no middleware HA or network-partition validation",
+    "Runtime operations credential restriction does not replace TLS/admin account separation for public deployment"
+  ]
+}

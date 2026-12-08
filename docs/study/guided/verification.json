@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-12-06T17:39:40.507Z",
+  "status": "PASS",
+  "rounds": 16,
+  "excerpts": 88,
+  "sourceFiles": 60,
+  "localLinks": 151,
+  "selfCheckQuestions": 80,
+  "referenceAnswers": 80,
+  "checks": [
+    "16 independent guides",
+    "required teaching sections",
+    "unique source anchors",
+    "verbatim excerpts",
+    "valid source lines",
+    "source SHA256",
+    "local links",
+    "balanced code fences",
+    "80 paired questions and answers",
+    "focused test class/method Preview"
+  ],
+  "testSelectionPreview": {
+    "testsExecuted": false,
+    "servicesStarted": false,
+    "selections": [
+      "HealthControllerTest",
+      "ChatIntegrationTest#historyPagesHaveNoOverlap",
+      "AuthIntegrationTest,DeviceIntegrationTest,HttpOriginTest",
+      "FriendIntegrationTest,GroupIntegrationTest",
+      "NettyTransportIntegrationTest",
+      "ChatIntegrationTest,ChatReplyRoutingTest",
+      "OutboxIntegrationTest,OutboxDispatchCapacityTest",
+      "OutboxIntegrationTest#confirmedPublicationDoesNotPretendConsumptionOrDeviceAck,OutboxIntegrationTest#unknownPublicationConfirmationRetainsPendingAndAuditWithoutMarkingPublished",
+      "LocalMessageDeliveryTest,ChatSocketRecipientTest,CrossGatewayRelayTest,ConnectionRegistryFallbackTest",
+      "SyncIntegrationTest,DeviceAckIntegrationTest",
+      "UserSendLimiterTest,MessageCapacityTest,NettyAdmissionTest,NettyTransportLimitsTest,NettySlowReaderTest",
+      "MetricsAccessIntegrationTest,OperationsAccessTest",
+      "OutboxIntegrationTest#eventInsertFailureRollsBackAlreadyInsertedMessageAndSequence,OutboxDispatchCapacityTest",
+      "GroupIntegrationTest"
+    ],
+    "count": 14
+  },
+  "scope": "Static documentation checks only; no Docker, Maven, browser, faults or load tests executed.",
+  "documents": [
+    {
+      "file": "round-00.md",
+      "excerptCount": 4,
+      "bytes": 11608,
+      "sha256": "f8cb8ebf016d2346c2e77fc5e0cf7d2cb64b40e641842758fbacf5201594c0ad"
+    },
+    {
+      "file": "round-01.md",
+      "excerptCount": 5,
+      "bytes": 12802,
+      "sha256": "6adf044c6fe1ab51b99d69a03abfc150563fad9e89270cf2d0f9d83aa4a09688"
+    },
+    {
+      "file": "round-02.md",
+      "excerptCount": 5,
+      "bytes": 14755,
+      "sha256": "80551537ca0aac51a6ea8cc4f7136b3a1307c504bfff7ec0d183c550d7363f9f"
+    },
+    {
+      "file": "round-03.md",
+      "excerptCount": 6,
+      "bytes": 16604,
+      "sha256": "8864b1ae96ccd7918ba0c82da8ba83cbce4fea44545f03ad40f090cbe3c8cf9e"
+    },
+    {
+      "file": "round-04.md",
+      "excerptCount": 6,
+      "bytes": 15863,
+      "sha256": "eab37846998659afd8630062b06fe356c971ebe6927ea5fdce5454aeb9188673"
+    },
+    {
+      "file": "round-05.md",
+      "excerptCount": 7,
+      "bytes": 18321,
+      "sha256": "656c86f78237d55d87738c14a9887f978fdfae7532d997d25cbca6ad2d658fe6"
+    },
+    {
+      "file": "round-06.md",
+      "excerptCount": 5,
+      "bytes": 16476,
+      "sha256": "16a4327e9c230838ef8f263cf25e6c42379e5fde1cc50cabdd8b031ca9e3fa2f"
+    },
+    {
+      "file": "round-07.md",
+      "excerptCount": 6,
+      "bytes": 16718,
+      "sha256": "2d76752079ef1d6b99fbf6ee98a9cc848f7782e1c857b1bba222b44eccbeeffb"
+    },
+    {
+      "file": "round-08.md",
+      "excerptCount": 6,
+      "bytes": 16567,
+      "sha256": "49e167664df82ec877e5daa73206996cbdccaba5f065e5e9b731a0d7b6a7fcf1"
+    },
+    {
+      "file": "round-09.md",
+      "excerptCount": 6,
+      "bytes": 18162,
+      "sha256": "f315fe798508727b1323a782e8d516711a24f52e1fa957e304ea9ce3d1d62179"
+    },
+    {
+      "file": "round-10.md",
+      "excerptCount": 8,
+      "bytes": 24536,
+      "sha256": "18c93cd09fc3a7f8d303b9dabcc46f3fe6a75a1ae2333d5e670ff49fc49e1a90"
+    },
+    {
+      "file": "round-11.md",
+      "excerptCount": 5,
+      "bytes": 15015,
+      "sha256": "502601da846308c7bc429fd05cfebdddc9ea8c97531d9a92534ccbd54e27a7a6"
+    },
+    {
+      "file": "round-12.md",
+      "excerptCount": 4,
+      "bytes": 14041,
+      "sha256": "6884477933a7fc3c9ac444390278cc3b1d59806c0f8504bd64e5fd5fbcaa3e97"
+    },
+    {
+      "file": "round-13.md",
+      "excerptCount": 5,
+      "bytes": 15699,
+      "sha256": "9c9f10d177e3ecf457549adc3b8d64f51eb35f5d4edcfad449a3a4d95456a816"
+    },
+    {
+      "file": "round-14.md",
+      "excerptCount": 5,
+      "bytes": 14758,
+      "sha256": "0f8eb266c5bfe338980c0cafa555aa24e2cbf169018fc4843404019af409fcc3"
+    },
+    {
+      "file": "round-15.md",
+      "excerptCount": 5,
+      "bytes": 17308,
+      "sha256": "a18b1459ad875fc256c9e3a45a0bc26636e0a61c4779b28343f881effee799ca"
+    }
+  ]
+}

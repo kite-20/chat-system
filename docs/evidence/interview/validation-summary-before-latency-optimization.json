@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-05T08:59:20.288Z",
+  "backend": {
+    "tests": 124,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "operationsChecks": 4,
+  "cleanStartChecks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials",
+    "Source container build and all services healthy on separate ports",
+    "All seven actual dual-gateway scenarios, including per-connection reply routing, passed on new database",
+    "Built frontend served through isolated Nginx entry"
+  ],
+  "matrix": [
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T08-53-34-444Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 1,
+      "groupMembers": 2,
+      "seconds": 60.0001153,
+      "rate": 99.99980783370262,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000
+      ],
+      "expectedDeviceDeliveries": 6000,
+      "deviceDeliveries": 6000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 1939.594900000011,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T08-55-21-360Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 3,
+      "groupMembers": 4,
+      "seconds": 60.0003046,
+      "rate": 99.99949233591057,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 18000,
+      "deviceDeliveries": 18000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 4829.078999999998,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T08-57-05-264Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 50,
+      "receivingDevices": 5,
+      "groupMembers": 4,
+      "seconds": 59.99930299999999,
+      "rate": 100.00116168016153,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 30000,
+      "deviceDeliveries": 30000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 8088.699399999998,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true
+      }
+    }
+  ],
+  "diagnosticsChecks": 3,
+  "defaultLoggingRestored": true,
+  "driveMigration": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-05T07:56:27.6741156Z",
+    "originalContainers": 34,
+    "originalVolumes": 16,
+    "originalContainerIdsPreserved": true,
+    "originalVolumeNamesPreserved": true,
+    "databaseReadSucceeded": true,
+    "containerWriteSucceeded": true,
+    "backupSha256": "9b114d80f412609fbb79941d53830fa363ab95b825820808cfec7f6b8995c9dd",
+    "actualDockerDisk": "D:\\DockerData\\disk\\docker_data.vhdx",
+    "mechanism": "NTFS directory junction at the original Docker disk directory; unsupported settings removed",
+    "activeProject": "D:\\CodexWork\\chat-system",
+    "freeCBytes": 22905757696,
+    "scope": "Inventory, original volume identity, chat database read, container filesystem write and original active-container restoration; not a functional audit of unrelated applications."
+  },
+  "functionalChecks": 7,
+  "uiChecks": 3,
+  "uiErrors": [],
+  "faultChecks": 3,
+  "recoveries": [
+    {
+      "dependency": "gateway-b",
+      "recoveryMs": 12549.6381,
+      "measurement": "SIGKILL request through restart, reconnect and SQL sequence recovery",
+      "recoveredMessages": 1
+    },
+    {
+      "dependency": "redis",
+      "recoveryMs": 5520.642999999998,
+      "measurement": "Redis restart request through fresh subscriptions and real-time original-ID retry receipt",
+      "rejectedBeforeRecovery": true
+    },
+    {
+      "dependency": "rocketmq",
+      "recoveryMs": 26035.568199999994,
+      "measurement": "Broker restart request through manual FAILED replay, PUBLISHED and receiver real-time frame",
+      "manualReplayRequired": true,
+      "replayCount": 1
+    }
+  ],
+  "applicationEntryIdentity": {
+    "checkedAt": "2026-12-05T08:09:33.4876806Z",
+    "backendTests": 124,
+    "testedApplicationEntries": 144,
+    "running": [
+      {
+        "service": "gateway-a",
+        "jarSha256": "559b9a6858efd01921d235b2d39e9b363f81ff9aa71c102d146905390e065010",
+        "applicationEntries": 144,
+        "testedApplicationEntriesIdentical": true
+      },
+      {
+        "service": "gateway-b",
+        "jarSha256": "559b9a6858efd01921d235b2d39e9b363f81ff9aa71c102d146905390e065010",
+        "applicationEntries": 144,
+        "testedApplicationEntriesIdentical": true
+      }
+    ],
+    "scope": "Windows Maven verify JAR application classes/resources compared byte-for-byte with Linux-built runtime JARs; package metadata may differ."
+  },
+  "githubWorkPerformed": false,
+  "historicalFullLoad": {
+    "file": "docs/evidence/complete/load-2026-12-05T03-01-02-118Z/result.json",
+    "rerunOnThisRevision": false,
+    "scope": "Earlier revision baseline, not relabeled as a current-revision 30-minute run"
+  },
+  "limits": [
+    "Same shared Docker Desktop host; no native Linux/macOS host or cross-machine deployment tested",
+    "Fixed-rate short load matrix, not maximum-throughput discovery; demo accounts and device connections",
+    "Single MySQL/Redis/broker; no middleware HA or network-partition validation",
+    "Runtime operations credential restriction does not replace TLS/admin account separation for public deployment"
+  ]
+}

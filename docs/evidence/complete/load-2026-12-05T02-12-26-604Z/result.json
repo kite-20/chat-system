@@ -1,0 +1,116 @@
+{
+  "status": "FAIL",
+  "generated": 3000,
+  "error": "Error: Timed out: all sends resolved\n    at until (file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/tests/cluster-client.mjs:16:9)\n    at async file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/tests/cluster-load.mjs:86:3",
+  "samples": [
+    {
+      "elapsedSeconds": 0.027119299999998476,
+      "generated": 1,
+      "receipts": 0,
+      "realTimeUnique": 0,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:12:35.170351103Z",
+          "gateway": {
+            "queueDepth": 0,
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 0,
+            "nodeId": "gateway-a",
+            "invalid": 0,
+            "processInstance": "ecd4a8b5-5905-4b0d-9139-bfeb28ee145a",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true,
+            "failures": 0,
+            "enabled": true,
+            "sent": 0
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 0,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 18
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 183
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 1,
+            "sampled": 0,
+            "expired": 0,
+            "evicted": 0,
+            "pending": 1
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:12:35.167059294Z",
+          "gateway": {
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 0,
+            "nodeId": "gateway-b",
+            "invalid": 0,
+            "processInstance": "6b0b6d9a-289f-4d69-bc9c-97ae540e1d48",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true,
+            "failures": 0,
+            "enabled": true,
+            "sent": 0,
+            "queueDepth": 0
+          },
+          "rateLimit": {
+            "capacity": 200,
+            "allowed": 0,
+            "refillPerSecond": 120,
+            "limited": 0,
+            "enabled": true,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 22
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 183
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 0,
+            "sampled": 0,
+            "expired": 0,
+            "evicted": 0,
+            "pending": 0
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-05T02:15:05.252Z"
+}

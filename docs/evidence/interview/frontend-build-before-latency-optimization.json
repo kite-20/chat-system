@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "recordedAt": "2026-12-05T08:55:42.2569753Z",
+  "completedLogLastWriteAt": "2026-12-05T08:08:58.8489274Z",
+  "command": "scripts/check.ps1: npm.cmd run build (vue-tsc --noEmit && vite build)",
+  "exitCode": 0,
+  "scope": "Production type check and bundle from the completed full check; actual browser regression is separately recorded in docs/evidence/complete/cluster-ui.json.",
+  "localLogSha256": "d98e08f075b287ab2262c24e7af503a83d4bf2bce9bf960ed633080c9aed2395",
+  "artifacts": [
+    {
+      "path": "frontend/dist/index.html",
+      "bytes": 459,
+      "sha256": "725a340cfec37cdfc043445dc7e35369204b207706350eb99783c799fac506aa"
+    },
+    {
+      "path": "frontend/dist/assets/index-C1iF-bS8.css",
+      "bytes": 16129,
+      "sha256": "b5b748d726a8bb2f6ca30c9e19d74637d720d9a8bc08c567f6f7b88e2e7307da"
+    },
+    {
+      "path": "frontend/dist/assets/index-CyFwqkHn.js",
+      "bytes": 155108,
+      "sha256": "9166748f5bd35337ee93e4073bbad4d186da3a0e66053c330c98d79df510ec76"
+    }
+  ]
+}

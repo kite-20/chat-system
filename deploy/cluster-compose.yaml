@@ -1,0 +1,142 @@
+name: ${CHAT_CLUSTER_PROJECT:-chujian-chat-complete}
+services:
+  mysql:
+    image: mysql:8.4@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902
+    environment:
+      MYSQL_DATABASE: chat_complete
+      MYSQL_USER: chat_app
+      MYSQL_PASSWORD: ${CHAT_CLUSTER_DB_PASSWORD:?Run scripts/start-cluster.ps1}
+      MYSQL_ROOT_PASSWORD: ${CHAT_CLUSTER_DB_ROOT_PASSWORD:?Run scripts/start-cluster.ps1}
+      TZ: UTC
+    command: [--innodb-buffer-pool-size=268435456, --max-connections=100]
+    volumes: [mysql-data:/var/lib/mysql]
+    ports: ['127.0.0.1:${CHAT_MYSQL_PORT:-3308}:3306']
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql -h 127.0.0.1 -u chat_app -D chat_complete -e "SELECT 1" >/dev/null 2>&1']
+      interval: 3s
+      timeout: 3s
+      start_period: 30s
+      retries: 40
+  redis:
+    image: redis:7.4.7-alpine@sha256:02f2cc4882f8bf87c79a220ac958f58c700bdec0dfb9b9ea61b62fb0e8f1bfcf
+    command: [redis-server, --save, '', --appendonly, 'no', --maxmemory, 128mb, --maxmemory-policy, noeviction]
+    ports: ['127.0.0.1:${CHAT_REDIS_PORT:-6381}:6379']
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+  store-init:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    user: '0:0'
+    command: sh -c 'chown 3000:3000 /home/rocketmq/store'
+    volumes: [broker-store:/home/rocketmq/store]
+  namesrv:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    command: sh mqnamesrv
+    environment:
+      JAVA_OPT_EXT: '-Xms64m -Xmx128m -Xmn32m -XX:ActiveProcessorCount=1'
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, "bash -c 'exec 3<>/dev/tcp/127.0.0.1/9876'"]
+      interval: 3s
+      timeout: 2s
+      retries: 30
+  broker:
+    image: apache/rocketmq:5.3.2@sha256:4a80ff5cd4b0a3d3ef6dc338ce2028a85bd995648cb3aa5c3e753746d2dbc587
+    command: sh mqbroker -c /home/rocketmq/broker.conf
+    environment:
+      JAVA_OPT_EXT: '-Xms128m -Xmx512m -Xmn128m -XX:MaxDirectMemorySize=128m -XX:ActiveProcessorCount=2'
+      NAMESRV_ADDR: namesrv:9876
+    volumes:
+      - ./cluster/broker.conf:/home/rocketmq/broker.conf:ro
+      - broker-store:/home/rocketmq/store
+    restart: unless-stopped
+    depends_on:
+      namesrv: {condition: service_healthy}
+      store-init: {condition: service_completed_successfully}
+    healthcheck:
+      test: [CMD-SHELL, 'sh mqadmin clusterList -n namesrv:9876 2>/dev/null | grep -q chujian-complete-broker']
+      interval: 30s
+      timeout: 8s
+      start_period: 20s
+      retries: 30
+  gateway-a: &gateway
+    image: chujian-chat-backend:${CHAT_CLUSTER_IMAGE_TAG:-complete}
+    build:
+      context: ..
+      dockerfile: deploy/stack/backend.Dockerfile
+    environment: &gateway-env
+      SERVER_ADDRESS: 0.0.0.0
+      CHAT_DB_URL: 'jdbc:mysql://mysql:3306/chat_complete?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true'
+      CHAT_DB_PASSWORD: ${CHAT_CLUSTER_DB_PASSWORD:?Run scripts/start-cluster.ps1}
+      SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE: '32'
+      APP_DEMO_ENABLED: 'true'
+      APP_NETTY_HOST: 0.0.0.0
+      APP_NETTY_ALLOWED_ORIGINS: 'http://127.0.0.1:${CHAT_FRONTEND_PORT:-5190},http://localhost:${CHAT_FRONTEND_PORT:-5190}'
+      APP_HTTP_ALLOWED_ORIGINS: 'http://127.0.0.1:${CHAT_FRONTEND_PORT:-5190},http://localhost:${CHAT_FRONTEND_PORT:-5190}'
+      APP_OPERATIONS_TOKEN: ${CHAT_CLUSTER_OPS_TOKEN:?Run scripts/init-local.mjs}
+      LOGGING_LEVEL_COM_EXAMPLE_CHAT_OUTBOX: ${CHAT_TRACE_LOG_LEVEL:-INFO}
+      LOGGING_LEVEL_COM_EXAMPLE_CHAT_ROUTES: ${CHAT_TRACE_LOG_LEVEL:-INFO}
+      APP_MQ_NAMESERVER: namesrv:9876
+      APP_MQ_TOPIC: ChujianCompleteMessagesV1
+      APP_MQ_CONSUMER_GROUP: ChujianCompletePushV1
+      APP_ROUTES_HOST: redis
+      APP_ROUTES_PORT: '6379'
+      APP_ROUTES_NODE: gateway-a
+      APP_ROUTES_STATUS_FILE: /app/run/route-status.json
+      APP_DELIVERY_METRICS_ENABLED: 'true'
+      APP_OUTBOX_PUBLISHER_THREADS: '12'
+      APP_MQ_CONSUME_THREADS: '8'
+      APP_RATE_LIMIT_CAPACITY: ${CHAT_RATE_CAPACITY:-200}
+      APP_RATE_LIMIT_REFILL_PER_SECOND: ${CHAT_RATE_REFILL:-120}
+      JAVA_TOOL_OPTIONS: '-Xms128m -Xmx768m -XX:MaxDirectMemorySize=256m -XX:ActiveProcessorCount=2 -Duser.home=/tmp'
+    ports: ['127.0.0.1:${CHAT_A_HTTP_PORT:-8180}:8080', '127.0.0.1:${CHAT_A_WS_PORT:-8181}:8081']
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+      - /app/run:size=16m,uid=10001,gid=10001,mode=0700
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    stop_grace_period: 30s
+    depends_on:
+      mysql: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      broker: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, curl, --fail, --silent, --max-time, '3', 'http://127.0.0.1:8080/api/health']
+      interval: 5s
+      timeout: 4s
+      start_period: 30s
+      retries: 30
+  gateway-b:
+    <<: *gateway
+    environment:
+      <<: *gateway-env
+      APP_ROUTES_NODE: gateway-b
+    ports: ['127.0.0.1:${CHAT_B_HTTP_PORT:-8280}:8080', '127.0.0.1:${CHAT_B_WS_PORT:-8281}:8081']
+  frontend:
+    image: chujian-chat-frontend:${CHAT_CLUSTER_IMAGE_TAG:-complete}
+    build:
+      context: ..
+      dockerfile: deploy/cluster/frontend.Dockerfile
+    ports: ['127.0.0.1:${CHAT_FRONTEND_PORT:-5190}:8080']
+    tmpfs: ['/tmp:size=32m,uid=101,gid=101,mode=0700']
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    depends_on:
+      gateway-a: {condition: service_healthy}
+      gateway-b: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, wget, -q, --spider, 'http://127.0.0.1:8080/nginx-health']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  mysql-data:
+  broker-store:

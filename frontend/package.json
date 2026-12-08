@@ -1,0 +1,44 @@
+{
+  "name": "chat-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:cluster": "node tests/cluster.mjs",
+    "test:cluster-load": "node tests/cluster-load.mjs",
+    "test:cluster-faults": "node tests/cluster-faults.mjs",
+    "test:cluster-ui": "node tests/cluster-ui.mjs",
+    "test:cluster-operations": "node tests/cluster-operations.mjs",
+    "test:stage0": "node tests/stage0.mjs",
+    "test:stage1": "node tests/stage1.mjs",
+    "test:stage2": "node tests/stage2.mjs",
+    "test:stage3": "node tests/stage3.mjs",
+    "test:stage4a": "node tests/stage4a.mjs",
+    "test:stage4b": "node tests/stage4b.mjs",
+    "test:stage5": "node tests/stage5.mjs",
+    "test:stage6a": "node tests/stage6a.mjs",
+    "test:stage6a-migration": "node tests/stage6a-migration.mjs",
+    "test:stage6b": "node tests/stage6b.mjs",
+    "test:stage6c": "node tests/stage6c.mjs",
+    "test:stage7a": "node tests/stage7a.mjs",
+    "test:stage7b": "node tests/stage7b.mjs",
+    "test:stage7c": "node tests/stage7c.mjs"
+  },
+  "dependencies": {
+    "@stomp/stompjs": "7.5.0",
+    "vue": "3.5.44"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@vitejs/plugin-vue": "6.0.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.5",
+    "vue-tsc": "3.1.0"
+  }
+}

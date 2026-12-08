@@ -1,0 +1,20 @@
+{
+  "status": "INTERRUPTED_BY_USER",
+  "recordedAt": "2026-12-05T15:28:51.7159581Z",
+  "reason": "User requested pause to sleep and reduce computer heat",
+  "configuredSeconds": 1800,
+  "fullRunCompleted": false,
+  "lastConsoleSample": {
+    "elapsedSeconds": 150,
+    "generated": 15000,
+    "receipts": 15000,
+    "received": 14991,
+    "p99Ms": 427.0757999999987
+  },
+  "finalDeliveryCountsKnown": false,
+  "noPassFailConclusion": true,
+  "loadGeneratorStopped": true,
+  "projectContainersStopped": true,
+  "volumesRetained": true,
+  "rawProgress": "partial-progress.txt"
+}

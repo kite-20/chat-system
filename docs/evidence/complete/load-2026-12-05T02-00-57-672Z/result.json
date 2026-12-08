@@ -1,0 +1,116 @@
+{
+  "status": "FAIL",
+  "generated": 313,
+  "error": "TypeError: There is no underlying STOMP connection\n    at Client._requireHandler (file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/node_modules/@stomp/stompjs/esm6/client.js:700:19)\n    at Client.publish (file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/node_modules/@stomp/stompjs/esm6/client.js:690:14)\n    at ClusterClient.send (file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/tests/cluster-client.mjs:103:17)\n    at file:///C:/Users/HW/Documents/Codex/2026-12-05/x20-zhe/outputs/chat-system/frontend/tests/cluster-load.mjs:63:12",
+  "samples": [
+    {
+      "elapsedSeconds": 0.02356899999999996,
+      "generated": 1,
+      "receipts": 0,
+      "realTimeUnique": 0,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:01:00.390918648Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "sent": 63,
+            "queueDepth": 0,
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 66,
+            "nodeId": "gateway-a",
+            "invalid": 0,
+            "processInstance": "f8d7fd63-e28f-48c4-8d3b-1fadb09204d5",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 129,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 10,
+          "transportConnections": 10,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 280,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 129
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 129,
+            "sampled": 0,
+            "expired": 0,
+            "evicted": 0,
+            "pending": 129
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:01:00.391681504Z",
+          "gateway": {
+            "failures": 0,
+            "enabled": true,
+            "sent": 66,
+            "queueDepth": 0,
+            "noSubscriber": 0,
+            "queueCapacity": 512,
+            "received": 63,
+            "nodeId": "gateway-b",
+            "invalid": 0,
+            "processInstance": "a5c130ff-6486-48c9-a2c1-065a4dbd5dca",
+            "directoryFresh": true,
+            "dropped": 0,
+            "subscribed": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "unavailable": 0,
+            "capacity": 200,
+            "allowed": 1,
+            "refillPerSecond": 120,
+            "limited": 0
+          },
+          "authenticatedConnections": 10,
+          "transportConnections": 10,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "callerRuns": 0,
+            "completed": 164,
+            "queued": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 129
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 2,
+            "sampled": 0,
+            "expired": 0,
+            "evicted": 0,
+            "pending": 2
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-05T02:01:03.506Z"
+}

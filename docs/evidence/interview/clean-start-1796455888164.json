@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "sourceDirectory": "fresh source snapshot",
+  "project": "chat-clean-1796455888164",
+  "copiedFiles": 322,
+  "retainedExistingDemoData": true,
+  "scope": "Fresh source directory and new Compose volumes on the same Windows Docker Desktop host; Linux container compilation; Docker image/build caches may be reused. Not native Linux/macOS host validation.",
+  "checks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials"
+  ],
+  "error": "Command failed: C:\\Program Files\\nodejs\\node.exe scripts/start-local.mjs start --config C:\\Users\\HW\\Documents\\Codex\\2026-12-05\\x20-zhe\\outputs\\chat-system\\.tools\\clean-source-1796455888164\\.tools\\cluster.env --project chat-clean-1796455888164 --port-base 15190",
+  "finishedAt": "2026-12-05T07:32:05.445Z"
+}

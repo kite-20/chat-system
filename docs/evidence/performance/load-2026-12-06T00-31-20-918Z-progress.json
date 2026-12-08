@@ -1,0 +1,428 @@
+{
+  "loadResult": "docs/evidence/complete/load-2026-12-06T00-31-20-918Z/result.json",
+  "source": "Load stdout cumulative progress, cross-checked against result.json sample counts and counters",
+  "samples": [
+    {
+      "elapsedSeconds": 0,
+      "generated": 1,
+      "receipts": 1,
+      "received": 0,
+      "p99Ms": null
+    },
+    {
+      "elapsedSeconds": 30,
+      "generated": 3001,
+      "receipts": 3001,
+      "received": 3001,
+      "p99Ms": 448.244200000001
+    },
+    {
+      "elapsedSeconds": 60,
+      "generated": 6002,
+      "receipts": 6002,
+      "received": 5996,
+      "p99Ms": 440.35319999999774
+    },
+    {
+      "elapsedSeconds": 90,
+      "generated": 9001,
+      "receipts": 9001,
+      "received": 8990,
+      "p99Ms": 425.49640000000363
+    },
+    {
+      "elapsedSeconds": 120,
+      "generated": 12001,
+      "receipts": 12001,
+      "received": 11992,
+      "p99Ms": 415.12549999999464
+    },
+    {
+      "elapsedSeconds": 150,
+      "generated": 15001,
+      "receipts": 15001,
+      "received": 14995,
+      "p99Ms": 410.08600000001024
+    },
+    {
+      "elapsedSeconds": 180,
+      "generated": 18001,
+      "receipts": 18001,
+      "received": 18000,
+      "p99Ms": 402.28390000000945
+    },
+    {
+      "elapsedSeconds": 210,
+      "generated": 21001,
+      "receipts": 21001,
+      "received": 20994,
+      "p99Ms": 413.94389999998384
+    },
+    {
+      "elapsedSeconds": 240,
+      "generated": 24001,
+      "receipts": 24001,
+      "received": 23993,
+      "p99Ms": 407.51110000000335
+    },
+    {
+      "elapsedSeconds": 270,
+      "generated": 27001,
+      "receipts": 27001,
+      "received": 26998,
+      "p99Ms": 400.9994000000006
+    },
+    {
+      "elapsedSeconds": 300,
+      "generated": 30001,
+      "receipts": 30001,
+      "received": 29994,
+      "p99Ms": 395.73189999999886
+    },
+    {
+      "elapsedSeconds": 330,
+      "generated": 33001,
+      "receipts": 33001,
+      "received": 33001,
+      "p99Ms": 390.68180000000575
+    },
+    {
+      "elapsedSeconds": 360,
+      "generated": 36002,
+      "receipts": 36002,
+      "received": 35998,
+      "p99Ms": 393.3902999999991
+    },
+    {
+      "elapsedSeconds": 390,
+      "generated": 39001,
+      "receipts": 39001,
+      "received": 39001,
+      "p99Ms": 388.6226000000024
+    },
+    {
+      "elapsedSeconds": 420,
+      "generated": 42001,
+      "receipts": 42001,
+      "received": 41997,
+      "p99Ms": 384.02090000000317
+    },
+    {
+      "elapsedSeconds": 450,
+      "generated": 45001,
+      "receipts": 45001,
+      "received": 44998,
+      "p99Ms": 380.2515999999887
+    },
+    {
+      "elapsedSeconds": 480,
+      "generated": 48001,
+      "receipts": 48001,
+      "received": 48001,
+      "p99Ms": 377.2769000000262
+    },
+    {
+      "elapsedSeconds": 510,
+      "generated": 51001,
+      "receipts": 51001,
+      "received": 51001,
+      "p99Ms": 374.2767000000167
+    },
+    {
+      "elapsedSeconds": 540,
+      "generated": 54001,
+      "receipts": 54001,
+      "received": 53997,
+      "p99Ms": 376.64040000000386
+    },
+    {
+      "elapsedSeconds": 570,
+      "generated": 57002,
+      "receipts": 57002,
+      "received": 57002,
+      "p99Ms": 374.3648000000103
+    },
+    {
+      "elapsedSeconds": 600,
+      "generated": 60001,
+      "receipts": 60001,
+      "received": 59996,
+      "p99Ms": 371.99259999999776
+    },
+    {
+      "elapsedSeconds": 630,
+      "generated": 63001,
+      "receipts": 63001,
+      "received": 63000,
+      "p99Ms": 369.5296999999846
+    },
+    {
+      "elapsedSeconds": 660,
+      "generated": 66001,
+      "receipts": 66001,
+      "received": 66001,
+      "p99Ms": 368.2131999999983
+    },
+    {
+      "elapsedSeconds": 690,
+      "generated": 69001,
+      "receipts": 69001,
+      "received": 68997,
+      "p99Ms": 366.0466000000015
+    },
+    {
+      "elapsedSeconds": 720,
+      "generated": 72001,
+      "receipts": 72001,
+      "received": 72001,
+      "p99Ms": 367.6212999999989
+    },
+    {
+      "elapsedSeconds": 750,
+      "generated": 75001,
+      "receipts": 75001,
+      "received": 74999,
+      "p99Ms": 366.8888999999908
+    },
+    {
+      "elapsedSeconds": 780,
+      "generated": 78001,
+      "receipts": 78001,
+      "received": 78001,
+      "p99Ms": 365.1618000000017
+    },
+    {
+      "elapsedSeconds": 810,
+      "generated": 81001,
+      "receipts": 81001,
+      "received": 81001,
+      "p99Ms": 365.42810000000463
+    },
+    {
+      "elapsedSeconds": 840,
+      "generated": 84001,
+      "receipts": 84001,
+      "received": 84000,
+      "p99Ms": 388.7287999999244
+    },
+    {
+      "elapsedSeconds": 870,
+      "generated": 87001,
+      "receipts": 87001,
+      "received": 86998,
+      "p99Ms": 388.21570000000065
+    },
+    {
+      "elapsedSeconds": 900,
+      "generated": 90001,
+      "receipts": 90001,
+      "received": 89999,
+      "p99Ms": 394.1526999999769
+    },
+    {
+      "elapsedSeconds": 930,
+      "generated": 93001,
+      "receipts": 93001,
+      "received": 92999,
+      "p99Ms": 395.74860000000626
+    },
+    {
+      "elapsedSeconds": 960,
+      "generated": 96001,
+      "receipts": 96001,
+      "received": 96001,
+      "p99Ms": 397.18659999998636
+    },
+    {
+      "elapsedSeconds": 990,
+      "generated": 99001,
+      "receipts": 99001,
+      "received": 98998,
+      "p99Ms": 440.4767999999458
+    },
+    {
+      "elapsedSeconds": 1020,
+      "generated": 102000,
+      "receipts": 102000,
+      "received": 101991,
+      "p99Ms": 442.53249999997206
+    },
+    {
+      "elapsedSeconds": 1050,
+      "generated": 105001,
+      "receipts": 105001,
+      "received": 105001,
+      "p99Ms": 442.44879999989644
+    },
+    {
+      "elapsedSeconds": 1080,
+      "generated": 108001,
+      "receipts": 108001,
+      "received": 108000,
+      "p99Ms": 450.77180000000226
+    },
+    {
+      "elapsedSeconds": 1110,
+      "generated": 111001,
+      "receipts": 111001,
+      "received": 110994,
+      "p99Ms": 457.9935000000114
+    },
+    {
+      "elapsedSeconds": 1140,
+      "generated": 114002,
+      "receipts": 114002,
+      "received": 114002,
+      "p99Ms": 454.1618000001181
+    },
+    {
+      "elapsedSeconds": 1170,
+      "generated": 117001,
+      "receipts": 117001,
+      "received": 116995,
+      "p99Ms": 453.6001000000397
+    },
+    {
+      "elapsedSeconds": 1200,
+      "generated": 120001,
+      "receipts": 120001,
+      "received": 119997,
+      "p99Ms": 452.09960000007413
+    },
+    {
+      "elapsedSeconds": 1230,
+      "generated": 123001,
+      "receipts": 123001,
+      "received": 123001,
+      "p99Ms": 466.30180000001565
+    },
+    {
+      "elapsedSeconds": 1260,
+      "generated": 126001,
+      "receipts": 126001,
+      "received": 125995,
+      "p99Ms": 470.96040000009816
+    },
+    {
+      "elapsedSeconds": 1290,
+      "generated": 129001,
+      "receipts": 129001,
+      "received": 129000,
+      "p99Ms": 472.5270999999484
+    },
+    {
+      "elapsedSeconds": 1320,
+      "generated": 132001,
+      "receipts": 132001,
+      "received": 132001,
+      "p99Ms": 486.05669999995735
+    },
+    {
+      "elapsedSeconds": 1350,
+      "generated": 135002,
+      "receipts": 135002,
+      "received": 134997,
+      "p99Ms": 486.47909999999683
+    },
+    {
+      "elapsedSeconds": 1380,
+      "generated": 138001,
+      "receipts": 138001,
+      "received": 137998,
+      "p99Ms": 485.5185000000056
+    },
+    {
+      "elapsedSeconds": 1410,
+      "generated": 141002,
+      "receipts": 141002,
+      "received": 141002,
+      "p99Ms": 484.2860999999102
+    },
+    {
+      "elapsedSeconds": 1440,
+      "generated": 144001,
+      "receipts": 144001,
+      "received": 143997,
+      "p99Ms": 486.5718999998644
+    },
+    {
+      "elapsedSeconds": 1470,
+      "generated": 147001,
+      "receipts": 147001,
+      "received": 147001,
+      "p99Ms": 488.1177000000607
+    },
+    {
+      "elapsedSeconds": 1500,
+      "generated": 150001,
+      "receipts": 150001,
+      "received": 150001,
+      "p99Ms": 487.98519999999553
+    },
+    {
+      "elapsedSeconds": 1530,
+      "generated": 153001,
+      "receipts": 153001,
+      "received": 152998,
+      "p99Ms": 492.8615000001155
+    },
+    {
+      "elapsedSeconds": 1560,
+      "generated": 156001,
+      "receipts": 156001,
+      "received": 156001,
+      "p99Ms": 493.81019999994896
+    },
+    {
+      "elapsedSeconds": 1590,
+      "generated": 159001,
+      "receipts": 159001,
+      "received": 159001,
+      "p99Ms": 498.14409999991767
+    },
+    {
+      "elapsedSeconds": 1620,
+      "generated": 162001,
+      "receipts": 162001,
+      "received": 162001,
+      "p99Ms": 516.9837999998126
+    },
+    {
+      "elapsedSeconds": 1650,
+      "generated": 165001,
+      "receipts": 165001,
+      "received": 164986,
+      "p99Ms": 523.2372000000905
+    },
+    {
+      "elapsedSeconds": 1680,
+      "generated": 168002,
+      "receipts": 168002,
+      "received": 168002,
+      "p99Ms": 532.6955999999773
+    },
+    {
+      "elapsedSeconds": 1710,
+      "generated": 171002,
+      "receipts": 171002,
+      "received": 171002,
+      "p99Ms": 536.3793999999762
+    },
+    {
+      "elapsedSeconds": 1740,
+      "generated": 174000,
+      "receipts": 174000,
+      "received": 173982,
+      "p99Ms": 543.4121000000741
+    },
+    {
+      "elapsedSeconds": 1770,
+      "generated": 177001,
+      "receipts": 177001,
+      "received": 177001,
+      "p99Ms": 559.8394000001717
+    }
+  ],
+  "peakCumulativeP99Ms": 559.8394000001717,
+  "scope": "These are cumulative percentiles since the run began, not independent rolling-window percentiles. A lower final percentile does not erase earlier transient spikes."
+}

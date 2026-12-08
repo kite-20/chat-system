@@ -1,0 +1,11 @@
+
+> chat-frontend@0.0.1 test:cluster-load
+> node tests/cluster-load.mjs
+
+START connections=500 senders=50 receivers=5 groupMembers=4 logicalMessagesPerSecond=100 durationSeconds=1800
+{"elapsedSeconds":0,"generated":1,"receipts":1,"received":1,"p99Ms":103.17820000000211}
+{"elapsedSeconds":30,"generated":3001,"receipts":3001,"received":3001,"p99Ms":478.400999999998}
+{"elapsedSeconds":60,"generated":6001,"receipts":6001,"received":5997,"p99Ms":445.3597000000009}
+{"elapsedSeconds":90,"generated":9001,"receipts":9001,"received":9000,"p99Ms":452.65989999999874}
+{"elapsedSeconds":120,"generated":12001,"receipts":12001,"received":11995,"p99Ms":441.86699999999837}
+{"elapsedSeconds":150,"generated":15000,"receipts":15000,"received":14991,"p99Ms":427.0757999999987}

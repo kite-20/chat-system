@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-05T04:46:40.8969277Z",
+  "backend": {
+    "skipped": 0.0,
+    "failures": 0.0,
+    "errors": 0.0,
+    "tests": 115.0
+  },
+  "frontendBuild": {
+    "evidence": "Production build in cluster-final-release.log, validated browser UI served by built image",
+    "status": "PASS",
+    "command": "npm run build"
+  },
+  "powershellScripts": "All parsed",
+  "functional": {
+    "checks": 6,
+    "status": "PASS"
+  },
+  "faults": {
+    "recoveries": [
+      {
+        "dependency": "gateway-b",
+        "recoveryMs": 12199.1067,
+        "measurement": "SIGKILL request through restart, reconnect and SQL sequence recovery",
+        "recoveredMessages": 1
+      },
+      {
+        "dependency": "redis",
+        "recoveryMs": 4451.673000000001,
+        "measurement": "Redis restart request through fresh subscriptions and real-time original-ID retry receipt",
+        "rejectedBeforeRecovery": true
+      },
+      {
+        "dependency": "rocketmq",
+        "recoveryMs": 29577.9968,
+        "measurement": "Broker restart request through manual FAILED replay, PUBLISHED and receiver real-time frame",
+        "manualReplayRequired": true,
+        "replayCount": 1
+      }
+    ],
+    "checks": 3,
+    "status": "PASS"
+  },
+  "ui": {
+    "pageErrors": [],
+    "checks": 3,
+    "status": "PASS"
+  },
+  "fullLoad": {
+    "criteria": {
+      "allSendsSaved": true,
+      "allRealtimeDelivered": true,
+      "connectionsSustained": true,
+      "rateWithinFivePercent": true
+    },
+    "realtimeCount": 180000,
+    "realtimeP99Ms": 512.1303000000771,
+    "actualRate": 99.99946266955392,
+    "logicalMessages": 180000,
+    "evidence": "load-2026-12-05T03-01-02-118Z/result.json",
+    "failureRate": 0,
+    "missingAfterSync": 0,
+    "durationSeconds": 1800.009672,
+    "realtimeFailureRate": 0,
+    "receiptP99Ms": 212.1412999999011,
+    "receiptCount": 180000,
+    "connections": 500,
+    "status": "PASS"
+  },
+  "scope": "Two gateways on this shared Docker Desktop host; aggregate rate across independent sender connections and group conversations; node-client SEND to receiver frame, no browser rendering or durable ACK included."
+}

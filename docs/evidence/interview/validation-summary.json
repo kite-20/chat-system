@@ -1,0 +1,332 @@
+{
+  "status": "LATENCY_TARGET_NOT_MET",
+  "checkedAt": "2026-12-06T01:04:15.317Z",
+  "latencyTargetMs": 500,
+  "latencyTargetMet": false,
+  "shortLoadLatencyTargetMet": true,
+  "oneSecondMilestoneMet": true,
+  "backend": {
+    "tests": 132,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "operationsChecks": 4,
+  "cleanStartChecks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials",
+    "Source container build and all services healthy on separate ports",
+    "All seven actual dual-gateway scenarios, including per-connection reply routing, passed on new database",
+    "Built frontend served through isolated Nginx entry"
+  ],
+  "matrix": [
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T15-18-11-258Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 1,
+      "groupMembers": 2,
+      "seconds": 60.0001103,
+      "rate": 99.99981616700461,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000
+      ],
+      "expectedDeviceDeliveries": 6000,
+      "deviceDeliveries": 6000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 314.36760000000504,
+      "receiverP99Ms": [
+        314.36760000000504
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T15-19-44-418Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 10,
+      "receivingDevices": 3,
+      "groupMembers": 4,
+      "seconds": 60.00094289999999,
+      "rate": 99.99842852469575,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 18000,
+      "deviceDeliveries": 18000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 378.31729999999516,
+      "receiverP99Ms": [
+        373.51780000000144,
+        379.94109999999637,
+        374.3194000000003
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    },
+    {
+      "file": "docs/evidence/complete/load-2026-12-05T15-21-17-762Z/result.json",
+      "status": "PASS",
+      "connections": 500,
+      "senders": 50,
+      "receivingDevices": 5,
+      "groupMembers": 4,
+      "seconds": 60.0019342,
+      "rate": 99.99677643725025,
+      "logicalMessages": 6000,
+      "saved": 6000,
+      "everyReceiverCounts": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "expectedDeviceDeliveries": 30000,
+      "deviceDeliveries": 30000,
+      "missingAfterSync": 0,
+      "realtimeP99Ms": 371.13769999999204,
+      "receiverP99Ms": [
+        370.400999999998,
+        369.641100000008,
+        369.71779999999853,
+        370.543399999995,
+        371.3816999999981
+      ],
+      "latencyTargetMs": 500,
+      "configuredSeconds": 60,
+      "criteria": {
+        "allSendsSaved": true,
+        "allRealtimeDelivered": true,
+        "connectionsSustained": true,
+        "rateWithinFivePercent": true,
+        "realtimeLatencyTarget": true
+      }
+    }
+  ],
+  "diagnosticsChecks": 3,
+  "defaultLoggingRestored": true,
+  "driveMigration": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-05T07:56:27.6741156Z",
+    "originalContainers": 34,
+    "originalVolumes": 16,
+    "originalContainerIdsPreserved": true,
+    "originalVolumeNamesPreserved": true,
+    "databaseReadSucceeded": true,
+    "containerWriteSucceeded": true,
+    "backupSha256": "9b114d80f412609fbb79941d53830fa363ab95b825820808cfec7f6b8995c9dd",
+    "actualDockerDisk": "D:\\DockerData\\disk\\docker_data.vhdx",
+    "mechanism": "NTFS directory junction at the original Docker disk directory; unsupported settings removed",
+    "activeProject": "D:\\CodexWork\\chat-system",
+    "freeCBytes": 22905757696,
+    "scope": "Inventory, original volume identity, chat database read, container filesystem write and original active-container restoration; not a functional audit of unrelated applications."
+  },
+  "functionalChecks": 7,
+  "uiChecks": 3,
+  "uiErrors": [],
+  "faultChecks": 3,
+  "recoveries": [
+    {
+      "dependency": "gateway-b",
+      "recoveryMs": 12275.523,
+      "measurement": "SIGKILL request through restart, reconnect and SQL sequence recovery",
+      "recoveredMessages": 1
+    },
+    {
+      "dependency": "redis",
+      "recoveryMs": 14271.738199999998,
+      "measurement": "Redis restart request through fresh subscriptions and real-time original-ID retry receipt",
+      "rejectedBeforeRecovery": true
+    },
+    {
+      "dependency": "rocketmq",
+      "recoveryMs": 20573.546199999997,
+      "measurement": "Broker restart request through manual FAILED replay, PUBLISHED and receiver real-time frame",
+      "manualReplayRequired": true,
+      "replayCount": 1
+    }
+  ],
+  "applicationEntryIdentity": {
+    "checkedAt": "2026-12-06T00:31:11.6227131Z",
+    "backendTests": 132,
+    "testedApplicationEntries": 148,
+    "running": [
+      {
+        "service": "gateway-a",
+        "jarSha256": "eb65bdb01b384887703db849dc967709f1c41886d82173dec4c9942dd342bed7",
+        "applicationEntries": 148,
+        "testedApplicationEntriesIdentical": true
+      },
+      {
+        "service": "gateway-b",
+        "jarSha256": "eb65bdb01b384887703db849dc967709f1c41886d82173dec4c9942dd342bed7",
+        "applicationEntries": 148,
+        "testedApplicationEntriesIdentical": true
+      }
+    ],
+    "scope": "Windows Maven verify JAR application classes/resources compared byte-for-byte with Linux-built runtime JARs; package metadata may differ."
+  },
+  "githubWorkPerformed": false,
+  "currentFullLoad": {
+    "file": "docs/evidence/complete/load-2026-12-06T00-31-20-918Z/result.json",
+    "status": "FAIL",
+    "generated": 180000,
+    "connections": 500,
+    "activeConnectionsAtEnd": 500,
+    "sendingDevices": 50,
+    "receivingDevices": 5,
+    "receivingUsers": 3,
+    "configuredRate": 100,
+    "configuredSeconds": 1800,
+    "savedReceipts": 180000,
+    "sqlSavedMessages": 180000,
+    "sendErrors": 0,
+    "missingAfterSync": 0,
+    "expectedDeviceDeliveries": 900000,
+    "deviceDeliveries": 900000,
+    "receiverCountsBeforeSync": [
+      180000,
+      180000,
+      180000,
+      180000,
+      180000
+    ],
+    "receiptP99Ms": 166.24659999995492,
+    "realtimeP50Ms": 205.45759999984875,
+    "realtimeP95Ms": 348.5964999999851,
+    "realtimeP99Ms": 571.0960999999661,
+    "receiverP99Ms": [
+      572.0036000000546,
+      570.3053000001237,
+      570.6086999999825,
+      571.6929999999702,
+      569.4483000000473
+    ],
+    "criteria": {
+      "allSendsSaved": true,
+      "allRealtimeDelivered": true,
+      "connectionsSustained": true,
+      "rateWithinFivePercent": true,
+      "realtimeLatencyTarget": false
+    },
+    "actualSendRate": 99.99992500005627,
+    "sendDurationSeconds": 1800.0013499999998,
+    "realtimeDrainSeconds": 0.1156082999999635,
+    "stageEvidence": "docs/evidence/performance/load-2026-12-06T00-31-20-918Z-stages.json",
+    "auditStages": {
+      "saveToPublishAttemptMs": {
+        "samples": 180000,
+        "missing": 0,
+        "p50": 81.919,
+        "p95": 156.57,
+        "p99": 337.817,
+        "max": 750.759
+      },
+      "publicationAttemptMs": {
+        "samples": 180000,
+        "missing": 0,
+        "p50": 46.41,
+        "p95": 70.036,
+        "p99": 108.539,
+        "max": 467.617
+      },
+      "saveToConsumeMs": {
+        "samples": 180000,
+        "missing": 0,
+        "p50": 130.896,
+        "p95": 245.147,
+        "p99": 446.806,
+        "max": 938.41
+      },
+      "consumeHandlingMs": {
+        "samples": 180000,
+        "missing": 0,
+        "p50": 53.941,
+        "p95": 92.352,
+        "p99": 126.257,
+        "max": 493.539
+      }
+    },
+    "progressEvidence": "docs/evidence/performance/load-2026-12-06T00-31-20-918Z-progress.json",
+    "peakCumulativeP99Ms": 559.8394000001717,
+    "transientSamples": [
+      {
+        "elapsedSeconds": 1620,
+        "generated": 162001,
+        "receipts": 162001,
+        "received": 162001,
+        "p99Ms": 516.9837999998126
+      },
+      {
+        "elapsedSeconds": 1650,
+        "generated": 165001,
+        "receipts": 165001,
+        "received": 164986,
+        "p99Ms": 523.2372000000905
+      },
+      {
+        "elapsedSeconds": 1680,
+        "generated": 168002,
+        "receipts": 168002,
+        "received": 168002,
+        "p99Ms": 532.6955999999773
+      },
+      {
+        "elapsedSeconds": 1710,
+        "generated": 171002,
+        "receipts": 171002,
+        "received": 171002,
+        "p99Ms": 536.3793999999762
+      },
+      {
+        "elapsedSeconds": 1740,
+        "generated": 174000,
+        "receipts": 174000,
+        "received": 173982,
+        "p99Ms": 543.4121000000741
+      },
+      {
+        "elapsedSeconds": 1770,
+        "generated": 177001,
+        "receipts": 177001,
+        "received": 177001,
+        "p99Ms": 559.8394000001717
+      }
+    ]
+  },
+  "historicalFullLoad": {
+    "file": "docs/evidence/complete/load-2026-12-05T03-01-02-118Z/result.json",
+    "rerunOnThisRevision": false,
+    "scope": "Earlier revision baseline, not relabeled as a current-revision 30-minute run"
+  },
+  "limits": [
+    "Same shared Docker Desktop host; no native Linux/macOS host or cross-machine deployment tested",
+    "Fixed-rate short load matrix, not maximum-throughput discovery; demo accounts and device connections",
+    "Latency target is each device whole-run P99, not every rolling window or a maximum-delay guarantee; retain cumulative samples and transient spikes",
+    "Single MySQL/Redis/broker; no middleware HA or network-partition validation",
+    "Runtime operations credential restriction does not replace TLS/admin account separation for public deployment"
+  ]
+}

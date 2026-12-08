@@ -1,0 +1,202 @@
+{
+  "loadResult": "docs/evidence/complete/load-2026-12-05T14-35-42-525Z/result.json",
+  "measuredAt": "2026-12-05T15:07:31.365Z",
+  "savedMessages": 180000,
+  "stages": {
+    "saveToPublishAttemptMs": {
+      "samples": 180000,
+      "missing": 0,
+      "p50": 83.051,
+      "p95": 205.615,
+      "p99": 1764.068,
+      "max": 4529.319
+    },
+    "publicationAttemptMs": {
+      "samples": 180000,
+      "missing": 0,
+      "p50": 46.81,
+      "p95": 77.338,
+      "p99": 121.293,
+      "max": 720.822
+    },
+    "saveToConsumeMs": {
+      "samples": 180000,
+      "missing": 0,
+      "p50": 132.766,
+      "p95": 313.308,
+      "p99": 2009.698,
+      "max": 5486.954
+    },
+    "consumeHandlingMs": {
+      "samples": 180000,
+      "missing": 0,
+      "p50": 55.803,
+      "p95": 96.382,
+      "p99": 140.917,
+      "max": 738.769
+    }
+  },
+  "slowestSaveToConsume": [
+    {
+      "createdAt": "2026-12-05 14:39:36.518904",
+      "messageId": "314318",
+      "saveToConsumeMs": 5486.954,
+      "consumeHandlingMs": 95.742,
+      "publicationAttemptMs": 174.652,
+      "saveToPublishAttemptMs": 4483.973
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.562857",
+      "messageId": "314319",
+      "saveToConsumeMs": 5438.353,
+      "consumeHandlingMs": 125.612,
+      "publicationAttemptMs": 150.681,
+      "saveToPublishAttemptMs": 4496.271
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.489035",
+      "messageId": "314313",
+      "saveToConsumeMs": 5424.64,
+      "consumeHandlingMs": 87.677,
+      "publicationAttemptMs": 302.863,
+      "saveToPublishAttemptMs": 4307.846
+    },
+    {
+      "createdAt": "2026-12-05 14:39:35.657617",
+      "messageId": "314264",
+      "saveToConsumeMs": 5409.658,
+      "consumeHandlingMs": 166.294,
+      "publicationAttemptMs": 223.302,
+      "saveToPublishAttemptMs": 4241.399
+    },
+    {
+      "createdAt": "2026-12-05 14:39:35.977851",
+      "messageId": "314288",
+      "saveToConsumeMs": 5408.808,
+      "consumeHandlingMs": 174.095,
+      "publicationAttemptMs": 351.111,
+      "saveToPublishAttemptMs": 4261.141
+    },
+    {
+      "createdAt": "2026-12-05 14:39:37.096077",
+      "messageId": "314348",
+      "saveToConsumeMs": 5394.038,
+      "consumeHandlingMs": 152.185,
+      "publicationAttemptMs": 309.776,
+      "saveToPublishAttemptMs": 4355.4
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.489162",
+      "messageId": "314314",
+      "saveToConsumeMs": 5382.22,
+      "consumeHandlingMs": 141.189,
+      "publicationAttemptMs": 326.242,
+      "saveToPublishAttemptMs": 4318.78
+    },
+    {
+      "createdAt": "2026-12-05 14:39:35.843992",
+      "messageId": "314274",
+      "saveToConsumeMs": 5377.232,
+      "consumeHandlingMs": 90.012,
+      "publicationAttemptMs": 215.609,
+      "saveToPublishAttemptMs": 4279.413
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.835705",
+      "messageId": "314332",
+      "saveToConsumeMs": 5377.001,
+      "consumeHandlingMs": 81.87,
+      "publicationAttemptMs": 76.439,
+      "saveToPublishAttemptMs": 4386.082
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.013516",
+      "messageId": "314289",
+      "saveToConsumeMs": 5375.02,
+      "consumeHandlingMs": 224.799,
+      "publicationAttemptMs": 257.43,
+      "saveToPublishAttemptMs": 4350.07
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.511105",
+      "messageId": "314316",
+      "saveToConsumeMs": 5374.692,
+      "consumeHandlingMs": 240.369,
+      "publicationAttemptMs": 218.831,
+      "saveToPublishAttemptMs": 4442.421
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.633802",
+      "messageId": "314320",
+      "saveToConsumeMs": 5351.375,
+      "consumeHandlingMs": 128.413,
+      "publicationAttemptMs": 234.403,
+      "saveToPublishAttemptMs": 4307.417
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.738585",
+      "messageId": "314327",
+      "saveToConsumeMs": 5339.507,
+      "consumeHandlingMs": 80.65,
+      "publicationAttemptMs": 78.788,
+      "saveToPublishAttemptMs": 4425.271
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.752063",
+      "messageId": "314328",
+      "saveToConsumeMs": 5334.433,
+      "consumeHandlingMs": 123.955,
+      "publicationAttemptMs": 83.264,
+      "saveToPublishAttemptMs": 4419.352
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.870870",
+      "messageId": "314334",
+      "saveToConsumeMs": 5332.832,
+      "consumeHandlingMs": 116.325,
+      "publicationAttemptMs": 92.731,
+      "saveToPublishAttemptMs": 4343.548
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.405398",
+      "messageId": "314303",
+      "saveToConsumeMs": 5332.772,
+      "consumeHandlingMs": 94.324,
+      "publicationAttemptMs": 108.002,
+      "saveToPublishAttemptMs": 4276.728
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.686801",
+      "messageId": "314322",
+      "saveToConsumeMs": 5321.687,
+      "consumeHandlingMs": 149.193,
+      "publicationAttemptMs": 109.473,
+      "saveToPublishAttemptMs": 4401.68
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.423171",
+      "messageId": "314305",
+      "saveToConsumeMs": 5315.551,
+      "consumeHandlingMs": 140.475,
+      "publicationAttemptMs": 103.281,
+      "saveToPublishAttemptMs": 4264.111
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.408944",
+      "messageId": "314304",
+      "saveToConsumeMs": 5315.486,
+      "consumeHandlingMs": 51.336,
+      "publicationAttemptMs": 114.746,
+      "saveToPublishAttemptMs": 4262.435
+    },
+    {
+      "createdAt": "2026-12-05 14:39:36.430488",
+      "messageId": "314308",
+      "saveToConsumeMs": 5306.609,
+      "consumeHandlingMs": 95.296,
+      "publicationAttemptMs": 175.979,
+      "saveToPublishAttemptMs": 4283.217
+    }
+  ],
+  "scope": "Read-only post-run SQL audit analysis, same database clock. Insert timestamps are not exact transaction commits. First attempt includes retries/unknown confirmations as recorded; this does not measure socket delivery or prove the root cause of a transient spike."
+}

@@ -1,0 +1,1039 @@
+{
+  "sourceRoot": "D:/CodexWork/chat-system",
+  "sources": [
+    {
+      "file": "backend/pom.xml",
+      "sha256": "84d1fb89a9e664cfbdf655f9ce9da562f05f1d1da3f29a2d9ee60b43a1f81333"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthController.java",
+      "sha256": "d63f73997e90cb3fc9ca13210c513f0a6c4c9f7706f8c9a540d69bc8c396f0b2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthRequestFilter.java",
+      "sha256": "14a9bf47acc744cb011cee2ef86ed138c5835a04d7bd8458f6f16b9454eff9f9"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthService.java",
+      "sha256": "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/SessionMapper.java",
+      "sha256": "1d9105ce7196f9efceaab330e01de350c599be44fe0220a800e80f4e83caf112"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/UserMapper.java",
+      "sha256": "1345431a9f750c5e8603e524045e9ab3d1588e1346e97f965df1302a9a9fd362"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/BoundedChatExecutor.java",
+      "sha256": "e023a9fa098810fdd1b4f3e379fe443a71ea4129388cced1c27bd4da95ebd698"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+      "sha256": "28acc1e83a8d98f367f735ca0bcd064bf46bd7ac571a67d6dd427420c0786f08"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatService.java",
+      "sha256": "7ad782b33d8c105ac7d7dc5dadf8d88eca65449055f48b8a09f0f54fd1d5f6c0"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "sha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+      "sha256": "41bcb8f666a1b2af7ba885aa05fb4ff3333e97379951b626eb9c21366e553452"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DeviceSyncService.java",
+      "sha256": "a43d15643924a95aacbe5671c18de9ab001cf69862eb57f0b233fc8040ac73a2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/UserSendLimiter.java",
+      "sha256": "a5f6440a86f6591693ce25e053d8a67a00e4bb353ade15f389d251c8d20ef4d4"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/WebSocketTicketMapper.java",
+      "sha256": "f84a4237fa458d67317db8ab650515882a7145218900c888c5bfc032b440f52a"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/WebSocketTicketService.java",
+      "sha256": "ccdfc9995bcb718154043d924cd5044558c2686df0bc688b0f93cde70ed9dade"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/ChatApplication.java",
+      "sha256": "bb96a3a153fd59765d3974be0a4824db62b80da30078d04a5604124a7f97404d"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/friend/FriendService.java",
+      "sha256": "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupMapper.java",
+      "sha256": "a619eac5456052255d4b3f50dd79dc82297592729a28b8fca66efadeb495fe08"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupService.java",
+      "sha256": "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/HealthController.java",
+      "sha256": "3489e3765727c6ab26ab0815c2f26a4c8ec1ff43d2f69e04b07072a3e0e69d50"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/MetricsController.java",
+      "sha256": "6416c07ee2634c4d4475197e58904d6d7c9d66f5d23f3d7aa84c9c930c9dfa40"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/PipelineTimings.java",
+      "sha256": "de731bde1313d1855a164477072d17bdedebe1e6280760cc67f8c072f6b69306"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "sha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+      "sha256": "715d0d8145c28fc28629e356db372d44c71cd35526e43bbdb49e6e10c6fa8aa4"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+      "sha256": "52e56947703e63607be15882cc0db4a853a34dbc96a8abb0b8f5e890506a4c0c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java",
+      "sha256": "dab0ed65dbe227966923dfa42c16e3b80a100de4dbda19deec5b88bf4390b6cc"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+      "sha256": "5e1b3cdbfaa8390f63d0e81ec99fb9765dfc88dc8c4cd9651058fd0619572d75"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+      "sha256": "28a1d0b618e49a8f2ef9bd8a483df2d0bd30d7e3721a5a2bd296c566718bea32"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "sha256": "1b7387cdfcfe8edb627f24ab72692e61ca2baf2132f37dbae42e27fb66c26d3c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyGatewayProperties.java",
+      "sha256": "2f5d0bd799dad1ed436241ddc827a6ccb95fd07c54362b9d319360cabc37ea35"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyStompConnection.java",
+      "sha256": "0f9c216fff390763d39e5ec8fc659b9e31ca36382c8bfb67bc96dc754ef3b1db"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyWebSocketServer.java",
+      "sha256": "3de734517dcb46422cb9a81eae9000028a8a0ff5ba3487b35170c69840a0910b"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/WebSocketWriteGuard.java",
+      "sha256": "2489ddaec0b53b3ab0e6b7f7842e6608e9c7ab2738ab8ae63f091f922d6ffebc"
+    },
+    {
+      "file": "backend/src/main/resources/application.properties",
+      "sha256": "803630090496630e4c710aa1f91efd0461e7b53074207beeb76a59d3942baaae"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V2__direct_conversation_messages.sql",
+      "sha256": "ddb7c1a64619478df0fc6cde300a5f8d8eb019870546ea975c03b3795415e873"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V4__groups_and_membership.sql",
+      "sha256": "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V7__transactional_outbox.sql",
+      "sha256": "cc4e98d0d64d49ca352a9673c3db09df0c9e60b211fe82707a4b5030299b76ea"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V8__rocketmq_publication_and_consumption.sql",
+      "sha256": "8d2f9e41ddff216360a5f011385e2795de3caee081261e6f33176ad9fd253f55"
+    },
+    {
+      "file": "backend/src/main/resources/routes/token-bucket.lua",
+      "sha256": "82dfeba02ef16f877bc901960f14dab0ffd04cc5619c6a31f8cb06e72e36f654"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/ChatIntegrationTest.java",
+      "sha256": "c6058967a00a5b32c2bef781f0923cc1c155daffed5da9a8e774ff7235d209ef"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/group/GroupIntegrationTest.java",
+      "sha256": "0061b1f54403c51cc9e7df4f4af8fb0120bfc1625f91b1b964f13cff57daaf2c"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/health/HealthControllerTest.java",
+      "sha256": "c94e9bb983c22f825f0d0481fbfd3a6a794eb49afda8d15fe73b95bac9d812d7"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/outbox/OutboxDispatchCapacityTest.java",
+      "sha256": "adcdef6bf0fd337f4a1f13ac03fbc387bc6846d5e3b23f70ba9ea068a658bae4"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/outbox/OutboxIntegrationTest.java",
+      "sha256": "b26e252db405a8ba9b5a98fccd09199f409248d763728ae95ec8be35997d9063"
+    },
+    {
+      "file": "deploy/cluster-compose.yaml",
+      "sha256": "a0cfa30bf332d9625a5fea2c4029f596a4e18503e07b4f87eea4f97071290da4"
+    },
+    {
+      "file": "deploy/cluster/broker.conf",
+      "sha256": "a82dc4a088a7e7e323a49b82abddb41904e7ada67eebe0441e4e4a36accc5304"
+    },
+    {
+      "file": "deploy/cluster/nginx.conf",
+      "sha256": "e0b3c8cd23e8cd5c7630629e3b9924e579a299260575991d187cb567fc634d02"
+    },
+    {
+      "file": "docs/study/tools/run-focused-tests.ps1",
+      "sha256": "0849b69cc69e57099bdc8dc880c13e032ae707ce84f90291a9d092b0b6704623"
+    },
+    {
+      "file": "frontend/package.json",
+      "sha256": "dbb7dfeb4fea62938621a6bc27e3196128a21a76f1cfd8cab9e37ec008f97f89"
+    },
+    {
+      "file": "frontend/src/api/chat.ts",
+      "sha256": "c9cc3744671095865a6c35ecd71a1fa7cddb501dd4d76e38c5005f8dbeb4556a"
+    },
+    {
+      "file": "frontend/src/api/conversationSync.ts",
+      "sha256": "0275a2a5123e75083efc4026ae9e0f814f2e0d5d5eb93e5eb4bd27c34924c5ae"
+    },
+    {
+      "file": "frontend/src/api/deviceAck.ts",
+      "sha256": "4902e7776cc4ac217d1841db8fd212e0c5ba072f0b0a47371ee68e17063e3143"
+    },
+    {
+      "file": "frontend/src/api/localCache.ts",
+      "sha256": "1aff265309d7ef69f0b3ef1f5a74e96b8b531dc6fbba91f161d6153efbcca0b9"
+    },
+    {
+      "file": "frontend/src/views/ChatView.vue",
+      "sha256": "7881cb6cf85eb5d7dffcb4a706a5ae6a9ac582ad64ff0bb5ed7e39e701d23a7f"
+    },
+    {
+      "file": "frontend/src/views/GroupsPanel.vue",
+      "sha256": "e74a42a45dc64be206a0c27b4ceca6ce0afe9a850ad70da7b3095b48233e0454"
+    },
+    {
+      "file": "frontend/tests/cluster-faults.mjs",
+      "sha256": "7fff8618657eaf6abc3e24d24d09e51a2b876da3272ca59d984ab9fa3b22856e"
+    },
+    {
+      "file": "frontend/tests/cluster-load.mjs",
+      "sha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "file": "scripts/check.ps1",
+      "sha256": "ab106a7f569d3f26ea07fe5cae62c77839895e19ef771e1adab8218f227070a1"
+    },
+    {
+      "file": "scripts/diagnose.mjs",
+      "sha256": "176ed6555ade762fbdd0168a4333984814d433d7f88ed6046cc7c8e9da935108"
+    },
+    {
+      "file": "scripts/start-local.mjs",
+      "sha256": "23970c160788e3a1150c70cbb5c41904e3ce0d461498aa1b08b58dee21a33a1b"
+    }
+  ],
+  "excerpts": [
+    {
+      "round": "00",
+      "source": "backend/pom.xml",
+      "anchor": "  <parent>",
+      "firstLine": 5,
+      "lastLine": 23,
+      "excerptSha256": "3668ae30f7b2ef7c4904dfe22b81ae5f099334425f20508daeff0753cb6c177c",
+      "sourceSha256": "84d1fb89a9e664cfbdf655f9ce9da562f05f1d1da3f29a2d9ee60b43a1f81333"
+    },
+    {
+      "round": "00",
+      "source": "scripts/start-local.mjs",
+      "anchor": "const compose = composeArgs(file)",
+      "firstLine": 21,
+      "lastLine": 32,
+      "excerptSha256": "31ea7bfe53e19cf3a6f5b8f6c9d7d02ad3ec457477f5133c1e72a7052e6f42d1",
+      "sourceSha256": "23970c160788e3a1150c70cbb5c41904e3ce0d461498aa1b08b58dee21a33a1b"
+    },
+    {
+      "round": "00",
+      "source": "deploy/cluster/nginx.conf",
+      "anchor": "        location /api/ {",
+      "firstLine": 35,
+      "lastLine": 60,
+      "excerptSha256": "890b142d72862a158fd53b4578af4d707e53841ed84574d973afd6b2f7a1f7a3",
+      "sourceSha256": "e0b3c8cd23e8cd5c7630629e3b9924e579a299260575991d187cb567fc634d02"
+    },
+    {
+      "round": "00",
+      "source": "frontend/package.json",
+      "anchor": "    \"test:cluster\":",
+      "firstLine": 13,
+      "lastLine": 17,
+      "excerptSha256": "c8fe63c892cbc16c93889d3ebf393861e74e368b48fcf4c17458be6aecd55819",
+      "sourceSha256": "dbb7dfeb4fea62938621a6bc27e3196128a21a76f1cfd8cab9e37ec008f97f89"
+    },
+    {
+      "round": "01",
+      "source": "backend/src/main/java/com/example/chat/ChatApplication.java",
+      "anchor": "@SpringBootApplication",
+      "firstLine": 6,
+      "lastLine": 12,
+      "excerptSha256": "ae612b0ed86bcbb1a697cc25260827da94e368c8472348ef30e046876eee95f6",
+      "sourceSha256": "bb96a3a153fd59765d3974be0a4824db62b80da30078d04a5604124a7f97404d"
+    },
+    {
+      "round": "01",
+      "source": "backend/src/main/java/com/example/chat/health/HealthController.java",
+      "anchor": "@RestController",
+      "firstLine": 7,
+      "lastLine": 16,
+      "excerptSha256": "d2bbbf2eca48cf0966f1397bb3aa65dd65bae8750b0b0c30331617fb10d8c707",
+      "sourceSha256": "3489e3765727c6ab26ab0815c2f26a4c8ec1ff43d2f69e04b07072a3e0e69d50"
+    },
+    {
+      "round": "01",
+      "source": "backend/src/main/java/com/example/chat/auth/AuthController.java",
+      "anchor": "@RequestMapping(\"/api/auth\")",
+      "firstLine": 18,
+      "lastLine": 31,
+      "excerptSha256": "920c28aa5c624e35635bdcac75b2a2e4144ad707fe5fdebabd0c9c41e459518b",
+      "sourceSha256": "d63f73997e90cb3fc9ca13210c513f0a6c4c9f7706f8c9a540d69bc8c396f0b2"
+    },
+    {
+      "round": "01",
+      "source": "backend/src/main/java/com/example/chat/auth/UserMapper.java",
+      "anchor": "@Mapper",
+      "firstLine": 8,
+      "lastLine": 16,
+      "excerptSha256": "6a22ade74ec6446167585b06c31eabe7649fd9088f9d2903ceb6cba26343e4b2",
+      "sourceSha256": "1345431a9f750c5e8603e524045e9ab3d1588e1346e97f965df1302a9a9fd362"
+    },
+    {
+      "round": "01",
+      "source": "backend/src/test/java/com/example/chat/health/HealthControllerTest.java",
+      "anchor": "@SpringBootTest(webEnvironment",
+      "firstLine": 12,
+      "lastLine": 29,
+      "excerptSha256": "43701324ceac6fed04e176ea746a12f8c8f96511eed72d511396ef7cd655be71",
+      "sourceSha256": "c94e9bb983c22f825f0d0481fbfd3a6a794eb49afda8d15fe73b95bac9d812d7"
+    },
+    {
+      "round": "02",
+      "source": "backend/src/main/resources/db/migration/V2__direct_conversation_messages.sql",
+      "anchor": "CREATE TABLE messages (",
+      "firstLine": 20,
+      "lastLine": 36,
+      "excerptSha256": "546b0a7d7f7153126a7f3abcc9e05957e9d335080586d881ce5387eaa01b8ccc",
+      "sourceSha256": "ddb7c1a64619478df0fc6cde300a5f8d8eb019870546ea975c03b3795415e873"
+    },
+    {
+      "round": "02",
+      "source": "backend/src/main/resources/db/migration/V4__groups_and_membership.sql",
+      "anchor": "ALTER TABLE conversations",
+      "firstLine": 1,
+      "lastLine": 20,
+      "excerptSha256": "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93",
+      "sourceSha256": "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93"
+    },
+    {
+      "round": "02",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+      "anchor": "        WHERE m.conversation_id=#{conversationId} AND m.seq < #{beforeSeq}",
+      "firstLine": 56,
+      "lastLine": 62,
+      "excerptSha256": "f5866f60109825c7529ffee9fe1bfd6ef0205b28b6db95605ffe8ba78b701368",
+      "sourceSha256": "28acc1e83a8d98f367f735ca0bcd064bf46bd7ac571a67d6dd427420c0786f08"
+    },
+    {
+      "round": "02",
+      "source": "backend/src/main/resources/db/migration/V7__transactional_outbox.sql",
+      "anchor": "CREATE TABLE outbox_events (",
+      "firstLine": 2,
+      "lastLine": 22,
+      "excerptSha256": "d185c33b6dd34270f13996a13bc9db4cd2499d942f631be145f49bff680cd523",
+      "sourceSha256": "cc4e98d0d64d49ca352a9673c3db09df0c9e60b211fe82707a4b5030299b76ea"
+    },
+    {
+      "round": "02",
+      "source": "backend/src/main/resources/db/migration/V8__rocketmq_publication_and_consumption.sql",
+      "anchor": "ALTER TABLE outbox_events",
+      "firstLine": 2,
+      "lastLine": 10,
+      "excerptSha256": "00caf6d3186b053f898667ac5fbf8d39b01875f8978c8204993576463fbc35dc",
+      "sourceSha256": "8d2f9e41ddff216360a5f011385e2795de3caee081261e6f33176ad9fd253f55"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/auth/AuthService.java",
+      "anchor": "    public LoginResult login(String username, String rawPassword, String oldToken, String clientDeviceKey",
+      "firstLine": 45,
+      "lastLine": 71,
+      "excerptSha256": "78a02d6e9936095ad1001f57920457c33d96be167464f82f323b28fb56a6ba08",
+      "sourceSha256": "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/auth/SessionMapper.java",
+      "anchor": "        SELECT u.id, u.username, u.password_hash, u.nickname FROM users u",
+      "firstLine": 16,
+      "lastLine": 22,
+      "excerptSha256": "55634854986c5908cd5b1691482436ffe25854d45234adbaa3c812edd3e7bf43",
+      "sourceSha256": "1d9105ce7196f9efceaab330e01de350c599be44fe0220a800e80f4e83caf112"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/auth/AuthService.java",
+      "anchor": "    public UserView currentUser(String token)",
+      "firstLine": 71,
+      "lastLine": 82,
+      "excerptSha256": "34571022c1feec4a9a9b3339b53130def0d3ff277bb370639fb582db23ace829",
+      "sourceSha256": "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/auth/AuthRequestFilter.java",
+      "anchor": "            String pageLogin=request.getHeader(\"X-Chat-Login\");",
+      "firstLine": 26,
+      "lastLine": 47,
+      "excerptSha256": "d22730123784c339a4ef4bfd6a625884587d58e7cf096bd98ec079019dd6e9c7",
+      "sourceSha256": "14a9bf47acc744cb011cee2ef86ed138c5835a04d7bd8458f6f16b9454eff9f9"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/auth/AuthService.java",
+      "anchor": "    public void revokeDevice(String token, String deviceId)",
+      "firstLine": 103,
+      "lastLine": 116,
+      "excerptSha256": "a7e4e372fb0311be52beac46bc59caf3dbf64f0a2ff3b5055b8360fd8785a600",
+      "sourceSha256": "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+      "round": "03",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "anchor": "    @org.springframework.transaction.event.TransactionalEventListener",
+      "firstLine": 65,
+      "lastLine": 75,
+      "excerptSha256": "03953a0862760c64fb699b6f3d09990f2fa572235981acd1fb6770135dd388fa",
+      "sourceSha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/friend/FriendService.java",
+      "anchor": "    public FriendDtos.RequestView apply(",
+      "firstLine": 38,
+      "lastLine": 55,
+      "excerptSha256": "380db453cba27d206f4003c826546b76041fbbdb80dcbbc0475122e4ec39fa19",
+      "sourceSha256": "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/friend/FriendService.java",
+      "anchor": "    private void lockPair(long a, long b)",
+      "firstLine": 93,
+      "lastLine": 99,
+      "excerptSha256": "370330029d60a9608a77f2b0e627c21df695c410c9c75a52d77e550ca930a115",
+      "sourceSha256": "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/friend/FriendService.java",
+      "anchor": "    public FriendDtos.RequestView respond(",
+      "firstLine": 56,
+      "lastLine": 74,
+      "excerptSha256": "051b0b8afa88e6e22a927e5e4b77f6f8799e6c42fe53243239e9f9f86bb2f4f9",
+      "sourceSha256": "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/group/GroupService.java",
+      "anchor": "    public ChatDtos.ConversationView create(",
+      "firstLine": 22,
+      "lastLine": 53,
+      "excerptSha256": "250e1058ed1c362a453605dec4b6da76076c9b2c17be246a74ca66b1b2d89e2e",
+      "sourceSha256": "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/group/GroupService.java",
+      "anchor": "    public GroupDtos.Detail invite(",
+      "firstLine": 57,
+      "lastLine": 67,
+      "excerptSha256": "cf5b88c0c8163cbcb32dc0f32637a2124ca482de2838d3de6d9901dd0c35cc3d",
+      "sourceSha256": "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+      "round": "04",
+      "source": "backend/src/main/java/com/example/chat/group/GroupMapper.java",
+      "anchor": "        INSERT INTO conversation_members(conversation_id,user_id,role,joined_seq)",
+      "firstLine": 22,
+      "lastLine": 27,
+      "excerptSha256": "136b68eff38e4f8fc8dacd91e24127b576915ee78d0971b78d46548d1c016b37",
+      "sourceSha256": "a619eac5456052255d4b3f50dd79dc82297592729a28b8fca66efadeb495fe08"
+    },
+    {
+      "round": "05",
+      "source": "frontend/src/api/chat.ts",
+      "anchor": "    beforeConnect: async () => {",
+      "firstLine": 110,
+      "lastLine": 140,
+      "excerptSha256": "1a53ab0f0f7ef64a6ad25320de2f75e1cf40c3b5c956885d4ff407bcd8e2b219",
+      "sourceSha256": "c9cc3744671095865a6c35ecd71a1fa7cddb501dd4d76e38c5005f8dbeb4556a"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/chat/WebSocketTicketService.java",
+      "anchor": "    public WebSocketTicketMapper.TicketRow consume(String token)",
+      "firstLine": 31,
+      "lastLine": 37,
+      "excerptSha256": "1f85dc53f9a40203bc29a707f351079bf50db940c3df01fa437bc52a7bfa7d21",
+      "sourceSha256": "ccdfc9995bcb718154043d924cd5044558c2686df0bc688b0f93cde70ed9dade"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/chat/WebSocketTicketMapper.java",
+      "anchor": "    @Select(\"SELECT user_id, session_hash FROM websocket_tickets",
+      "firstLine": 15,
+      "lastLine": 22,
+      "excerptSha256": "f698e5a937fb9a628c236a74e1eee1d19a44293ebb37433c5d97423a6c8118d0",
+      "sourceSha256": "f84a4237fa458d67317db8ab650515882a7145218900c888c5bfc032b440f52a"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "anchor": "        if (command == StompCommand.CONNECT)",
+      "firstLine": 95,
+      "lastLine": 119,
+      "excerptSha256": "37afd7915f924b8bd609e1ce30bb8529444b1f166176e583f71fa64360d48abe",
+      "sourceSha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/transport/NettyWebSocketServer.java",
+      "anchor": "                connection = new NettyStompConnection(session, stomp, authorization, properties);",
+      "firstLine": 155,
+      "lastLine": 173,
+      "excerptSha256": "e7328578dfe490298cac69122383c42633a103e41cc458c55778da1ebca52a1b",
+      "sourceSha256": "3de734517dcb46422cb9a81eae9000028a8a0ff5ba3487b35170c69840a0910b"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/transport/NettyStompConnection.java",
+      "anchor": "    void receive(TextMessage message)",
+      "firstLine": 29,
+      "lastLine": 48,
+      "excerptSha256": "36bc690a077cbafc87a3a40a4ad6d49b5aaaa98a9c2904eb44a3dc32d480105a",
+      "sourceSha256": "0f9c216fff390763d39e5ec8fc659b9e31ca36382c8bfb67bc96dc754ef3b1db"
+    },
+    {
+      "round": "05",
+      "source": "backend/src/main/java/com/example/chat/transport/NettyStompConnection.java",
+      "anchor": "            while (!stopped && session.isOpen())",
+      "firstLine": 60,
+      "lastLine": 71,
+      "excerptSha256": "5878ae689cf4467c6a12eb607da00382920b15e54f4718ee7d01bf2bbcc6e4d7",
+      "sourceSha256": "0f9c216fff390763d39e5ec8fc659b9e31ca36382c8bfb67bc96dc754ef3b1db"
+    },
+    {
+      "round": "06",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+      "anchor": "    private void process(",
+      "firstLine": 45,
+      "lastLine": 64,
+      "excerptSha256": "4e49e6cacec372a9570b7aebaa801e76a787fb1e491e224d41d223fd0ced1d7c",
+      "sourceSha256": "41bcb8f666a1b2af7ba885aa05fb4ff3333e97379951b626eb9c21366e553452"
+    },
+    {
+      "round": "06",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatService.java",
+      "anchor": "    public StoredMessage sendAuthenticated(",
+      "firstLine": 28,
+      "lastLine": 35,
+      "excerptSha256": "5c1d15eb944c2515e5de338094f3e180bfbd81ee628febabbe4087312adaabf7",
+      "sourceSha256": "7ad782b33d8c105ac7d7dc5dadf8d88eca65449055f48b8a09f0f54fd1d5f6c0"
+    },
+    {
+      "round": "06",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatService.java",
+      "anchor": "    public StoredMessage send(long senderId, long conversationId, ChatDtos.SendMessageRequest request)",
+      "firstLine": 86,
+      "lastLine": 124,
+      "excerptSha256": "18eb77f35876b67fa136f1f14b018920b36e9afbb40739c9f9b2f0a0f8ad408b",
+      "sourceSha256": "7ad782b33d8c105ac7d7dc5dadf8d88eca65449055f48b8a09f0f54fd1d5f6c0"
+    },
+    {
+      "round": "06",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+      "anchor": "    @Select(\"SELECT last_seq FROM conversations WHERE id=#{conversationId} FOR UPDATE\")",
+      "firstLine": 77,
+      "lastLine": 84,
+      "excerptSha256": "b98bdf020b45f8cfbc249c27161762d4b2ff64e560916747208b7c6fc0e215e7",
+      "sourceSha256": "28acc1e83a8d98f367f735ca0bcd064bf46bd7ac571a67d6dd427420c0786f08"
+    },
+    {
+      "round": "06",
+      "source": "backend/src/test/java/com/example/chat/chat/ChatIntegrationTest.java",
+      "anchor": "    void repeatedClientIdReturnsSameRowAndConflictingContentFails()",
+      "firstLine": 92,
+      "lastLine": 104,
+      "excerptSha256": "e0b5ff73dec7a3c9587ee3623f99f9ac0eb7fdbd590c1871978dbad9929e8147",
+      "sourceSha256": "c6058967a00a5b32c2bef781f0923cc1c155daffed5da9a8e774ff7235d209ef"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+      "anchor": "        SELECT * FROM outbox_events FORCE INDEX (idx_outbox_available)",
+      "firstLine": 12,
+      "lastLine": 32,
+      "excerptSha256": "4d8b9aa68795a476817c43e82983754d88111eb7082f7cc6795f0f7245872cf9",
+      "sourceSha256": "52e56947703e63607be15882cc0db4a853a34dbc96a8abb0b8f5e890506a4c0c"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+      "anchor": "    public OutboxMapper.Event claim()",
+      "firstLine": 26,
+      "lastLine": 34,
+      "excerptSha256": "319aa1967d70812db36fd0eb982c32e9368563c2a1c05348ecc003b081e44d90",
+      "sourceSha256": "5e1b3cdbfaa8390f63d0e81ec99fb9765dfc88dc8c4cd9651058fd0619572d75"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+      "anchor": "        UPDATE outbox_events SET status='PUBLISHED'",
+      "firstLine": 48,
+      "lastLine": 68,
+      "excerptSha256": "22017115962004e0160883d8058c435592cccc28a7544b576930a88165f20fad",
+      "sourceSha256": "52e56947703e63607be15882cc0db4a853a34dbc96a8abb0b8f5e890506a4c0c"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+      "anchor": "    public boolean fail(OutboxMapper.Event e,Exception cause)",
+      "firstLine": 42,
+      "lastLine": 50,
+      "excerptSha256": "b20d264b9f728b6368937f14090ca72944f6e0fbd247aa356611677507501fe4",
+      "sourceSha256": "5e1b3cdbfaa8390f63d0e81ec99fb9765dfc88dc8c4cd9651058fd0619572d75"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+      "anchor": "        this.publishers=new ThreadPoolExecutor",
+      "firstLine": 37,
+      "lastLine": 66,
+      "excerptSha256": "27b02b545eb31c5892157bce162759c02384e6bd9e25f71a2ae14920d0381532",
+      "sourceSha256": "28a1d0b618e49a8f2ef9bd8a483df2d0bd30d7e3721a5a2bd296c566718bea32"
+    },
+    {
+      "round": "07",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+      "anchor": "    public void dispatch(OutboxMapper.Event event)",
+      "firstLine": 82,
+      "lastLine": 107,
+      "excerptSha256": "b0175f4395c5ae7fc0f940e87ec6789a0c998884acd0533d67c26ebc47d16e88",
+      "sourceSha256": "28a1d0b618e49a8f2ef9bd8a483df2d0bd30d7e3721a5a2bd296c566718bea32"
+    },
+    {
+      "round": "08",
+      "source": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "anchor": "    public synchronized void connect()",
+      "firstLine": 61,
+      "lastLine": 81,
+      "excerptSha256": "9b65a6c0428e59b81fc9f32814e1b76f297d1222e3761863ab05641bf238852b",
+      "sourceSha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "round": "08",
+      "source": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "anchor": "    public String publish(OutboxMapper.Event event)",
+      "firstLine": 79,
+      "lastLine": 95,
+      "excerptSha256": "d0a5b37de81cd2868013c7bb1271092dc69282a98e8bc8711ab80dcb6721a107",
+      "sourceSha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "round": "08",
+      "source": "deploy/cluster/broker.conf",
+      "anchor": "flushDiskType = SYNC_FLUSH",
+      "firstLine": 13,
+      "lastLine": 14,
+      "excerptSha256": "5fbef60ca72c8af91022aa5a88e1866596e1a1e757dafffc30d2e9d7bd2e2326",
+      "sourceSha256": "a82dc4a088a7e7e323a49b82abddb41904e7ada67eebe0441e4e4a36accc5304"
+    },
+    {
+      "round": "08",
+      "source": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "anchor": "            var body=json.readValue(received.getBody(),Envelope.class);",
+      "firstLine": 97,
+      "lastLine": 109,
+      "excerptSha256": "f826df5cc1c3607aad080fd0213f67865af91ecb3f19f2232213982432498d3c",
+      "sourceSha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "round": "08",
+      "source": "backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java",
+      "anchor": "    public int publish(ChatMapper.MessageRow message)",
+      "firstLine": 15,
+      "lastLine": 20,
+      "excerptSha256": "cfc4eee76217a636c963d85e86e692d88b8dc25e92cb582fc2f9d0f308488a03",
+      "sourceSha256": "dab0ed65dbe227966923dfa42c16e3b80a100de4dbda19deec5b88bf4390b6cc"
+    },
+    {
+      "round": "08",
+      "source": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "anchor": "            int users=publisher.publish(message);",
+      "firstLine": 113,
+      "lastLine": 131,
+      "excerptSha256": "13892354e24bb69aab972a65b33a18f8a401ca4c63dfa9a257396185fad5f506",
+      "sourceSha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "anchor": "    public void forward(ChatMapper.MessageRow message)",
+      "firstLine": 110,
+      "lastLine": 138,
+      "excerptSha256": "f7ac82b12e52a952cb2764cf8e654e1c065bb48f38a89a224738235c35bfa3dc",
+      "sourceSha256": "1b7387cdfcfe8edb627f24ab72692e61ca2baf2132f37dbae42e27fb66c26d3c"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "anchor": "    void accept(String body)",
+      "firstLine": 136,
+      "lastLine": 147,
+      "excerptSha256": "d1790eb7d2e83efe2568e194e5355588e45ae778d43d0415d7dcaf931980cac5",
+      "sourceSha256": "1b7387cdfcfe8edb627f24ab72692e61ca2baf2132f37dbae42e27fb66c26d3c"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "anchor": "                var pending = queue.take();",
+      "firstLine": 151,
+      "lastLine": 169,
+      "excerptSha256": "698dab115cac3d6a83a7990b2aaae72fd04823122656f01e83902421dd2ea458",
+      "sourceSha256": "1b7387cdfcfe8edb627f24ab72692e61ca2baf2132f37dbae42e27fb66c26d3c"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "anchor": "    public java.util.Set<String> authorizedOnlineUsers(",
+      "firstLine": 35,
+      "lastLine": 53,
+      "excerptSha256": "8c815cd3f7228f49c07c5c93679cc45b4e70d88d90c63022752a18f6068c6607",
+      "sourceSha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+      "anchor": "            for (String username : users)",
+      "firstLine": 40,
+      "lastLine": 59,
+      "excerptSha256": "cdf2a7116c6f5513c5a142d118d7392fadcd6aaaeabb5af04a78800e6c54b276",
+      "sourceSha256": "715d0d8145c28fc28629e356db372d44c71cd35526e43bbdb49e6e10c6fa8aa4"
+    },
+    {
+      "round": "09",
+      "source": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "anchor": "    public Message<?> outbound(",
+      "firstLine": 151,
+      "lastLine": 173,
+      "excerptSha256": "72a9a3117f52f41df2d08accad2d9624c3c45e8cec7d76a48a2c1e0018d3da56",
+      "sourceSha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/views/ChatView.vue",
+      "anchor": "function saveCache(cache: ConversationCache)",
+      "firstLine": 72,
+      "lastLine": 94,
+      "excerptSha256": "084f01fece591443abc110492bb729c92988a50604e1bcffd11d51a8940cc908",
+      "sourceSha256": "7881cb6cf85eb5d7dffcb4a706a5ae6a9ac582ad64ff0bb5ed7e39e701d23a7f"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/api/conversationSync.ts",
+      "anchor": "  merge(cache: ConversationCache, incoming: ChatMessage[])",
+      "firstLine": 66,
+      "lastLine": 87,
+      "excerptSha256": "1634bc281196a0bafe4c9888274b82cc5482a0cab3e220507fc339292fd0e9cf",
+      "sourceSha256": "0275a2a5123e75083efc4026ae9e0f814f2e0d5d5eb93e5eb4bd27c34924c5ae"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/api/conversationSync.ts",
+      "anchor": "      if (cache.cursor === null)",
+      "firstLine": 91,
+      "lastLine": 120,
+      "excerptSha256": "4746be2c14acd51fe14ecc82d54f3ffbd1e38988ee3556a429cd2288abb32d5d",
+      "sourceSha256": "0275a2a5123e75083efc4026ae9e0f814f2e0d5d5eb93e5eb4bd27c34924c5ae"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/api/localCache.ts",
+      "anchor": "async function transaction<T>",
+      "firstLine": 58,
+      "lastLine": 71,
+      "excerptSha256": "b984a2851ad1550ad6c52ca0d292f4aa3c0683e871ad08082e138af1e31fdb9e",
+      "sourceSha256": "1aff265309d7ef69f0b3ef1f5a74e96b8b531dc6fbba91f161d6153efbcca0b9"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/api/localCache.ts",
+      "anchor": "            const old = request.result as Saved | undefined",
+      "firstLine": 246,
+      "lastLine": 263,
+      "excerptSha256": "7bb52e1ada5e14016edaa5a9feff97fd17db3510a2aa0b44fc9e887ae4d1746d",
+      "sourceSha256": "1aff265309d7ef69f0b3ef1f5a74e96b8b531dc6fbba91f161d6153efbcca0b9"
+    },
+    {
+      "round": "10",
+      "source": "frontend/src/api/deviceAck.ts",
+      "anchor": "        snapshot=await this.cache.committed(c)",
+      "firstLine": 50,
+      "lastLine": 69,
+      "excerptSha256": "5d8bdb1d655eb3a839dbbb523f6bc622d003b8dcef242d30a8140e2e4e5c9018",
+      "sourceSha256": "4902e7776cc4ac217d1841db8fd212e0c5ba072f0b0a47371ee68e17063e3143"
+    },
+    {
+      "round": "10",
+      "source": "backend/src/main/java/com/example/chat/chat/DeviceSyncService.java",
+      "anchor": "    public Delivery initialize(",
+      "firstLine": 43,
+      "lastLine": 60,
+      "excerptSha256": "45c059b128748d1ee9e47504792b817e45dec457b97fcf3fb6c4c5b2f267fd6c",
+      "sourceSha256": "a43d15643924a95aacbe5671c18de9ab001cf69862eb57f0b233fc8040ac73a2"
+    },
+    {
+      "round": "10",
+      "source": "backend/src/main/java/com/example/chat/chat/DeviceSyncService.java",
+      "anchor": "    public Progress ack(",
+      "firstLine": 72,
+      "lastLine": 82,
+      "excerptSha256": "9534b586522150309b15636012732a79e64373fe2733c0ea08f7f8d3df10411d",
+      "sourceSha256": "a43d15643924a95aacbe5671c18de9ab001cf69862eb57f0b233fc8040ac73a2"
+    },
+    {
+      "round": "11",
+      "source": "backend/src/main/java/com/example/chat/chat/UserSendLimiter.java",
+      "anchor": "    public void acquire(long userId)",
+      "firstLine": 33,
+      "lastLine": 57,
+      "excerptSha256": "0069bcf705dede1044e4136806e0429a2d566d0094a7cf5a0057716a11ac24b2",
+      "sourceSha256": "a5f6440a86f6591693ce25e053d8a67a00e4bb353ade15f389d251c8d20ef4d4"
+    },
+    {
+      "round": "11",
+      "source": "backend/src/main/resources/routes/token-bucket.lua",
+      "anchor": "local clock = redis.call('TIME')",
+      "firstLine": 2,
+      "lastLine": 20,
+      "excerptSha256": "e5345bb8bac08f7d7384bae2e854ef5fb26270404651c6caaa9a7bba0f495ffc",
+      "sourceSha256": "82dfeba02ef16f877bc901960f14dab0ffd04cc5619c6a31f8cb06e72e36f654"
+    },
+    {
+      "round": "11",
+      "source": "backend/src/main/java/com/example/chat/transport/NettyGatewayProperties.java",
+      "anchor": "public record NettyGatewayProperties(",
+      "firstLine": 8,
+      "lastLine": 21,
+      "excerptSha256": "e54648d1dcd050899006e81dbc05b3b7145d7aa85d1219de6cea9fe4a68cc5bb",
+      "sourceSha256": "2f5d0bd799dad1ed436241ddc827a6ccb95fd07c54362b9d319360cabc37ea35"
+    },
+    {
+      "round": "11",
+      "source": "backend/src/main/java/com/example/chat/chat/BoundedChatExecutor.java",
+      "anchor": "    public BoundedChatExecutor(",
+      "firstLine": 11,
+      "lastLine": 24,
+      "excerptSha256": "95a5372df9b888d2635690c2d21d920514fbda1a7ee393e034dc0a5269c93247",
+      "sourceSha256": "e023a9fa098810fdd1b4f3e379fe443a71ea4129388cced1c27bd4da95ebd698"
+    },
+    {
+      "round": "11",
+      "source": "backend/src/main/java/com/example/chat/transport/WebSocketWriteGuard.java",
+      "anchor": "        int size = frame.content().readableBytes() + 14;",
+      "firstLine": 22,
+      "lastLine": 41,
+      "excerptSha256": "1f760a32116f67a1524f85544a79c95eeaf5e8ab3eb7063b23ba3c0aa8169910",
+      "sourceSha256": "2489ddaec0b53b3ab0e6b7f7842e6608e9c7ab2738ab8ae63f091f922d6ffebc"
+    },
+    {
+      "round": "12",
+      "source": "backend/src/main/resources/application.properties",
+      "anchor": "app.outbox.enabled=true",
+      "firstLine": 18,
+      "lastLine": 36,
+      "excerptSha256": "305f31debc8a9896e60f3c42f53c727e704b48bde56a06ff7d5a9f14c1f145b6",
+      "sourceSha256": "803630090496630e4c710aa1f91efd0461e7b53074207beeb76a59d3942baaae"
+    },
+    {
+      "round": "12",
+      "source": "deploy/cluster-compose.yaml",
+      "anchor": "      SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE:",
+      "firstLine": 75,
+      "lastLine": 99,
+      "excerptSha256": "cc590ce91a3c5b1f66da4872790c9caad8db0e74fc865f3887583061394d94a2",
+      "sourceSha256": "a0cfa30bf332d9625a5fea2c4029f596a4e18503e07b4f87eea4f97071290da4"
+    },
+    {
+      "round": "12",
+      "source": "backend/src/main/java/com/example/chat/health/MetricsController.java",
+      "anchor": "    public Map<String, Object> snapshot(HttpServletRequest request)",
+      "firstLine": 51,
+      "lastLine": 74,
+      "excerptSha256": "33a82447edfd78e54a32f31fe14e14cc6703ff6547a64bf7a256178c6546b521",
+      "sourceSha256": "6416c07ee2634c4d4475197e58904d6d7c9d66f5d23f3d7aa84c9c930c9dfa40"
+    },
+    {
+      "round": "12",
+      "source": "scripts/diagnose.mjs",
+      "anchor": "if (operation === 'trace')",
+      "firstLine": 7,
+      "lastLine": 25,
+      "excerptSha256": "a9e9bf4c518cb520e215553362c29119d5cedd1eac544e3e8ee20f7e7afe9ecf",
+      "sourceSha256": "176ed6555ade762fbdd0168a4333984814d433d7f88ed6046cc7c8e9da935108"
+    },
+    {
+      "round": "13",
+      "source": "backend/src/test/java/com/example/chat/outbox/OutboxIntegrationTest.java",
+      "anchor": "    @Test void eventInsertFailureRollsBackAlreadyInsertedMessageAndSequence()",
+      "firstLine": 66,
+      "lastLine": 75,
+      "excerptSha256": "c0fc466c0f47cb5f2da3b0abf2b4b864b0dcd4c834381759f680f269d19cae30",
+      "sourceSha256": "b26e252db405a8ba9b5a98fccd09199f409248d763728ae95ec8be35997d9063"
+    },
+    {
+      "round": "13",
+      "source": "backend/src/test/java/com/example/chat/outbox/OutboxDispatchCapacityTest.java",
+      "anchor": "    @Test void concurrentPollsShareOneInFlightProbe()",
+      "firstLine": 27,
+      "lastLine": 46,
+      "excerptSha256": "fd5bfae50bb276df4842c1a1b873b320191123ae62334a4d0ad5994033cf165d",
+      "sourceSha256": "adcdef6bf0fd337f4a1f13ac03fbc387bc6846d5e3b23f70ba9ea068a658bae4"
+    },
+    {
+      "round": "13",
+      "source": "frontend/tests/cluster-faults.mjs",
+      "anchor": "  await docker('kill', '-s', 'SIGKILL', 'gateway-b')",
+      "firstLine": 32,
+      "lastLine": 48,
+      "excerptSha256": "5740ec79a67473e5654ac929a834c9530ee606b215d9987d763912a482f9b10f",
+      "sourceSha256": "7fff8618657eaf6abc3e24d24d09e51a2b876da3272ca59d984ab9fa3b22856e"
+    },
+    {
+      "round": "13",
+      "source": "frontend/tests/cluster-faults.mjs",
+      "anchor": "  await docker('stop', '-t', '1', 'broker')",
+      "firstLine": 68,
+      "lastLine": 84,
+      "excerptSha256": "63037010ea43fe08290910beae11fee1881f61f4a9966f4fb6fd88a01f5209f4",
+      "sourceSha256": "7fff8618657eaf6abc3e24d24d09e51a2b876da3272ca59d984ab9fa3b22856e"
+    },
+    {
+      "round": "13",
+      "source": "docs/study/tools/run-focused-tests.ps1",
+      "anchor": "$learningRunName =",
+      "firstLine": 51,
+      "lastLine": 63,
+      "excerptSha256": "10c1febf4a7fe0516c2f90adca790b19ae2e28265986b560c87c9404f1254ce8",
+      "sourceSha256": "0849b69cc69e57099bdc8dc880c13e032ae707ce84f90291a9d092b0b6704623"
+    },
+    {
+      "round": "14",
+      "source": "frontend/tests/cluster-load.mjs",
+      "anchor": "const quantile =",
+      "firstLine": 34,
+      "lastLine": 50,
+      "excerptSha256": "fa7d551ba6106e3782c7f83c8ff09389a9eebe4ac969cfbb807ab471b3fbd39d",
+      "sourceSha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "round": "14",
+      "source": "frontend/tests/cluster-load.mjs",
+      "anchor": "  for (let i = 0; i < total; i++)",
+      "firstLine": 101,
+      "lastLine": 119,
+      "excerptSha256": "4c8d6e38461d1e8fbc7fb98db55ca3050cececf340fe21b6daf55f2c15e98226",
+      "sourceSha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "round": "14",
+      "source": "frontend/tests/cluster-load.mjs",
+      "anchor": "  // Measure realtime before sync;",
+      "firstLine": 125,
+      "lastLine": 144,
+      "excerptSha256": "e0bfa2cf5f97ec4618362b4d60ab37b9c00e4c4e7dc028775ca90271d9a73fcf",
+      "sourceSha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "round": "14",
+      "source": "frontend/tests/cluster-load.mjs",
+      "anchor": "  const criteria = {",
+      "firstLine": 145,
+      "lastLine": 156,
+      "excerptSha256": "e356152a1341763d72967db8a3d2a838cd6ebd3b9ec81cdf3fb36f1880add30a",
+      "sourceSha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "round": "14",
+      "source": "backend/src/main/java/com/example/chat/health/PipelineTimings.java",
+      "anchor": "        private final long[] recent = new long[2048];",
+      "firstLine": 29,
+      "lastLine": 49,
+      "excerptSha256": "a66dcf082e4593144fce48e4745897e62f5278de2e36815631a9f2753de77d29",
+      "sourceSha256": "de731bde1313d1855a164477072d17bdedebe1e6280760cc67f8c072f6b69306"
+    },
+    {
+      "round": "15",
+      "source": "backend/src/main/java/com/example/chat/group/GroupService.java",
+      "anchor": "        String name=body.name()==null?\"\":body.name().trim();",
+      "firstLine": 23,
+      "lastLine": 46,
+      "excerptSha256": "523b919aa316876ae68df4be12ed1fa6359870b1445d0dc9a8d01ba5f7361d87",
+      "sourceSha256": "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+      "round": "15",
+      "source": "frontend/src/views/GroupsPanel.vue",
+      "anchor": "        <label for=\"group-name\">",
+      "firstLine": 74,
+      "lastLine": 82,
+      "excerptSha256": "2b94b22bf4b905d4cf4b8d30be3290f753c2b2c42c47d23beeb17914191d3486",
+      "sourceSha256": "e74a42a45dc64be206a0c27b4ceca6ce0afe9a850ad70da7b3095b48233e0454"
+    },
+    {
+      "round": "15",
+      "source": "backend/src/main/resources/db/migration/V4__groups_and_membership.sql",
+      "anchor": "    ADD group_name VARCHAR(60) NULL,",
+      "firstLine": 3,
+      "lastLine": 9,
+      "excerptSha256": "8f47f9250a7447722afd2f789a8cb129a692135732fc31d044e8695d7fed6433",
+      "sourceSha256": "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93"
+    },
+    {
+      "round": "15",
+      "source": "backend/src/test/java/com/example/chat/group/GroupIntegrationTest.java",
+      "anchor": "    @Test void validatesNameInitialMembersFriendshipAndRequestId()",
+      "firstLine": 100,
+      "lastLine": 111,
+      "excerptSha256": "52e3857ef1a0265cddd38fdf16dcb9db73d8cfa0f87d4eca8b6f1b3904501931",
+      "sourceSha256": "0061b1f54403c51cc9e7df4f4af8fb0120bfc1625f91b1b964f13cff57daaf2c"
+    },
+    {
+      "round": "15",
+      "source": "scripts/check.ps1",
+      "anchor": "Push-Location (Join-Path $projectRoot 'frontend')",
+      "firstLine": 33,
+      "lastLine": 38,
+      "excerptSha256": "c71d23614a92bce84ff4e3412f80c3ae8556f0c560585acb07837aac7efcfdaa",
+      "sourceSha256": "ab106a7f569d3f26ea07fe5cae62c77839895e19ef771e1adab8218f227070a1"
+    }
+  ]
+}

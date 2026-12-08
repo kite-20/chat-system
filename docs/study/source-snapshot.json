@@ -1,0 +1,1437 @@
+{
+  "createdAt": "2026-12-06T11:21:02.811Z",
+  "updatedOn": "2026-12-08",
+  "updateNote": "README documentation revised; source, test, build, deployment and script hashes unchanged.",
+  "root": "D:/CodexWork/chat-system",
+  "scope": "Source, tests, build/deployment and scripts; excludes dependencies, artifacts, credentials and study documents",
+  "entries": [
+    {
+      "file": ".dockerignore",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "f2bd216c0041bab38fc9cbc74cfcda34abf1bdcfc675f0ac1c893d7002e7c520"
+    },
+    {
+      "file": "backend/pom.xml",
+      "round": 1,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "84d1fb89a9e664cfbdf655f9ce9da562f05f1d1da3f29a2d9ee60b43a1f81333"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/ApiExceptionHandler.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "ee43358746db37e44ba24b42aa61d9f62e33fff2237fb8c62f3a1cbe1e666fab"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthController.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "d63f73997e90cb3fc9ca13210c513f0a6c4c9f7706f8c9a540d69bc8c396f0b2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthException.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "5a5e52cacf552e81779c919f1d3f2506c657406dfbd4d1f72fd3c5b4a826fcee"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthRequestFilter.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "14a9bf47acc744cb011cee2ef86ed138c5835a04d7bd8458f6f16b9454eff9f9"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/AuthService.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "e9a7ee9165a750ccda8029cd686ac390b42073ee6a0c0e2439d5bb6b6e91d83c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/DemoAccountInitializer.java",
+      "round": 0,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "df7dbe30817b115f7f15536666911b1ab0cb6ad51327edc96970a97d523c7db0"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/DeviceController.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "a8ac4c3027c920ae75c9632f7ce2a295d5e8f5b6ce43ff2ddc755ff11520f097"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/DeviceMapper.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "75dcd604aa9b8ece766f78908365b745de94b365cb7003bc819afdbfe6ca6059"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/HttpOriginProperties.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "5932111b707c6f759afb39b0d2ef777e90e69b28b8b4bc02539c6c46c274af84"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/PasswordConfig.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "a1e5fb014d92037bc79c313721e9a0fef0887c64e86537bb5ee83acc4e8eaa1d"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/SessionMapper.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "1d9105ce7196f9efceaab330e01de350c599be44fe0220a800e80f4e83caf112"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/SessionsRevoked.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "2045f4ea5ae3dc6a9ff58b5399943679ff161038b9d69a7d320845beb174fd05"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/UserAccount.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "d5cef53017485ade3faf022b61f8fedc5cdcb96339346927de58d9877a2d3b60"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/UserMapper.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "1345431a9f750c5e8603e524045e9ab3d1588e1346e97f965df1302a9a9fd362"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/auth/UserView.java",
+      "round": 3,
+      "note": "身份、设备、凭据与HTTP边界；01轮先看模型和调用",
+      "sha256": "5c6b80e09af04ce0cd97a3622e89a0a774d19ddc2b41915f44c8c52de031e955"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/BoundedChatExecutor.java",
+      "round": 11,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "e023a9fa098810fdd1b4f3e379fe443a71ea4129388cced1c27bd4da95ebd698"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChannelDiagnostics.java",
+      "round": 12,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "a43ed961b2af8ebbbe4ffbfbefba41e2ea5f5784932ef2cae47caa562f730a6f"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatController.java",
+      "round": 6,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "59c73b15b55e26463486efda868b7c6df8bdb0c9948332c40cbfe6cf9fdce8fd"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatDtos.java",
+      "round": 6,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "ab5e1f47274ec0e0b71f368ca273a16558f86c22b1ecb4c34bc2758328d04cda"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatException.java",
+      "round": 6,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "76de89609e81686d6304e05c34ddc6150401cd36475c5240da0d914f6dda83cb"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+      "round": 2,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "28acc1e83a8d98f367f735ca0bcd064bf46bd7ac571a67d6dd427420c0786f08"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatService.java",
+      "round": 6,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "7ad782b33d8c105ac7d7dc5dadf8d88eca65449055f48b8a09f0f54fd1d5f6c0"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "f1ea4248b0110a079adac3e34fce54e33047e759cde458064a3194ea20bb895a"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "41bcb8f666a1b2af7ba885aa05fb4ff3333e97379951b626eb9c21366e553452"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ChatWebSocketConfig.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "6a6e2a6300d5f3ef837d8888a9d2ce9a24b71c7559973f23b7f3f85fc5f2f493"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/ConnectionInboundExecutor.java",
+      "round": 11,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "640bedb904944758b9d6d48d8560e4c663fe205133ad134068369557c53546a2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DeliveryLatencyRecorder.java",
+      "round": 14,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "78e4a8520a020b6ad620bf56362cd686ca6a31792e488555113cbc78115e266e"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DemoConversationInitializer.java",
+      "round": 0,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "194cd313505071dafdac5937dcd9b8826ad98087153163410a2d77921a52a8c7"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DeviceSyncController.java",
+      "round": 10,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "254f79e018e15c66add176aefd443c025bc9c4174759339f5fb54e01f81b8f21"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DeviceSyncMapper.java",
+      "round": 10,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "9054659b48ad925bdfe2b3211e6bd1c8c7b24f695b134ef398c226834fb8f0e9"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/DeviceSyncService.java",
+      "round": 10,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "a43d15643924a95aacbe5671c18de9ab001cf69862eb57f0b233fc8040ac73a2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/MessageCapacityProperties.java",
+      "round": 11,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "905a9a6e885abff95677f914e2e71848c6dd657b6c07690ec9676edb9ad8f06f"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/UserDirectory.java",
+      "round": 9,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "cbdbba9dedea80420c20a4a785ed11ac8f8574e2a2238b4c4bcf1fcf38977161"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/UserSendLimiter.java",
+      "round": 11,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "a5f6440a86f6591693ce25e053d8a67a00e4bb353ade15f389d251c8d20ef4d4"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/WebSocketTicketController.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "e72e6f9a22724fabf4ef71e1f58408f0333c4aba58074d22b41b66d9798e52af"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/WebSocketTicketMapper.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "f84a4237fa458d67317db8ab650515882a7145218900c888c5bfc032b440f52a"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/chat/WebSocketTicketService.java",
+      "round": 5,
+      "note": "按该轮先读；发送、权限、补齐和容量在后续交叉复习",
+      "sha256": "ccdfc9995bcb718154043d924cd5044558c2686df0bc688b0f93cde70ed9dade"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/ChatApplication.java",
+      "round": 1,
+      "note": "启动与组件扫描",
+      "sha256": "bb96a3a153fd59765d3974be0a4824db62b80da30078d04a5604124a7f97404d"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/friend/FriendController.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "4095a17df944491cfc7025eee15a88cd3fc6b8d80979a582748240be6857e4b7"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/friend/FriendDtos.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "13898d9ad77ea240e12ebf0b04f56d341fa88e301b54d2536146d8ff73f32d84"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/friend/FriendMapper.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "498a8f0b3fbf0af0b84bd2462cb81ca15083403c10bb809a578ebdca1481d1da"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/friend/FriendService.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "938e65af5d4a53fdf43b32b59d7a2f7041dfff54c51f8c72ae0a31d6649ebb98"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupController.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "f8f0f2245285bfb0f28ca969b643cf67955b3e890df2e87e70d8d6662948672d"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupDtos.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "10f13cd9755e6d71d1edd968880cf15a88add7ce8c26d75b9a377e9ca9b6cf0b"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupMapper.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "a619eac5456052255d4b3f50dd79dc82297592729a28b8fca66efadeb495fe08"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/group/GroupService.java",
+      "round": 4,
+      "note": "业务入口、数据结构、规则与SQL；15轮独立练习",
+      "sha256": "ea032bd88f434b53367bae5ca54aece7a6e6cd38f39a920a1414de32ca5ea2f5"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/HealthController.java",
+      "round": 1,
+      "note": "健康、受保护运维指标与阶段计时",
+      "sha256": "3489e3765727c6ab26ab0815c2f26a4c8ec1ff43d2f69e04b07072a3e0e69d50"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/MetricsController.java",
+      "round": 12,
+      "note": "健康、受保护运维指标与阶段计时",
+      "sha256": "6416c07ee2634c4d4475197e58904d6d7c9d66f5d23f3d7aa84c9c930c9dfa40"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/OperationsAccess.java",
+      "round": 12,
+      "note": "健康、受保护运维指标与阶段计时",
+      "sha256": "856bbf5de94718fa01751f91985462ca5779f1bf1aa32d9aa87538ca3bd4357d"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/health/PipelineTimings.java",
+      "round": 14,
+      "note": "健康、受保护运维指标与阶段计时",
+      "sha256": "de731bde1313d1855a164477072d17bdedebe1e6280760cc67f8c072f6b69306"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/mq/MqAudit.java",
+      "round": 8,
+      "note": "发布、消费与审计确认边界",
+      "sha256": "7ee2d6c2357a947cf2a90a05a860496c3c7a8899860f3eda6bc2a7e6f79174ae"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+      "round": 8,
+      "note": "发布、消费与审计确认边界",
+      "sha256": "3be9d19ee52f684566da74590f9b85890da93bd2eb27fc8f7e07bb958735f384"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+      "round": 9,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "715d0d8145c28fc28629e356db372d44c71cd35526e43bbdb49e6e10c6fa8aa4"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxConfig.java",
+      "round": 7,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "a9603bb1471d8d33c5c7fa08c122f208595267695a5ef1ac4f1ae29e3d474600"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxFaults.java",
+      "round": 7,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "aec2b37285c11445f3a0eb80f1c802a381b2ffbddf7e4a29ad39ad38014b2803"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+      "round": 7,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "52e56947703e63607be15882cc0db4a853a34dbc96a8abb0b8f5e890506a4c0c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java",
+      "round": 8,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "dab0ed65dbe227966923dfa42c16e3b80a100de4dbda19deec5b88bf4390b6cc"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+      "round": 7,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "5e1b3cdbfaa8390f63d0e81ec99fb9765dfc88dc8c4cd9651058fd0619572d75"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+      "round": 7,
+      "note": "保存后的发布与投递；06-11轮串联",
+      "sha256": "28a1d0b618e49a8f2ef9bd8a483df2d0bd30d7e3721a5a2bd296c566718bea32"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/routes/ConnectionRegistry.java",
+      "round": 9,
+      "note": "进程目录、连接索引、通知及资源池",
+      "sha256": "c67d32f44c4dea8ed4f62d7d62389f27a3b3de48575e96726a1ccdde97074de2"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+      "round": 9,
+      "note": "进程目录、连接索引、通知及资源池",
+      "sha256": "1b7387cdfcfe8edb627f24ab72692e61ca2baf2132f37dbae42e27fb66c26d3c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/routes/RedisRouteStore.java",
+      "round": 9,
+      "note": "进程目录、连接索引、通知及资源池",
+      "sha256": "656e99fae5accd466af795eff7a8976807d0500b8573b45670f95c38ae9bd61c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/routes/SharedRedisClient.java",
+      "round": 9,
+      "note": "进程目录、连接索引、通知及资源池",
+      "sha256": "7a88ff83e2925ee318212e0822d12ef9eaefc5ecbbb64abf685a753079410599"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyGatewayProperties.java",
+      "round": 11,
+      "note": "05轮理解连接，11轮追容量、写入及资源释放",
+      "sha256": "2f5d0bd799dad1ed436241ddc827a6ccb95fd07c54362b9d319360cabc37ea35"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyStompConnection.java",
+      "round": 5,
+      "note": "05轮理解连接，11轮追容量、写入及资源释放",
+      "sha256": "0f9c216fff390763d39e5ec8fc659b9e31ca36382c8bfb67bc96dc754ef3b1db"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyWebSocketServer.java",
+      "round": 5,
+      "note": "05轮理解连接，11轮追容量、写入及资源释放",
+      "sha256": "3de734517dcb46422cb9a81eae9000028a8a0ff5ba3487b35170c69840a0910b"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/NettyWebSocketSession.java",
+      "round": 5,
+      "note": "05轮理解连接，11轮追容量、写入及资源释放",
+      "sha256": "42447ad69a22f2dbab951a6a7576c5cc7221fba71e15b6ad645073c61225880c"
+    },
+    {
+      "file": "backend/src/main/java/com/example/chat/transport/WebSocketWriteGuard.java",
+      "round": 11,
+      "note": "05轮理解连接，11轮追容量、写入及资源释放",
+      "sha256": "2489ddaec0b53b3ab0e6b7f7842e6608e9c7ab2738ab8ae63f091f922d6ffebc"
+    },
+    {
+      "file": "backend/src/main/resources/application-local.properties",
+      "round": 12,
+      "note": "应用/测试配置；测试数据源在13轮复查",
+      "sha256": "78a1ffbaedeb38b06509649d298a71897b3d82278aa3b517e2b57e88c6cdce66"
+    },
+    {
+      "file": "backend/src/main/resources/application.properties",
+      "round": 12,
+      "note": "应用/测试配置；测试数据源在13轮复查",
+      "sha256": "803630090496630e4c710aa1f91efd0461e7b53074207beeb76a59d3942baaae"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V1__users_and_login_sessions.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "1d12cb618a47fef8c0cdb5b5f97d32a7bfbc0c21ae69064c7f2d5813c39a126c"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V2__direct_conversation_messages.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "ddb7c1a64619478df0fc6cde300a5f8d8eb019870546ea975c03b3795415e873"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V3__friends_and_requests.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "b69be46bc6fd66ad4222c0cf91570c914961221fb9edcae81af7c4a15f210405"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V4__groups_and_membership.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "7eb44abee0ce20376033ffa1c3d089db5bc135bfcfc091673693a57ba18c4c93"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V5__devices_and_session_revocation.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "fabd88035fa0c8bba9695540296decb1742f1cd669c120274c8515b4c98ce262"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V6__device_conversation_ack.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "ce0293295f9416ef130f3737bab8f33fb153220998dc3c205aacb91537e45b40"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V7__transactional_outbox.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "cc4e98d0d64d49ca352a9673c3db09df0c9e60b211fe82707a4b5030299b76ea"
+    },
+    {
+      "file": "backend/src/main/resources/db/migration/V8__rocketmq_publication_and_consumption.sql",
+      "round": 2,
+      "note": "累积读V1-V8；按身份/业务/ACK/Outbox/MQ轮次二读",
+      "sha256": "8d2f9e41ddff216360a5f011385e2795de3caee081261e6f33176ad9fd253f55"
+    },
+    {
+      "file": "backend/src/main/resources/routes/register.lua",
+      "round": 9,
+      "note": "原子执行范围、键、参数与所有者检查",
+      "sha256": "dedde28fdfc83c6adfbfc0da17a01efd3c3ba907682c4163483d489e7a190622"
+    },
+    {
+      "file": "backend/src/main/resources/routes/remove.lua",
+      "round": 9,
+      "note": "原子执行范围、键、参数与所有者检查",
+      "sha256": "256e39d0f13621294a6197959771b255a0ec30aed77d4583de41a3add22b964b"
+    },
+    {
+      "file": "backend/src/main/resources/routes/renew.lua",
+      "round": 9,
+      "note": "原子执行范围、键、参数与所有者检查",
+      "sha256": "60efeccd64f69ff9371c13c399351a33f231ba749ee515cda26ecf97b55cb879"
+    },
+    {
+      "file": "backend/src/main/resources/routes/select.lua",
+      "round": 9,
+      "note": "原子执行范围、键、参数与所有者检查",
+      "sha256": "3ea3a85dfab4e82e0f3243e0ee1a54262cb4c5926aa7ecf1d7c1253cc758c8f2"
+    },
+    {
+      "file": "backend/src/main/resources/routes/token-bucket.lua",
+      "round": 11,
+      "note": "原子执行范围、键、参数与所有者检查",
+      "sha256": "82dfeba02ef16f877bc901960f14dab0ffd04cc5619c6a31f8cb06e72e36f654"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/auth/AuthIntegrationTest.java",
+      "round": 3,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "163b0b248ea7e6c6bb8bb6b6761c0b50c57fc9251dfa573c9d499f272b88dfad"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/auth/DeviceIntegrationTest.java",
+      "round": 3,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "fd54d81e161ffa025a68b82a967f2746c30be53211e519c9e3a16d75385a5c87"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/auth/HttpOriginTest.java",
+      "round": 3,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "37de1580c512b595ece3dd54144c52d839c6839f285c74bc81c4e7fefc754e16"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/ChatIntegrationTest.java",
+      "round": 6,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "c6058967a00a5b32c2bef781f0923cc1c155daffed5da9a8e774ff7235d209ef"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/ChatReplyRoutingTest.java",
+      "round": 6,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "e270fbdfb56b0b7017e833eef68a5065530191461c6b1b8d2cce65755b215153"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/ChatSocketRecipientTest.java",
+      "round": 9,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "541729bbd5b747315f4e464c16c99f551dd6299c431e1d38cf6026b8ab169637"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/DeliveryLatencyRecorderTest.java",
+      "round": 14,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "b921fd9cd5f286925acc196b5ec6a2a66d66a0fcb257c26eb433a3a7810c3573"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/DemoConversationInitializerTest.java",
+      "round": 0,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "bf0981c140434ccd4ff86c4cd00428a6c583a5c696e3f5a21bb42171451663a8"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/DeviceAckIntegrationTest.java",
+      "round": 10,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "fc0938b7c64b9f29e9f61168511b153095ba0967ce0cf587577dc2e8adcc3c72"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/MessageCapacityTest.java",
+      "round": 11,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "8d2024acf49d90945d170239aa7342636f32c7e8f5e2625cc02d70698b3149ee"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/SyncIntegrationTest.java",
+      "round": 10,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "92fff35c40f3d6a7514a203118948e7594e4d74cd700d237560c5bd249325b28"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/chat/UserSendLimiterTest.java",
+      "round": 11,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "6426765b871fb4d08be2ac8db71280812cad7ed53eab9b5113dab1c2c9e9216f"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/friend/FriendIntegrationTest.java",
+      "round": 4,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "4a56bb8a1eba227ab9c4049894d11bf680e08e42032d2dd9069aa169d915c871"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/group/GroupIntegrationTest.java",
+      "round": 4,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "0061b1f54403c51cc9e7df4f4af8fb0120bfc1625f91b1b964f13cff57daaf2c"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/health/HealthControllerTest.java",
+      "round": 1,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "c94e9bb983c22f825f0d0481fbfd3a6a794eb49afda8d15fe73b95bac9d812d7"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/health/MetricsAccessIntegrationTest.java",
+      "round": 12,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "8cb8a390469c7cf2c904c63d311857980663a43bd62811be6acd135936bffee7"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/health/OperationsAccessTest.java",
+      "round": 12,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "627ee0178f3ddc50121f4447e01f4e4b806923848f006bae9077dc82d2311cb3"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/outbox/LocalMessageDeliveryTest.java",
+      "round": 9,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "7acee8546972829d295c12d600e2610039498da9c3ced367ec8877aa892fe85b"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/outbox/OutboxDispatchCapacityTest.java",
+      "round": 7,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "adcdef6bf0fd337f4a1f13ac03fbc387bc6846d5e3b23f70ba9ea068a658bae4"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/outbox/OutboxIntegrationTest.java",
+      "round": 7,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "b26e252db405a8ba9b5a98fccd09199f409248d763728ae95ec8be35997d9063"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/routes/ConnectionRegistryFallbackTest.java",
+      "round": 9,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "530dd02d628f09b7a53fc62950f50091bf89aa45402f102e571c1a3d5cb42262"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/routes/CrossGatewayRelayTest.java",
+      "round": 9,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "c2ea68099878a96a2b13d966838f3ec0c26c9f6bc820c48155f56d1cb5024b86"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/routes/RedisRouteStoreTest.java",
+      "round": 9,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "5b3a9528582b50346b45e1745531d35a23a8496e7f7f672459b0e2787f9e9bfd"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/transport/NettyAdmissionTest.java",
+      "round": 11,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "8c24d17eef8f889545df033e20f0d970fd2307b933b02bb7d58e688b4652a0c6"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/transport/NettySlowReaderTest.java",
+      "round": 11,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "ffd31f1dac51f8121f84b14ab5f538d2aee65f612fe2369c5ac756cf3f97103f"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/transport/NettyTransportIntegrationTest.java",
+      "round": 5,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "e1dfbc30f588a1147a4fca8eca1c07b11057f306423444f62e86fff26d9b581f"
+    },
+    {
+      "file": "backend/src/test/java/com/example/chat/transport/NettyTransportLimitsTest.java",
+      "round": 11,
+      "note": "13轮再归类真实依赖、模拟范围、断言和覆盖缺口",
+      "sha256": "a991c0e529856fdfff3afaedfc2c0e3c94ae23d0291667afd2a4031df769dce1"
+    },
+    {
+      "file": "backend/src/test/resources/application.properties",
+      "round": 12,
+      "note": "应用/测试配置；测试数据源在13轮复查",
+      "sha256": "21ea0a9d4e4a6f2274ab941737abb53feba9e275673358185fe80746260cbb49"
+    },
+    {
+      "file": "deploy/cluster-compose.yaml",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "a0cfa30bf332d9625a5fea2c4029f596a4e18503e07b4f87eea4f97071290da4"
+    },
+    {
+      "file": "deploy/cluster/backend-source.Dockerfile",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "f4e8c2f38182caa8977952baeb3fcb12ecd0458d859bc48d29423cd3f5e60961"
+    },
+    {
+      "file": "deploy/cluster/broker.conf",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "a82dc4a088a7e7e323a49b82abddb41904e7ada67eebe0441e4e4a36accc5304"
+    },
+    {
+      "file": "deploy/cluster/frontend-source.Dockerfile",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "620a6240e69280d28ae9e0eb122d2869e6c386405dedf285d1cc2d9c53b4f6c6"
+    },
+    {
+      "file": "deploy/cluster/frontend.Dockerfile",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "8e5e7d9c42a184f7806d6cc5426594e3e33dcdb02d06f3ffd32adee116b7f378"
+    },
+    {
+      "file": "deploy/cluster/nginx.conf",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "e0b3c8cd23e8cd5c7630629e3b9924e579a299260575991d187cb567fc634d02"
+    },
+    {
+      "file": "deploy/compose.yaml",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "01a35e654595152ffd3099d9afa2a917471cf41b6c8051cd6b63f60f524c60af"
+    },
+    {
+      "file": "deploy/init-test-db.sql",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "6a0a26a59e17890a02046ad5eb325f7015bd04c8b761b0195451de77103778b1"
+    },
+    {
+      "file": "deploy/redis-compose.yaml",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "25c0cf743c0c1781684629124bf95a8580de1b0f3e976f2dfa198f4ff8c4aa20"
+    },
+    {
+      "file": "deploy/rocketmq-broker.conf",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "af05661ae6180645b2c6c49594f9ad01eb2123ed6de295756198886ad8ed57ba"
+    },
+    {
+      "file": "deploy/rocketmq-compose.yaml",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "81456689b282f8f109ce9f0d0004f1df13885fbef66bb3cb4797c371ee536575"
+    },
+    {
+      "file": "deploy/source-build.yaml",
+      "round": 12,
+      "note": "当前完整环境：逐项核对Dockerfile、Nginx、Broker和Compose",
+      "sha256": "fad35aec27ed3b06c4768b2dcb3e2126a6281eb0aac3ff893f2eba7cee2ba50e"
+    },
+    {
+      "file": "deploy/stack-benchmark.yaml",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "bc098ef6af3e6dcf6d866a6051f73cd5902e7c0d5012edbfd8217a9fff64aa53"
+    },
+    {
+      "file": "deploy/stack-compose.yaml",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "792047b760035f53432222b3538344026c9f2a834c2ea5adba1e1ae8f79075e8"
+    },
+    {
+      "file": "deploy/stack/backend.Dockerfile",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "2d89a5a20d8e680ecfb68f1c4bdffa7e6a9edc1f61694f543a566702d102fa9f"
+    },
+    {
+      "file": "deploy/stack/broker.conf",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "2fd14f8fa5f526c78de3caf240ee006bbc910486379bdcb2cac68b28c3319b88"
+    },
+    {
+      "file": "deploy/stack/frontend.Dockerfile",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "05c80433ac7d1756d69d3be3ee27912930fd533efc98662c92d249075a2a9a31"
+    },
+    {
+      "file": "deploy/stack/nginx.conf",
+      "round": 12,
+      "note": "开发测试依赖或旧单节点部署：只核对实际入口引用，勿混用端口",
+      "sha256": "bfb73bb55b8300596041510f12813bfde2f220f0d51f4b41f7affd017a1231da"
+    },
+    {
+      "file": "frontend/index.html",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "5fed80ff9469a0858313668a622dd90af1418bd55fb874c2e961d06bc6844020"
+    },
+    {
+      "file": "frontend/package-lock.json",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "aee196a5dee1e811851c3017cb70829211672347a3e0ae3ff18745d02590a46a"
+    },
+    {
+      "file": "frontend/package.json",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "dbb7dfeb4fea62938621a6bc27e3196128a21a76f1cfd8cab9e37ec008f97f89"
+    },
+    {
+      "file": "frontend/src/api/auth.ts",
+      "round": 3,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "8072b4966b16f294f253d33941f9a2439d2c172c7de67b0949dc746afc7bd4ee"
+    },
+    {
+      "file": "frontend/src/api/chat.ts",
+      "round": 5,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "c9cc3744671095865a6c35ecd71a1fa7cddb501dd4d76e38c5005f8dbeb4556a"
+    },
+    {
+      "file": "frontend/src/api/conversationSync.ts",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "0275a2a5123e75083efc4026ae9e0f814f2e0d5d5eb93e5eb4bd27c34924c5ae"
+    },
+    {
+      "file": "frontend/src/api/deviceAck.ts",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "4902e7776cc4ac217d1841db8fd212e0c5ba072f0b0a47371ee68e17063e3143"
+    },
+    {
+      "file": "frontend/src/api/friends.ts",
+      "round": 4,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "35c275d646ddc00df04c21d08ddb358dfc299af9c6d2cf272d94875207109fef"
+    },
+    {
+      "file": "frontend/src/api/groups.ts",
+      "round": 4,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "2ee92111e1ae0c2e95cddb01726757e2371a87209be8f25cf73217cd08e997a8"
+    },
+    {
+      "file": "frontend/src/api/health.ts",
+      "round": 1,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "7812675d9a0adc8089dcacae482741a1a7bd809edc6035eeb7f619069c2ad4d5"
+    },
+    {
+      "file": "frontend/src/api/localCache.ts",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "1aff265309d7ef69f0b3ef1f5a74e96b8b531dc6fbba91f161d6153efbcca0b9"
+    },
+    {
+      "file": "frontend/src/api/sessionScope.ts",
+      "round": 3,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "cc8e9e74261d40c4500f484f353306809280f0391c9923e6e15de8cba51e5a72"
+    },
+    {
+      "file": "frontend/src/App.vue",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "d44cab11edf111e33526e2d84eca66d9fe5e074e47909be5344a020a871ed78c"
+    },
+    {
+      "file": "frontend/src/main.ts",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "0d42fb6bb74a51d647f20a0cd2bcdcc7b89b146f4cdfbf6f1f7b640e7e036119"
+    },
+    {
+      "file": "frontend/src/style.css",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "6411bd078a3cd00bd06ad7cef259c57f94d4c6d1ec6baaf3c0766dbf3f376e56"
+    },
+    {
+      "file": "frontend/src/views/ChatView.vue",
+      "round": 10,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "7881cb6cf85eb5d7dffcb4a706a5ae6a9ac582ad64ff0bb5ed7e39e701d23a7f"
+    },
+    {
+      "file": "frontend/src/views/DevicesPanel.vue",
+      "round": 3,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "72999a8cb73f43af9b592f1ea388dd98c4fe32995dc112f6d8755ea7d4658c3f"
+    },
+    {
+      "file": "frontend/src/views/FriendsPanel.vue",
+      "round": 4,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "25dfb352529738b9bf53eb2e56450c1fdd5ae83e841ac31f49c4b3740573930a"
+    },
+    {
+      "file": "frontend/src/views/GroupsPanel.vue",
+      "round": 4,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "e74a42a45dc64be206a0c27b4ceca6ce0afe9a850ad70da7b3095b48233e0454"
+    },
+    {
+      "file": "frontend/src/views/HealthView.vue",
+      "round": 1,
+      "note": "10轮整合页面生命周期与数据流",
+      "sha256": "a27b0d30186690ef29ae34a97c4f6e85df5fcf6e4753f4cead307958ab47b323"
+    },
+    {
+      "file": "frontend/tests/cache-reset.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "92ef3b9c33b003b4bc6827e1b5b935b01de3a85ccf56adfe66df300825736d56"
+    },
+    {
+      "file": "frontend/tests/cluster-client.mjs",
+      "round": 13,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "d041f4589e4985e53c9a5310a24a119b141e08140e49aa8b1aed60cd07b2d91f"
+    },
+    {
+      "file": "frontend/tests/cluster-faults.mjs",
+      "round": 13,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "7fff8618657eaf6abc3e24d24d09e51a2b876da3272ca59d984ab9fa3b22856e"
+    },
+    {
+      "file": "frontend/tests/cluster-load.mjs",
+      "round": 14,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "ec567bd634e9082376e457fafe04905b8d66022bb40282ab711ba53b042e8b72"
+    },
+    {
+      "file": "frontend/tests/cluster-operations.mjs",
+      "round": 13,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "1d8f1f13fa422e0e0be54d91e8df3ae05214692998d25d710181f2997c56171d"
+    },
+    {
+      "file": "frontend/tests/cluster-ui.mjs",
+      "round": 13,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "6e637f53f6cfff0f44806bf728c2933adb6d9abe008470cd074b05008a564b62"
+    },
+    {
+      "file": "frontend/tests/cluster.mjs",
+      "round": 13,
+      "note": "当前集群测试/公共客户端：确认调用链、真实依赖和报告",
+      "sha256": "dcd39351c2674a98aeddd4528a5e0214ba9b075d70f007748ee9cdc6bd299f34"
+    },
+    {
+      "file": "frontend/tests/load-evidence.mjs",
+      "round": 14,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "3aec425565e466e32cce3b081311ef5f65ae6470446cbf8ca2248a846371468d"
+    },
+    {
+      "file": "frontend/tests/load-evidence.test.mjs",
+      "round": 14,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "76a9ad4dd0dd4fcc5f8ca3c0581e5ed8e89bc65549600f5baa11e2984d4442e5"
+    },
+    {
+      "file": "frontend/tests/round3-delivery.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "c15e93cca3e6fe4bafa01c1bc3bd154cc0c094289ca33ed4de7660951ee55c09"
+    },
+    {
+      "file": "frontend/tests/round5-stack.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "081fb4fb52c6c8f7acf0e1cd4ffb1a9269a76fcc5743a7dc669788dbf5506910"
+    },
+    {
+      "file": "frontend/tests/round6-load.mjs",
+      "round": 14,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "3730dc055ff07113dc79d38824ce59fe0902c7cd3e87e07e0da171e43e0c4cc9"
+    },
+    {
+      "file": "frontend/tests/runtime.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "c07cd9b18d3631728d4d16f8ae86af85fbc426150d6dcd8c18bf714c26ade08c"
+    },
+    {
+      "file": "frontend/tests/stage0.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "0b336bbb53020015dba64f426d7bf4cdb793e946bd6dcdb18791fd1082544684"
+    },
+    {
+      "file": "frontend/tests/stage1.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "77f7e7d6330451b56968c2e4092bb954afe6c386ad98286733f4dc2071317d18"
+    },
+    {
+      "file": "frontend/tests/stage2.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "38e4c5120f486c93672c4bcd64c21ad8615bddfcd1f40d5456e60e209542904a"
+    },
+    {
+      "file": "frontend/tests/stage3.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "08685c7b3779d141897708b25c5c17b418f50495a0222ef60cb45a74bc8fcd56"
+    },
+    {
+      "file": "frontend/tests/stage4a.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "a0bde1789007cb77c2d96b65e5c54fbf48b35c8ebe0a9eb8c13d59b03238bb58"
+    },
+    {
+      "file": "frontend/tests/stage4b.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "012bc802a19d9c2ba0ed0b1cb58c848af9cd4bda72321eff3a74a61213c76bd1"
+    },
+    {
+      "file": "frontend/tests/stage5.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "1982e72608f05ec92b65a485f3d74c0d0f448f975933a52e4a73c1df4026242b"
+    },
+    {
+      "file": "frontend/tests/stage6a-migration.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "c52a29fffd9742c63eda55092668797b37430f0232be2d556bbb78e67ba03139"
+    },
+    {
+      "file": "frontend/tests/stage6a.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "c1f97c3fb3d8c89e91926082f6bcae2546f37d9651d1b370aa83005a443af61d"
+    },
+    {
+      "file": "frontend/tests/stage6b.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "a54f653adea12b9a1e05537b6571e2bdf01ec5ed650ea0d5b8a4997c24ec98b4"
+    },
+    {
+      "file": "frontend/tests/stage6c.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "c67e8892f491d8ba2ce2017b786c5c9114a9d285b0bf4c6aa479a0ac9a7e7cdc"
+    },
+    {
+      "file": "frontend/tests/stage7a.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "107786f316648ab4bf4ba1267c09d7c361ff4caedcdf38d183eefc85e696e097"
+    },
+    {
+      "file": "frontend/tests/stage7b.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "873db3dc128b904b44aaf501a50d1029b276bf59ac226953132f574a81b37339"
+    },
+    {
+      "file": "frontend/tests/stage7c.mjs",
+      "round": 13,
+      "note": "历史阶段或证据辅助：按需阅读，不能当当前双网关完整验收入口",
+      "sha256": "2936a6ecbd53072ca445f11fe038645a55e86b9d844d207db285ade6c2f8c495"
+    },
+    {
+      "file": "frontend/tsconfig.json",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "d95920d7c4541b257245b1c39c67fc1a5130100dc3a680a0d8131edcff926139"
+    },
+    {
+      "file": "frontend/vite.config.ts",
+      "round": 12,
+      "note": "依赖锁定、构建或运行配置",
+      "sha256": "4b26e072ef951b2cd083ceeed23fcad327bf5a929be455285446a047f7306021"
+    },
+    {
+      "file": "loadtest/pom.xml",
+      "round": 14,
+      "note": "历史Gatling场景；当前性能结果优先cluster-load，不混用指标",
+      "sha256": "0c9f959a695c81977cd3ab768d6bae3d90bac3e73c2b71eb190c94b6186098cb"
+    },
+    {
+      "file": "loadtest/src/test/java/com/example/chat/load/ChatDeliverySimulation.java",
+      "round": 14,
+      "note": "历史Gatling场景；当前性能结果优先cluster-load，不混用指标",
+      "sha256": "bafc3ca03fc60068c8b83f447252cd1a67a2a27f8ec52dca09308228562894e9"
+    },
+    {
+      "file": "loadtest/src/test/java/com/example/chat/load/ChatStackSimulation.java",
+      "round": 14,
+      "note": "历史Gatling场景；当前性能结果优先cluster-load，不混用指标",
+      "sha256": "5fd7695362b519a45f1320d8f5e6ff261002f49577bade777499864218db2442"
+    },
+    {
+      "file": "README.md",
+      "round": 0,
+      "note": "当前运行与功能入口",
+      "sha256": "96f00dbc0d03d6b66e55c49f7f04f803b81b390daa8611fb3d5dc88662b5cda5"
+    },
+    {
+      "file": "scripts/analyze-load-stages.mjs",
+      "round": 14,
+      "note": "负载、采样与阶段证据分析；运行强度见教程",
+      "sha256": "a6a03ab464a26c232c1da4523c8125d04151539dd8ed02364bee48bb0d560ad5"
+    },
+    {
+      "file": "scripts/capture-load-progress.mjs",
+      "round": 14,
+      "note": "负载、采样与阶段证据分析；运行强度见教程",
+      "sha256": "3f8261c153db27632468b7b21c2cdb7d7fee9d9fe859e48bf8a08f3dc7c7b644"
+    },
+    {
+      "file": "scripts/check.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "ab106a7f569d3f26ea07fe5cae62c77839895e19ef771e1adab8218f227070a1"
+    },
+    {
+      "file": "scripts/cluster-env.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "af02e7ac130789ef4795390ec3ed8241e23515f3353e1d7ce21c9e32f21e5341"
+    },
+    {
+      "file": "scripts/cluster-outbox.mjs",
+      "round": 7,
+      "note": "当前FAILED重放入口；真实操作留13轮",
+      "sha256": "8893fae46d8f22e916d4963c3df73221369169a3e5ce15342506225b70617ef6"
+    },
+    {
+      "file": "scripts/database-env.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "ef8d9363b0b78238af228391a04892a34f2b63191b77f8839c534e9561d24de1"
+    },
+    {
+      "file": "scripts/diagnose.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "176ed6555ade762fbdd0168a4333984814d433d7f88ed6046cc7c8e9da935108"
+    },
+    {
+      "file": "scripts/init-local.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "ad614adb22b3d0cb78e1cf2561df52090ef35afb11d8a3a9fd2e6771b684c30c"
+    },
+    {
+      "file": "scripts/inspect-database.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "93ba0b8b797717aa13c91ec94b527ad97bf6c4ad87c5158c77f5b2d5f19667e6"
+    },
+    {
+      "file": "scripts/inspect-database.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "e9673788b540ff6824739008ddd03834cd2ecb416c8383ebc5cf983676eab823"
+    },
+    {
+      "file": "scripts/inspect-routes.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "ec3eb3be5c55f946981b1376f55b344dd2845b407d0fcebb192a6e0eab5d7a71"
+    },
+    {
+      "file": "scripts/inspect-stack.ps1",
+      "round": 12,
+      "note": "历史环境工具，按实际入口关系辨识，不照旧启动",
+      "sha256": "4522dc7958542af8da70b6bd73d1818b7357c6d7017258b65326bf9e9f281818"
+    },
+    {
+      "file": "scripts/java-env.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "2e9002e05570f36622ad79135b750a86ad7ed9d63ff57dabc47df562b526db23"
+    },
+    {
+      "file": "scripts/lib/local-config.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "3932c50e756b1052c2992f5ca04b6a6bcd25bfaa6ff7fe3ae8959c7a88302059"
+    },
+    {
+      "file": "scripts/mq.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "bc7c5afc2193ba9c4e54d6c1b55745bb618f8576b03d13ab27d4bc205e02771a"
+    },
+    {
+      "file": "scripts/outbox.mjs",
+      "round": 7,
+      "note": "旧环境Outbox工具，当前优先cluster版本",
+      "sha256": "ebbebcfa3e68b09e46b853d0b2765a2d6e98b119049476d81d5e9d82fdf4c30e"
+    },
+    {
+      "file": "scripts/package-source.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "726acabba95959380e06b937b4dd15399e295e39e31769b7ddcb16bab922d888"
+    },
+    {
+      "file": "scripts/profile-load.mjs",
+      "round": 14,
+      "note": "负载、采样与阶段证据分析；运行强度见教程",
+      "sha256": "f889b8681deed7f1bb66721aa77d29ba5f4b4a52d5e83343ffa264494da86494"
+    },
+    {
+      "file": "scripts/record-local-verification.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "1bb47e3ff2f6db14625c3e6a9b2d2b3c0d351d4712dd4dea5179000540dbb7c5"
+    },
+    {
+      "file": "scripts/run-load-matrix.ps1",
+      "round": 14,
+      "note": "负载、采样与阶段证据分析；运行强度见教程",
+      "sha256": "61612f6e1920cb1b9b73ff383797a154bc2c6777a2d31b5b50258ff07a18f094"
+    },
+    {
+      "file": "scripts/run-round3-load.ps1",
+      "round": 14,
+      "note": "历史负载辅助；当前优先cluster-load与run-load-matrix",
+      "sha256": "c151b794b4a2dd12bc2252c0db713377d6c3f13c89a0024b7ed1f57be2b65106"
+    },
+    {
+      "file": "scripts/run-stack-load.ps1",
+      "round": 14,
+      "note": "历史负载辅助；当前优先cluster-load与run-load-matrix",
+      "sha256": "74494dbd051ba27e2a62c6cf00914c55a35aec23fa0fcf2ff9635dcec270c1b8"
+    },
+    {
+      "file": "scripts/send-demo-messages.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "6b2367b43b550d08cbbaf9d0074c1e57fbf09b61def9648b2bf9e5950798ea71"
+    },
+    {
+      "file": "scripts/setup-tools.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "185ddaff8807ffeac2ea5222f30eda4ea87d336d3609328f4114668f35fd0856"
+    },
+    {
+      "file": "scripts/stack-env.ps1",
+      "round": 12,
+      "note": "历史环境工具，按实际入口关系辨识，不照旧启动",
+      "sha256": "a7b9f89445771a2ed5ae2842054d8dc5c7faa20464e8d16959475310d367e88f"
+    },
+    {
+      "file": "scripts/start-backend.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "f3ff2e2903526f91d7f0f9ab277f4dc4f3f71d45e466e603fb43ef47b392d7a2"
+    },
+    {
+      "file": "scripts/start-cluster.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "abbf6dcf75af0c943ed77bc1b6aef550c12ecb71b2ba4f1ee6c973daf89580e4"
+    },
+    {
+      "file": "scripts/start-database.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "96080e9c2d5bbb6c04f09c2fae166d72700e5aa84639dc9fd71a76a39895bee8"
+    },
+    {
+      "file": "scripts/start-frontend.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "6b2a8f9a5dc90a1ea730c377c2dcbd3d559e21c63298b17cb0c2ea32fc624ebe"
+    },
+    {
+      "file": "scripts/start-local.mjs",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "23970c160788e3a1150c70cbb5c41904e3ce0d461498aa1b08b58dee21a33a1b"
+    },
+    {
+      "file": "scripts/start-redis.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "363e50988d73bd2cd5cd700a502bd3cf17f2773a480897b76cdbb23113f28622"
+    },
+    {
+      "file": "scripts/start-rocketmq.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "10f9358fe281df3cc31ac4c53a86014e54361a746731007753634d39f1b09702"
+    },
+    {
+      "file": "scripts/start-stack.ps1",
+      "round": 12,
+      "note": "历史环境工具，按实际入口关系辨识，不照旧启动",
+      "sha256": "765abb5e7ca2d024e9e5051651ca907e3450bc01efff688d02c9c09c06eb84ba"
+    },
+    {
+      "file": "scripts/start.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "4b6e1d654210e6c0e4e93824f6b9b926682a76e7559f79926b154f40631f0f43"
+    },
+    {
+      "file": "scripts/stop-cluster.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "e92ca56b88954d7e219e9910326c3650cb3389fcea9df4f1c0019eaa3de6d8ec"
+    },
+    {
+      "file": "scripts/stop-database.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "f82a26e063d9413d3eb0e998ea2d2bb1338316de7a7cb134e4132deb48510fbe"
+    },
+    {
+      "file": "scripts/stop-redis.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "2896e843de46de82399b8a36e3c8b1a3886a2f9a5f10892aa18c279ec1f8f848"
+    },
+    {
+      "file": "scripts/stop-rocketmq.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "0136b8c5f5be310b0fc298b414d2b6b95b0ce4e78724adaf773fd0f16e79bb11"
+    },
+    {
+      "file": "scripts/stop-stack.ps1",
+      "round": 12,
+      "note": "历史环境工具，按实际入口关系辨识，不照旧启动",
+      "sha256": "03dc7163d7da2c002e291ada385b795585698eaac6949fe854024d897b81ee07"
+    },
+    {
+      "file": "scripts/stop.ps1",
+      "round": 12,
+      "note": "环境、启动、查询与诊断；不要求逐行背诵",
+      "sha256": "04c4c7f930f2105bf829de218492efcefbd9a144731139cdf73b4440d6b2b76d"
+    },
+    {
+      "file": "scripts/summarize-interview.mjs",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "7528993e22b839858501370e91dc29ab7300a76e77fda309784779cb64b57a2e"
+    },
+    {
+      "file": "scripts/summarize-round7.mjs",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "35d7ef26f325b9507139c47edfe9c9ed69961e637541e629b4aeb61eda9852ab"
+    },
+    {
+      "file": "scripts/verify-clean-local.mjs",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "5bf178414e84f6fe3d5012bfc03c7fb654bdf0ea8d2e38ff79d59082de363517"
+    },
+    {
+      "file": "scripts/verify-complete.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "1cf64b272e83ec0fa252cc2abab8e810732577b3000db87a7d4cc32838bd031e"
+    },
+    {
+      "file": "scripts/verify-diagnostics.mjs",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "3cca1d8651da73e669210541a18e12630b81d3b0b00ce5f12a913129bf0e80b3"
+    },
+    {
+      "file": "scripts/verify-lifecycle.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "ecdfc3b88ff031610e20925f42a548907470764469c6c389f387fef3fad48b17"
+    },
+    {
+      "file": "scripts/verify-restoration.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "e21b873c66ff925db8bbe374046c2ebdd99d9a7c8bdb0561d11363077a3fd483"
+    },
+    {
+      "file": "scripts/verify-round2-data.mjs",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "09b457ae0352d2822c8d4eab1e70dfa46c8deed25729a727d9073d3a86d87814"
+    },
+    {
+      "file": "scripts/verify-round3-delivery.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "9081412823a0ce3dbc2751335f1f7f5dbf8a898ef5f36436c25fa861d9215ed3"
+    },
+    {
+      "file": "scripts/verify-round4-delivery.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "d5070dc5cd2d515aa56c4cbdc7d411d0c609544bf7e4c723eb5ecf582738d55a"
+    },
+    {
+      "file": "scripts/verify-round6.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "c9608783f065fdb531f6627ea1f3e227fdfb9f5a5e1c8115a049b66b0289f4e1"
+    },
+    {
+      "file": "scripts/verify-round7.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "0ff12b6134b7af11d6908b903a5a1889f5c155fde6a233ef56f8e92d4c768302"
+    },
+    {
+      "file": "scripts/verify-source-archive.ps1",
+      "round": 13,
+      "note": "回归、诊断验证或交付；先读副作用再选择执行",
+      "sha256": "5e1e8a79213d5d866a26dc88eb3a006ceb08eadd8d717aa5ac9c6a5185b15c41"
+    },
+    {
+      "file": "scripts/verify-stack.ps1",
+      "round": 13,
+      "note": "阶段/交付辅助；不代替当前完整回归",
+      "sha256": "5e3fc958f3f78b7f393830e1072fe9c9c49a72629db21593fb85db1f4b76374c"
+    }
+  ]
+}

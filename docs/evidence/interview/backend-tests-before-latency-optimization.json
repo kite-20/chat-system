@@ -1,0 +1,217 @@
+{
+  "command": "scripts/check.ps1 (Maven verify and frontend production build)",
+  "tests": 124.0,
+  "failures": 0.0,
+  "errors": 0.0,
+  "skipped": 0.0,
+  "suites": [
+    {
+      "name": "com.example.chat.auth.AuthIntegrationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 26.166
+    },
+    {
+      "name": "com.example.chat.auth.DeviceIntegrationTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 16.172
+    },
+    {
+      "name": "com.example.chat.auth.HttpOriginTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.389
+    },
+    {
+      "name": "com.example.chat.chat.ChatIntegrationTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 19.654
+    },
+    {
+      "name": "com.example.chat.chat.ChatReplyRoutingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.863
+    },
+    {
+      "name": "com.example.chat.chat.ChatSocketRecipientTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.499
+    },
+    {
+      "name": "com.example.chat.chat.DeliveryLatencyRecorderTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.42
+    },
+    {
+      "name": "com.example.chat.chat.DemoConversationInitializerTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 10.765
+    },
+    {
+      "name": "com.example.chat.chat.DeviceAckIntegrationTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 48.664
+    },
+    {
+      "name": "com.example.chat.chat.MessageCapacityTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.012
+    },
+    {
+      "name": "com.example.chat.chat.SyncIntegrationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 15.682
+    },
+    {
+      "name": "com.example.chat.chat.UserSendLimiterTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.395
+    },
+    {
+      "name": "com.example.chat.friend.FriendIntegrationTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 9.097
+    },
+    {
+      "name": "com.example.chat.group.GroupIntegrationTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 22.9
+    },
+    {
+      "name": "com.example.chat.health.HealthControllerTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.356
+    },
+    {
+      "name": "com.example.chat.health.MetricsAccessIntegrationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 4.476
+    },
+    {
+      "name": "com.example.chat.health.OperationsAccessTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.008
+    },
+    {
+      "name": "com.example.chat.outbox.OutboxDispatchCapacityTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.153
+    },
+    {
+      "name": "com.example.chat.outbox.OutboxIntegrationTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 23.464
+    },
+    {
+      "name": "com.example.chat.routes.ConnectionRegistryFallbackTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.149
+    },
+    {
+      "name": "com.example.chat.routes.CrossGatewayRelayTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.053
+    },
+    {
+      "name": "com.example.chat.routes.RedisRouteStoreTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.603
+    },
+    {
+      "name": "com.example.chat.transport.NettyAdmissionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.55
+    },
+    {
+      "name": "com.example.chat.transport.NettySlowReaderTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.158
+    },
+    {
+      "name": "com.example.chat.transport.NettyTransportIntegrationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 14.77
+    },
+    {
+      "name": "com.example.chat.transport.NettyTransportLimitsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.024
+    }
+  ]
+}

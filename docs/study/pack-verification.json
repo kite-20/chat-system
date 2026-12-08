@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-08T01:19:27.541Z",
+  "status": "PASS",
+  "roundCount": 16,
+  "questionCount": 80,
+  "answerCount": 80,
+  "localLinksChecked": 704,
+  "sourceAnchorsChecked": 21,
+  "sourceFilesAssigned": 238,
+  "backendMainJava": 68,
+  "backendTestJava": 27,
+  "frontendSource": 17,
+  "selectedTestPreviews": {
+    "parser": "PASS",
+    "servicesStarted": false,
+    "invalidSelectorsRejected": 3,
+    "previews": [
+      "AuthIntegrationTest,DeviceIntegrationTest",
+      "AuthIntegrationTest,DeviceIntegrationTest,HttpOriginTest",
+      "ChatIntegrationTest,ChatReplyRoutingTest",
+      "CrossGatewayRelayTest,RedisRouteStoreTest,LocalMessageDeliveryTest,ChatSocketRecipientTest,ConnectionRegistryFallbackTest",
+      "FriendIntegrationTest,GroupIntegrationTest",
+      "HealthControllerTest",
+      "MetricsAccessIntegrationTest,OperationsAccessTest",
+      "NettyAdmissionTest,NettyTransportLimitsTest,NettySlowReaderTest",
+      "NettyTransportIntegrationTest",
+      "OutboxIntegrationTest#confirmedPublicationDoesNotPretendConsumptionOrDeviceAck",
+      "OutboxIntegrationTest#eventInsertFailureRollsBackAlreadyInsertedMessageAndSequence",
+      "OutboxIntegrationTest,OutboxDispatchCapacityTest",
+      "SyncIntegrationTest,DeviceAckIntegrationTest",
+      "UserSendLimiterTest,MessageCapacityTest,OutboxDispatchCapacityTest"
+    ],
+    "previewCount": 14,
+    "testsExecuted": false
+  },
+  "sourceChanged": [],
+  "sourceRemoved": [],
+  "scope": "Static document, source and PowerShell preview validation only",
+  "dockerStarted": false,
+  "businessTestsExecuted": false,
+  "loadTestsExecuted": false,
+  "issues": []
+}

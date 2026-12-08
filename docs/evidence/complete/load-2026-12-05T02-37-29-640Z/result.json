@@ -1,0 +1,864 @@
+{
+  "status": "PASS",
+  "startedWith": 20,
+  "activeConnectionsAtEnd": 20,
+  "connectionsByGateway": [
+    9,
+    11
+  ],
+  "senderCount": 10,
+  "conversationCount": 10,
+  "configuredRate": 100,
+  "configuredSeconds": 30,
+  "logicalMessages": 3000,
+  "generated": 3000,
+  "sendDurationSeconds": 30.0321761,
+  "actualSendRate": 99.89286124357801,
+  "receiptCount": 3000,
+  "errors": [],
+  "realtimeBeforeSync": 2930,
+  "syncSavedCount": 3000,
+  "missingAfterSync": 0,
+  "syncPages": 60,
+  "failureRate": 0,
+  "receiptP99Ms": 306.8256000000001,
+  "realtimeP50Ms": 3161.364300000001,
+  "realtimeP95Ms": 4123.175000000003,
+  "realtimeP99Ms": 4256.183400000002,
+  "realtimeSampleCount": 3000,
+  "peakPending": 33,
+  "final": [
+    {
+      "checkedAt": "2026-12-05T02:38:08.905131831Z",
+      "gateway": {
+        "received": 1568,
+        "queueCapacity": 512,
+        "noSubscriber": 1,
+        "queueDepth": 0,
+        "sent": 1565,
+        "enabled": true,
+        "failures": 3,
+        "subscribed": true,
+        "dropped": 0,
+        "directoryFresh": true,
+        "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+        "invalid": 0,
+        "nodeId": "gateway-a"
+      },
+      "rateLimit": {
+        "unavailable": 1,
+        "enabled": true,
+        "limited": 0,
+        "refillPerSecond": 120,
+        "allowed": 1631,
+        "capacity": 200
+      },
+      "authenticatedConnections": 9,
+      "transportConnections": 9,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "outbound": {
+        "queued": 0,
+        "completed": 7944,
+        "callerRuns": 0,
+        "active": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 12269
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 1631,
+        "sampled": 0,
+        "expired": 131,
+        "evicted": 0,
+        "pending": 1500
+      }
+    },
+    {
+      "checkedAt": "2026-12-05T02:38:08.906832766Z",
+      "gateway": {
+        "failures": 4,
+        "subscribed": true,
+        "dropped": 0,
+        "directoryFresh": true,
+        "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+        "invalid": 1,
+        "nodeId": "gateway-b",
+        "received": 1564,
+        "queueCapacity": 512,
+        "noSubscriber": 0,
+        "queueDepth": 0,
+        "sent": 1568,
+        "enabled": true
+      },
+      "rateLimit": {
+        "enabled": true,
+        "limited": 0,
+        "refillPerSecond": 120,
+        "allowed": 1502,
+        "capacity": 200,
+        "unavailable": 0
+      },
+      "authenticatedConnections": 11,
+      "transportConnections": 11,
+      "admissionRejected": 0,
+      "mqReady": true,
+      "outbound": {
+        "active": 0,
+        "queued": 0,
+        "completed": 10748,
+        "callerRuns": 0
+      },
+      "outbox": [
+        {
+          "status": "PUBLISHED",
+          "total": 12269
+        }
+      ],
+      "oldestPendingSeconds": 0,
+      "localProcessAckSamples": {
+        "received": 1503,
+        "sampled": 0,
+        "expired": 3,
+        "evicted": 0,
+        "pending": 1500
+      }
+    }
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 0.01569830000000002,
+      "generated": 1,
+      "receipts": 0,
+      "realTimeUnique": 0,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:37:34.875743030Z",
+          "gateway": {
+            "received": 67,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 0,
+            "sent": 66,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 131,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 432,
+            "callerRuns": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 9269
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 132,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 1
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:37:34.875879445Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 65,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 0,
+            "sent": 67,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 2,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "queued": 0,
+            "completed": 238,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PUBLISHED",
+              "total": 9269
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 3,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 0
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 6.0156799,
+      "generated": 601,
+      "receipts": 597,
+      "realTimeUnique": 463,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:37:40.872602837Z",
+          "gateway": {
+            "received": 297,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 0,
+            "sent": 300,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 431,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 1924,
+            "callerRuns": 0,
+            "active": 1
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 113
+            },
+            {
+              "status": "PROCESSING",
+              "total": 4
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 9749
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 432,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 301
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:37:40.873035821Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 298,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 0,
+            "sent": 297,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 302,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 1,
+            "queued": 0,
+            "completed": 2190,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 113
+            },
+            {
+              "status": "PROCESSING",
+              "total": 4
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 9749
+            }
+          ],
+          "oldestPendingSeconds": 0,
+          "localProcessAckSamples": {
+            "received": 303,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 300
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 12.024638300000003,
+      "generated": 1201,
+      "receipts": 1196,
+      "realTimeUnique": 946,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:37:46.876600828Z",
+          "gateway": {
+            "received": 536,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 0,
+            "sent": 544,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 731,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 3417,
+            "callerRuns": 0,
+            "active": 1
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 222
+            },
+            {
+              "status": "PROCESSING",
+              "total": 12
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 10231
+            }
+          ],
+          "oldestPendingSeconds": 1,
+          "localProcessAckSamples": {
+            "received": 732,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 601
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:37:46.876934296Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 541,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 1,
+            "sent": 536,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 601,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "queued": 0,
+            "completed": 4168,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 222
+            },
+            {
+              "status": "PROCESSING",
+              "total": 12
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 10231
+            }
+          ],
+          "oldestPendingSeconds": 1,
+          "localProcessAckSamples": {
+            "received": 603,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 600
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 18.0419759,
+      "generated": 1801,
+      "receipts": 1798,
+      "realTimeUnique": 1490,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:37:52.895130122Z",
+          "gateway": {
+            "received": 805,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 0,
+            "sent": 817,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 1032,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 4930,
+            "callerRuns": 0,
+            "active": 1
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 280
+            },
+            {
+              "status": "PROCESSING",
+              "total": 9
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 10777
+            }
+          ],
+          "oldestPendingSeconds": 2,
+          "localProcessAckSamples": {
+            "received": 1032,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 901
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:37:52.898409902Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 812,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 3,
+            "sent": 809,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 902,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "queued": 0,
+            "completed": 6217,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 281
+            },
+            {
+              "status": "PROCESSING",
+              "total": 9
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 10777
+            }
+          ],
+          "oldestPendingSeconds": 2,
+          "localProcessAckSamples": {
+            "received": 903,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 900
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 24.019350700000004,
+      "generated": 2401,
+      "receipts": 2396,
+      "realTimeUnique": 2007,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:37:58.876312103Z",
+          "gateway": {
+            "received": 1064,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 0,
+            "sent": 1078,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 1331,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 6430,
+            "callerRuns": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 354
+            },
+            {
+              "status": "PROCESSING",
+              "total": 11
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 11300
+            }
+          ],
+          "oldestPendingSeconds": 2,
+          "localProcessAckSamples": {
+            "received": 1332,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 1201
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:37:58.876438536Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 1074,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 2,
+            "sent": 1064,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 1202,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 2,
+            "queued": 0,
+            "completed": 8234,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 354
+            },
+            {
+              "status": "PROCESSING",
+              "total": 11
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 11300
+            }
+          ],
+          "oldestPendingSeconds": 2,
+          "localProcessAckSamples": {
+            "received": 1203,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 1200
+          }
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 30.031603500000003,
+      "generated": 3000,
+      "receipts": 2991,
+      "realTimeUnique": 2587,
+      "metrics": [
+        {
+          "checkedAt": "2026-12-05T02:38:04.880094177Z",
+          "gateway": {
+            "received": 1353,
+            "queueCapacity": 512,
+            "noSubscriber": 1,
+            "queueDepth": 2,
+            "sent": 1365,
+            "enabled": true,
+            "failures": 3,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "403471cc-e83f-4370-b0a3-c56e4cb185d2",
+            "invalid": 0,
+            "nodeId": "gateway-a"
+          },
+          "rateLimit": {
+            "unavailable": 1,
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 1631,
+            "capacity": 200
+          },
+          "authenticatedConnections": 9,
+          "transportConnections": 9,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "queued": 0,
+            "completed": 7920,
+            "callerRuns": 0,
+            "active": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 387
+            },
+            {
+              "status": "PROCESSING",
+              "total": 5
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 11868
+            }
+          ],
+          "oldestPendingSeconds": 3,
+          "localProcessAckSamples": {
+            "received": 1631,
+            "sampled": 0,
+            "expired": 131,
+            "evicted": 0,
+            "pending": 1500
+          }
+        },
+        {
+          "checkedAt": "2026-12-05T02:38:04.878558376Z",
+          "gateway": {
+            "failures": 4,
+            "subscribed": true,
+            "dropped": 0,
+            "directoryFresh": true,
+            "processInstance": "f87f683c-d187-4059-b97d-8b20527c346f",
+            "invalid": 1,
+            "nodeId": "gateway-b",
+            "received": 1362,
+            "queueCapacity": 512,
+            "noSubscriber": 0,
+            "queueDepth": 1,
+            "sent": 1356,
+            "enabled": true
+          },
+          "rateLimit": {
+            "enabled": true,
+            "limited": 0,
+            "refillPerSecond": 120,
+            "allowed": 1501,
+            "capacity": 200,
+            "unavailable": 0
+          },
+          "authenticatedConnections": 11,
+          "transportConnections": 11,
+          "admissionRejected": 0,
+          "mqReady": true,
+          "outbound": {
+            "active": 0,
+            "queued": 0,
+            "completed": 10309,
+            "callerRuns": 0
+          },
+          "outbox": [
+            {
+              "status": "PENDING",
+              "total": 387
+            },
+            {
+              "status": "PROCESSING",
+              "total": 5
+            },
+            {
+              "status": "PUBLISHED",
+              "total": 11868
+            }
+          ],
+          "oldestPendingSeconds": 3,
+          "localProcessAckSamples": {
+            "received": 1503,
+            "sampled": 0,
+            "expired": 3,
+            "evicted": 0,
+            "pending": 1500
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Two gateways on this shared Docker Desktop host; aggregate rate across independent sender connections and group conversations; node-client SEND to receiver frame, no browser rendering or durable ACK included.",
+  "finishedAt": "2026-12-05T02:38:08.915Z"
+}

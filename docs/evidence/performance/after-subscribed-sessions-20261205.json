@@ -1,0 +1,1735 @@
+{
+  "label": "after-subscribed-sessions-20261205",
+  "recordedAt": "2026-12-05T15:17:50.193Z",
+  "status": "FAIL",
+  "loadResult": "docs/evidence/complete/load-2026-12-05T15-15-57-596Z/result.json",
+  "realtime": {
+    "p50": 239.68680000000313,
+    "p95": 436.26519999999437,
+    "p99": 613.1043999999965
+  },
+  "stageSummary": {
+    "saveToPublishAttemptMs": {
+      "samples": 6000,
+      "p50": 91.189,
+      "p95": 155.614,
+      "p99": 198.129
+    },
+    "publicationAttemptMs": {
+      "samples": 6000,
+      "p50": 53.768,
+      "p95": 87.693,
+      "p99": 117.08
+    },
+    "saveToConsumeMs": {
+      "samples": 6000,
+      "p50": 149.399,
+      "p95": 271.648,
+      "p99": 355.852
+    },
+    "consumeHandlingMs": {
+      "samples": 6000,
+      "p50": 62.905,
+      "p95": 105.293,
+      "p99": 138.518
+    }
+  },
+  "idleFiveSecondSql": [
+    {
+      "statement": "SELECT `JSON_OBJECT` ( ? , `DIGEST` , ? , `DIGEST_TEXT` , ? , `COUNT_STAR` , ? , `SUM_TIMER_WAIT` , ? , `SUM_ROWS_EXAMINED` , ? , `SUM_ROWS_AFFECTED` ) FROM `performance_schema` . `events_statements_summary_by_digest` WHERE SCHEMA_NAME = ? AND `DIGEST` IS NOT NULL",
+      "calls": 1,
+      "totalMs": 111.514485,
+      "averageMs": 111.514485,
+      "rowsExamined": 117
+    },
+    {
+      "statement": "SELECT * FROM `outbox_events` FORCE INDEX ( `idx_outbox_lease` ) WHERE STATUS = ? AND `lease_until` <= NOW (?) AND `delivery_mode` = ? ORDER BY `lease_until` , `id` LIMIT ? FOR UPDATE SKIP LOCKED",
+      "calls": 428,
+      "totalMs": 97.579357,
+      "averageMs": 0.22798915186915888,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT * FROM `outbox_events` FORCE INDEX ( `idx_outbox_available` ) WHERE STATUS = ? AND `available_at` <= NOW (?) AND `delivery_mode` = ? ORDER BY `available_at` , `id` LIMIT ? FOR UPDATE SKIP LOCKED",
+      "calls": 428,
+      "totalMs": 71.38788,
+      "averageMs": 0.1667941121495327,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SET `autocommit` = ?",
+      "calls": 856,
+      "totalMs": 53.637438,
+      "averageMs": 0.06266055841121496,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT @@SESSION . `transaction_isolation`",
+      "calls": 426,
+      "totalMs": 52.699603,
+      "averageMs": 0.12370798826291081,
+      "rowsExamined": 428
+    },
+    {
+      "statement": "SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED",
+      "calls": 428,
+      "totalMs": 29.850775,
+      "averageMs": 0.06974480140186916,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "COMMIT",
+      "calls": 428,
+      "totalMs": 28.339832,
+      "averageMs": 0.06621456074766355,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SET SESSION TRANSACTION ISOLATION LEVEL REPEATABLE READ",
+      "calls": 428,
+      "totalMs": 24.816861,
+      "averageMs": 0.05798332009345794,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT @@`version_comment` LIMIT ?",
+      "calls": 3,
+      "totalMs": 0.362011,
+      "averageMs": 0.12067033333333334,
+      "rowsExamined": 3
+    },
+    {
+      "statement": "SELECT ?",
+      "calls": 2,
+      "totalMs": 0.161874,
+      "averageMs": 0.080937,
+      "rowsExamined": 2
+    }
+  ],
+  "loadAndSetupSql": [
+    {
+      "statement": "COMMIT",
+      "calls": 32004,
+      "totalMs": 702901.669465,
+      "averageMs": 21.962931804305715,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "INSERT INTO `mq_consumption_attempts` ( `event_id` , `mq_message_id` , `consumer_group` , `reconsume_times` ) VALUES (...)",
+      "calls": 5999,
+      "totalMs": 318345.279642,
+      "averageMs": 53.06639100550091,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "INSERT INTO `mq_publication_attempts` ( `event_id` , `lease_token` ) VALUES (...)",
+      "calls": 6000,
+      "totalMs": 224924.66163,
+      "averageMs": 37.487443604999996,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "UPDATE `mq_consumption_attempts` SET STATUS = ? , `dispatched_users` = ? , `error_code` = ? , `finished_at` = NOW (?) WHERE `id` = ?",
+      "calls": 5998,
+      "totalMs": 224788.939288,
+      "averageMs": 37.47731565321774,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "UPDATE `outbox_events` SET STATUS = ? , `published_at` = NOW (?) , `last_mq_message_id` = ? , `lease_until` = ? , `lease_token` = ? WHERE `id` = ? AND STATUS = ? AND `lease_token` = ? AND `lease_until` > NOW (?)",
+      "calls": 5996,
+      "totalMs": 85756.100151,
+      "averageMs": 14.302218170613743,
+      "rowsExamined": 5997
+    },
+    {
+      "statement": "SELECT COUNT ( * ) > ? FROM `login_sessions` `s` JOIN `devices` `d` ON `d` . `id` = `s` . `device_id` AND `d` . `user_id` = `s` . `user_id` JOIN `conversation_members` `m` ON `m` . `user_id` = `s` . `user_id` AND `m` . `conversation_id` = ? JOIN `conversations` `c` ON `c` . `id` = `m` . `conversation_id` WHERE `s` . `token_hash` = ? AND `s` . `user_id` = ? AND `s` . `revoked_at` IS NULL AND `s` . `expires_at` > NOW (?) AND `d` . `revoked_at` IS NULL AND `c` . `status` = ? AND `m` . `status` = ? AND ? >= `m` . `joined_seq`",
+      "calls": 101972,
+      "totalMs": 48332.706853,
+      "averageMs": 0.47398017939238224,
+      "rowsExamined": 101984
+    },
+    {
+      "statement": "SELECT `u` . `id` , `u` . `username` , `u` . `password_hash` , `u` . `nickname` FROM `users` `u` JOIN `login_sessions` `s` ON `s` . `user_id` = `u` . `id` JOIN `devices` `d` ON `d` . `id` = `s` . `device_id` AND `d` . `user_id` = `s` . `user_id` WHERE `s` . `token_hash` = ? AND `s` . `expires_at` > NOW (?) AND `s` . `revoked_at` IS NULL AND `d` . `revoked_at` IS NULL",
+      "calls": 58397,
+      "totalMs": 18666.338136,
+      "averageMs": 0.3196454978166686,
+      "rowsExamined": 58393
+    },
+    {
+      "statement": "SELECT * FROM `outbox_events` FORCE INDEX ( `idx_outbox_lease` ) WHERE STATUS = ? AND `lease_until` <= NOW (?) AND `delivery_mode` = ? ORDER BY `lease_until` , `id` LIMIT ? FOR UPDATE SKIP LOCKED",
+      "calls": 18264,
+      "totalMs": 9995.010597,
+      "averageMs": 0.5472520037779238,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT * FROM `outbox_events` FORCE INDEX ( `idx_outbox_available` ) WHERE STATUS = ? AND `available_at` <= NOW (?) AND `delivery_mode` = ? ORDER BY `available_at` , `id` LIMIT ? FOR UPDATE SKIP LOCKED",
+      "calls": 18261,
+      "totalMs": 9091.510425,
+      "averageMs": 0.49786487185805817,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "SET `autocommit` = ?",
+      "calls": 64013,
+      "totalMs": 8509.389091,
+      "averageMs": 0.13293220269320294,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `m` . `id` , `m` . `conversation_id` , `m` . `seq` , `m` . `sender_id` , `u` . `username` AS `sender_username` , `u` . `nickname` AS `sender_nickname` , `m` . `client_message_id` , `m` . `payload_hash` , `m` . `content` , `m` . `created_at` FROM `messages` `m` JOIN `users` `u` ON `u` . `id` = `m` . `sender_id` WHERE `m` . `id` = ?",
+      "calls": 23997,
+      "totalMs": 8013.466006,
+      "averageMs": 0.3339361589365337,
+      "rowsExamined": 23996
+    },
+    {
+      "statement": "SELECT COUNT ( * ) > ? FROM `login_sessions` `s` JOIN `devices` `d` ON `d` . `id` = `s` . `device_id` AND `d` . `user_id` = `s` . `user_id` JOIN `messages` `msg` ON `msg` . `id` = ? JOIN `conversations` `c` ON `c` . `id` = `msg` . `conversation_id` JOIN `conversation_members` `m` ON `m` . `user_id` = `s` . `user_id` AND `m` . `conversation_id` = `c` . `id` WHERE `s` . `token_hash` = ? AND `s` . `user_id` = ? AND `s` . `revoked_at` IS NULL AND `s` . `expires_at` > NOW (?) AND `d` . `revoked_at` IS NULL AND `c` . `status` = ? AND `m` . `status` = ? AND `msg` . `seq` >= `m` . `joined_seq`",
+      "calls": 12000,
+      "totalMs": 6605.280204,
+      "averageMs": 0.550440017,
+      "rowsExamined": 12000
+    },
+    {
+      "statement": "SELECT `user_id` FROM `conversation_members` WHERE `conversation_id` = ? AND STATUS = ? ORDER BY `user_id`",
+      "calls": 17994,
+      "totalMs": 5937.896894,
+      "averageMs": 0.3299931584972769,
+      "rowsExamined": 71988
+    },
+    {
+      "statement": "SELECT @@SESSION . `transaction_isolation`",
+      "calls": 30758,
+      "totalMs": 5511.865238,
+      "averageMs": 0.17920102861044282,
+      "rowsExamined": 30759
+    },
+    {
+      "statement": "SELECT * FROM `outbox_events` WHERE `id` = ?",
+      "calls": 12000,
+      "totalMs": 4863.572642,
+      "averageMs": 0.40529772016666665,
+      "rowsExamined": 12000
+    },
+    {
+      "statement": "SELECT @@SESSION . `transaction_read_only`",
+      "calls": 33355,
+      "totalMs": 4583.273836,
+      "averageMs": 0.13740889929545796,
+      "rowsExamined": 33359
+    },
+    {
+      "statement": "UPDATE `outbox_events` SET STATUS = ? , `attempts` = `attempts` + ? , `lease_token` = ? , `lease_until` = TIMESTAMPADD ( MICROSECOND , ? , NOW (?) ) WHERE `id` = ?",
+      "calls": 5999,
+      "totalMs": 4263.947595,
+      "averageMs": 0.7107763952325387,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "SET SESSION TRANSACTION ISOLATION LEVEL REPEATABLE READ",
+      "calls": 30764,
+      "totalMs": 4030.840234,
+      "averageMs": 0.13102458178390325,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED",
+      "calls": 30763,
+      "totalMs": 3993.183731,
+      "averageMs": 0.12980475672073596,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "INSERT INTO `outbox_events` ( `message_id` ) VALUES (?)",
+      "calls": 6000,
+      "totalMs": 3497.486866,
+      "averageMs": 0.5829144776666667,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "UPDATE `mq_publication_attempts` SET STATUS = ? , `mq_message_id` = ? , `error_code` = ? , `finished_at` = NOW (?) WHERE `id` = ?",
+      "calls": 5999,
+      "totalMs": 3095.7573,
+      "averageMs": 0.5160455575929321,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "INSERT INTO `messages` ( `conversation_id` , `seq` , `sender_id` , `client_message_id` , `payload_hash` , `content` ) VALUES (...)",
+      "calls": 6000,
+      "totalMs": 2850.185955,
+      "averageMs": 0.47503099249999997,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT COUNT ( * ) > ? FROM `outbox_events` WHERE `id` = ? AND STATUS = ? AND `lease_token` = ? AND `lease_until` > NOW (?)",
+      "calls": 6000,
+      "totalMs": 2551.193313,
+      "averageMs": 0.4251988855,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "UPDATE `conversations` SET `last_seq` = ? WHERE `id` = ?",
+      "calls": 6000,
+      "totalMs": 2495.981685,
+      "averageMs": 0.41599694750000005,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "SELECT `last_seq` FROM `conversations` WHERE `id` = ? FOR UPDATE",
+      "calls": 6150,
+      "totalMs": 1792.141052,
+      "averageMs": 0.29140504910569104,
+      "rowsExamined": 6150
+    },
+    {
+      "statement": "SELECT COUNT ( * ) > ? FROM `conversation_members` `m` JOIN `conversations` `c` ON `c` . `id` = `m` . `conversation_id` WHERE `c` . `id` = ? AND `m` . `user_id` = ? AND `c` . `status` = ? AND `m` . `status` = ?",
+      "calls": 6150,
+      "totalMs": 1773.36178,
+      "averageMs": 0.2883515089430894,
+      "rowsExamined": 6150
+    },
+    {
+      "statement": "SELECT `m` . `id` , `m` . `conversation_id` , `m` . `seq` , `m` . `sender_id` , `u` . `username` AS `sender_username` , `u` . `nickname` AS `sender_nickname` , `m` . `client_message_id` , `m` . `payload_hash` , `m` . `content` , `m` . `created_at` FROM `messages` `m` JOIN `users` `u` ON `u` . `id` = `m` . `sender_id` WHERE `m` . `sender_id` = ? AND `m` . `client_message_id` = ?",
+      "calls": 6000,
+      "totalMs": 1690.401643,
+      "averageMs": 0.2817336071666667,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `user_id` FROM `login_sessions` WHERE `token_hash` = ? AND `revoked_at` IS NULL AND `expires_at` > NOW (?) FOR UPDATE",
+      "calls": 6000,
+      "totalMs": 1647.599579,
+      "averageMs": 0.2745999298333333,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "UPDATE `devices` SET `last_seen_at` = NOW (?) WHERE `id` = ( SELECT `device_id` FROM `login_sessions` WHERE `token_hash` = ? AND `revoked_at` IS NULL AND `expires_at` > NOW (?) ) AND `revoked_at` IS NULL AND `last_seen_at` < NOW (?) - INTERVAL ? SQL_TSI_SECOND",
+      "calls": 551,
+      "totalMs": 1537.476962,
+      "averageMs": 2.7903393139745916,
+      "rowsExamined": 1102
+    },
+    {
+      "statement": "SELECT `id` FROM `users` WHERE `username` = ?",
+      "calls": 6000,
+      "totalMs": 1333.469426,
+      "averageMs": 0.22224490433333335,
+      "rowsExamined": 6000
+    },
+    {
+      "statement": "SELECT STATUS , COUNT ( * ) AS `total` FROM `outbox_events` GROUP BY STATUS",
+      "calls": 14,
+      "totalMs": 1324.250312,
+      "averageMs": 94.58930799999999,
+      "rowsExamined": 6688740
+    },
+    {
+      "statement": "SELECT `LAST_INSERT_ID` ( )",
+      "calls": 6050,
+      "totalMs": 804.637458,
+      "averageMs": 0.13299792694214876,
+      "rowsExamined": 6050
+    },
+    {
+      "statement": "SELECT `browser_state_id` FROM `login_sessions` WHERE `token_hash` = ?",
+      "calls": 2532,
+      "totalMs": 412.596052,
+      "averageMs": 0.16295262717219589,
+      "rowsExamined": 2534
+    },
+    {
+      "statement": "SELECT `device_id` FROM `login_sessions` WHERE `token_hash` = ?",
+      "calls": 1767,
+      "totalMs": 280.165216,
+      "averageMs": 0.158554168647425,
+      "rowsExamined": 1766
+    },
+    {
+      "statement": "INSERT INTO `devices` ( `id` , `user_id` , `client_device_key` , NAME ) VALUES (...) ON DUPLICATE KEY UPDATE NAME = VALUES ( NAME ) , `revoked_at` = ? , `last_seen_at` = NOW (?)",
+      "calls": 500,
+      "totalMs": 197.644473,
+      "averageMs": 0.39528894600000003,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `id` , `username` , `password_hash` , `nickname` FROM `users` WHERE `username` = ?",
+      "calls": 500,
+      "totalMs": 152.546745,
+      "averageMs": 0.30509348999999997,
+      "rowsExamined": 498
+    },
+    {
+      "statement": "DELETE FROM `websocket_tickets` WHERE `token_hash` = ?",
+      "calls": 499,
+      "totalMs": 135.939858,
+      "averageMs": 0.2724245651302605,
+      "rowsExamined": 499
+    },
+    {
+      "statement": "INSERT INTO `login_sessions` ( `token_hash` , `user_id` , `expires_at` , `device_id` , `browser_state_id` ) VALUES ( ?, ... , `UUID` ( ) )",
+      "calls": 500,
+      "totalMs": 135.918058,
+      "averageMs": 0.271836116,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `user_id` , `session_hash` FROM `websocket_tickets` WHERE `token_hash` = ? AND `expires_at` > NOW (?) FOR UPDATE",
+      "calls": 499,
+      "totalMs": 129.898558,
+      "averageMs": 0.260317751503006,
+      "rowsExamined": 500
+    },
+    {
+      "statement": "INSERT INTO `websocket_tickets` ( `token_hash` , `user_id` , `session_hash` , `expires_at` ) VALUES (...)",
+      "calls": 500,
+      "totalMs": 123.855089,
+      "averageMs": 0.247710178,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `token_hash` FROM `login_sessions` WHERE `device_id` = ? AND `revoked_at` IS NULL FOR UPDATE",
+      "calls": 500,
+      "totalMs": 104.164255,
+      "averageMs": 0.20832851,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `id` FROM `devices` WHERE `user_id` = ? AND `client_device_key` = ?",
+      "calls": 500,
+      "totalMs": 97.370567,
+      "averageMs": 0.19474113399999998,
+      "rowsExamined": 500
+    },
+    {
+      "statement": "SELECT `username` FROM `users` WHERE `id` = ?",
+      "calls": 500,
+      "totalMs": 92.651011,
+      "averageMs": 0.18530202199999998,
+      "rowsExamined": 500
+    },
+    {
+      "statement": "UPDATE `login_sessions` SET `revoked_at` = NOW (?) WHERE `device_id` = ? AND `revoked_at` IS NULL",
+      "calls": 499,
+      "totalMs": 89.57605,
+      "averageMs": 0.17951112224448898,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `m` . `id` , `m` . `conversation_id` , `m` . `seq` , `m` . `sender_id` , `u` . `username` AS `sender_username` , `u` . `nickname` AS `sender_nickname` , `m` . `client_message_id` , `m` . `payload_hash` , `m` . `content` , `m` . `created_at` FROM `messages` `m` JOIN `users` `u` ON `u` . `id` = `m` . `sender_id` JOIN `conversation_members` `cm` ON `cm` . `conversation_id` = `m` . `conversation_id` AND `cm` . `user_id` = ? JOIN `conversations` `c` ON `c` . `id` = `m` . `conversation_id` WHERE `m` . `conversation_id` = ? AND `m` . `seq` > ? AND `m` . `seq` <= ? AND `c` . `status` = ? AND `cm` . `status` = ? AND `m` . `seq` >= `cm` . `joined_seq` ORDER BY `m` . `seq` ASC LIMIT ?",
+      "calls": 150,
+      "totalMs": 68.82041,
+      "averageMs": 0.4588027333333333,
+      "rowsExamined": 12200
+    },
+    {
+      "statement": "INSERT INTO `conversation_members` ( `conversation_id` , `user_id` , ROLE , `joined_seq` ) VALUES (...) ON DUPLICATE KEY UPDATE ROLE = VALUES ( ROLE ) , STATUS = ? , `joined_seq` = VALUES ( `joined_seq` ) , `joined_at` = NOW (?) , `membership_version` = `membership_version` + ?",
+      "calls": 200,
+      "totalMs": 37.456811,
+      "averageMs": 0.187284055,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT COUNT ( * ) > ? FROM `friendships` WHERE `user_id` = ? AND `friend_id` = ?",
+      "calls": 300,
+      "totalMs": 34.858425,
+      "averageMs": 0.11619474999999999,
+      "rowsExamined": 300
+    },
+    {
+      "statement": "SELECT `c` . `id` , `c` . `last_seq` , COALESCE ( `other` . `id` , ? ) AS `partner_id` , COALESCE ( `other` . `username` , ? ) AS `partner_username` , COALESCE ( `other` . `nickname` , `c` . `group_name` ) AS `partner_nickname` , `c` . `type` , COALESCE ( `c` . `group_name` , `other` . `nickname` ) AS `title` , `c` . `owner_id` , `me` . `membership_version` , `me` . `joined_seq` FROM `conversations` `c` JOIN `conversation_members` `me` ON `me` . `conversation_id` = `c` . `id` AND `me` . `user_id` = ? LEFT JOIN `conversation_members` `them` ON `c` . `type` = ? AND `them` . `conversation_id` = `c` . `id` AND `them` . `user_id` != ? LEFT JOIN `users` `other` ON `other` . `id` = `them` . `user_id` WHERE `c` . `status` = ? AND `me` . `status` = ? ORDER BY `c` . `id`",
+      "calls": 50,
+      "totalMs": 25.69867,
+      "averageMs": 0.5139734,
+      "rowsExamined": 38350
+    },
+    {
+      "statement": "INSERT INTO `conversations` ( TYPE , `group_name` , `owner_id` , `client_create_id` , `create_payload_hash` ) VALUES (...)",
+      "calls": 50,
+      "totalMs": 22.80136,
+      "averageMs": 0.45602719999999997,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `membership_version` , `joined_seq` FROM `conversation_members` WHERE `conversation_id` = ? AND `user_id` = ? AND STATUS = ?",
+      "calls": 150,
+      "totalMs": 17.585886,
+      "averageMs": 0.11723924,
+      "rowsExamined": 150
+    },
+    {
+      "statement": "UPDATE `conversations` SET STATUS = ? WHERE `id` = ?",
+      "calls": 50,
+      "totalMs": 12.330409,
+      "averageMs": 0.24660817999999998,
+      "rowsExamined": 50
+    },
+    {
+      "statement": "SELECT `id` , `group_name` , `owner_id` , STATUS , `last_seq` , `create_payload_hash` FROM `conversations` WHERE `id` = ? AND TYPE = ? FOR UPDATE",
+      "calls": 50,
+      "totalMs": 8.608569,
+      "averageMs": 0.17217137999999998,
+      "rowsExamined": 50
+    },
+    {
+      "statement": "SELECT `id` , `group_name` , `owner_id` , STATUS , `last_seq` , `create_payload_hash` FROM `conversations` WHERE `owner_id` = ? AND `client_create_id` = ?",
+      "calls": 50,
+      "totalMs": 7.590914,
+      "averageMs": 0.15181828,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `id` , `username` , `nickname` FROM `users` WHERE `id` = ? FOR UPDATE",
+      "calls": 50,
+      "totalMs": 7.494989,
+      "averageMs": 0.14989978,
+      "rowsExamined": 50
+    },
+    {
+      "statement": "SELECT ?",
+      "calls": 36,
+      "totalMs": 6.098398,
+      "averageMs": 0.16939994444444445,
+      "rowsExamined": 36
+    },
+    {
+      "statement": "SELECT @@`version_comment` LIMIT ?",
+      "calls": 39,
+      "totalMs": 5.546238,
+      "averageMs": 0.14221123076923076,
+      "rowsExamined": 39
+    },
+    {
+      "statement": "SELECT `JSON_OBJECT` ( ? , `EVENT_NAME` , ? , `COUNT_WRITE` , ? , `SUM_TIMER_WRITE` , ? , `COUNT_MISC` , ? , `SUM_TIMER_MISC` , ? , `SUM_NUMBER_OF_BYTES_WRITE` ) FROM `performance_schema` . `file_summary_by_event_name` WHERE `EVENT_NAME` LIKE ? OR `EVENT_NAME` LIKE ?",
+      "calls": 1,
+      "totalMs": 5.017596,
+      "averageMs": 5.017596,
+      "rowsExamined": 51
+    },
+    {
+      "statement": "SELECT COALESCE ( TIMESTAMPDIFF ( SQL_TSI_SECOND , MIN ( `created_at` ) , NOW ) , ? ) FROM `outbox_events` WHERE STATUS IN (...)",
+      "calls": 14,
+      "totalMs": 4.463024,
+      "averageMs": 0.31878742857142855,
+      "rowsExamined": 51
+    },
+    {
+      "statement": "SELECT `JSON_OBJECT` ( ? , `DIGEST` , ? , `DIGEST_TEXT` , ? , `COUNT_STAR` , ? , `SUM_TIMER_WAIT` , ? , `SUM_ROWS_EXAMINED` , ? , `SUM_ROWS_AFFECTED` ) FROM `performance_schema` . `events_statements_summary_by_digest` WHERE SCHEMA_NAME = ? AND `DIGEST` IS NOT NULL",
+      "calls": 1,
+      "totalMs": 0.979166,
+      "averageMs": 0.979166,
+      "rowsExamined": 117
+    },
+    {
+      "statement": "DELETE FROM `login_sessions` WHERE `expires_at` <= NOW (?)",
+      "calls": 4,
+      "totalMs": 0.91744,
+      "averageMs": 0.22936,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "DELETE FROM `websocket_tickets` WHERE `expires_at` <= NOW (?)",
+      "calls": 4,
+      "totalMs": 0.686698,
+      "averageMs": 0.1716745,
+      "rowsExamined": 0
+    },
+    {
+      "statement": "SELECT `u` . `id` , `u` . `username` , `u` . `nickname` FROM `friendships` `f` JOIN `users` `u` ON `u` . `id` = `f` . `friend_id` WHERE `f` . `user_id` = ? ORDER BY `u` . `username`",
+      "calls": 3,
+      "totalMs": 0.595535,
+      "averageMs": 0.19851166666666667,
+      "rowsExamined": 27
+    },
+    {
+      "statement": "SELECT `JSON_OBJECT` ( ? , @@GLOBAL . `innodb_flush_log_at_trx_commit` , ? , @@GLOBAL . `sync_binlog` )",
+      "calls": 1,
+      "totalMs": 0.158738,
+      "averageMs": 0.158738,
+      "rowsExamined": 1
+    }
+  ],
+  "resources": [
+    {
+      "at": "2026-12-05T15:16:04.443Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "62.83%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.11%",
+          "MemUsage": "331.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "25.6MB / 10.9MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "60.80%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.15%",
+          "MemUsage": "338.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "25.6MB / 10.9MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "202MB / 24.1GB",
+          "CPUPerc": "21.29%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "904.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 45.8MB",
+          "CPUPerc": "7.66%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.30%",
+          "MemUsage": "362.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "437kB / 147kB",
+          "PIDs": "225"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:09.614Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "49.52%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.12%",
+          "MemUsage": "333.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "26.5MB / 11.5MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "39.12%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.15%",
+          "MemUsage": "339.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "26.3MB / 11.3MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "202MB / 24.1GB",
+          "CPUPerc": "19.92%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "903.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 45.9MB",
+          "CPUPerc": "7.83%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "3.35%",
+          "MemUsage": "526.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "445kB / 152kB",
+          "PIDs": "270"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:14.396Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "43.59%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.12%",
+          "MemUsage": "334.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "27.5MB / 12.2MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "56.54%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.18%",
+          "MemUsage": "343.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "27.4MB / 12.1MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "202MB / 24.1GB",
+          "CPUPerc": "19.85%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "903.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46MB",
+          "CPUPerc": "6.55%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "461kB / 158kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:19.644Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "75.41%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.14%",
+          "MemUsage": "336.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "28.3MB / 12.8MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "65.00%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.19%",
+          "MemUsage": "345.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "28.5MB / 12.9MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "202MB / 24.1GB",
+          "CPUPerc": "21.63%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "904.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "113"
+        },
+        {
+          "BlockIO": "53.2kB / 46.2MB",
+          "CPUPerc": "10.83%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "470kB / 159kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:24.735Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "334.39%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.15%",
+          "MemUsage": "338.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "30.1MB / 14.6MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "346.01%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.23%",
+          "MemUsage": "351.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "30.1MB / 14.7MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "202MB / 24.1GB",
+          "CPUPerc": "56.75%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "903.2MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.2MB",
+          "CPUPerc": "12.77%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "479kB / 160kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:29.686Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "331.82%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.16%",
+          "MemUsage": "340.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "31.5MB / 16.5MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "361.32%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.27%",
+          "MemUsage": "357.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "32MB / 17.3MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "63.50%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.75%",
+          "MemUsage": "905MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.3MB",
+          "CPUPerc": "12.04%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "486kB / 162kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:34.773Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "335.29%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.18%",
+          "MemUsage": "343.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "34MB / 20.3MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "327.23%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.29%",
+          "MemUsage": "360.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "34.1MB / 20.4MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "72.52%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "904MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.4MB",
+          "CPUPerc": "12.61%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "500kB / 167kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:39.735Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "347.04%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.20%",
+          "MemUsage": "346.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "36.3MB / 24.1MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "358.53%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.33%",
+          "MemUsage": "366.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "36.3MB / 24.2MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "69.28%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.74%",
+          "MemUsage": "904.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.5MB",
+          "CPUPerc": "11.76%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "508kB / 172kB",
+          "PIDs": "226"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:44.876Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "340.05%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.21%",
+          "MemUsage": "347.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "38.9MB / 28.8MB",
+          "PIDs": "96"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "340.78%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.34%",
+          "MemUsage": "368.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "39MB / 28.9MB",
+          "PIDs": "97"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "68.96%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.75%",
+          "MemUsage": "905MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.6MB",
+          "CPUPerc": "12.87%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.32%",
+          "MemUsage": "365.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "520kB / 174kB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:49.759Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "341.59%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.28%",
+          "MemUsage": "359.2MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "43.5MB / 34.1MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "357.21%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.41%",
+          "MemUsage": "380MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "45.1MB / 36.5MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "298.01%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "907.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.7MB",
+          "CPUPerc": "86.11%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.36%",
+          "MemUsage": "371.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "916kB / 552kB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:54.926Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "293.05%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.26%",
+          "MemUsage": "356.2MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "50.4MB / 41.7MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "343.69%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.43%",
+          "MemUsage": "382.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "52.6MB / 45.7MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.2GB",
+          "CPUPerc": "321.43%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "906.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.8MB",
+          "CPUPerc": "131.88%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.47%",
+          "MemUsage": "389.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "1.46MB / 1.08MB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:16:59.769Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "274.92%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.29%",
+          "MemUsage": "360.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "57.8MB / 49.6MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "280.01%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.43%",
+          "MemUsage": "383MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "59.8MB / 54.2MB",
+          "PIDs": "109"
+        },
+        {
+          "BlockIO": "203MB / 24.3GB",
+          "CPUPerc": "288.76%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "907.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.7GB / 38.8GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.8MB",
+          "CPUPerc": "72.90%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.47%",
+          "MemUsage": "389.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "1.86MB / 1.46MB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:05.003Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "247.48%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.28%",
+          "MemUsage": "359.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "66.5MB / 59.2MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "309.97%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.44%",
+          "MemUsage": "384.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "65.7MB / 61.4MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.3GB",
+          "CPUPerc": "312.74%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "907.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 46.9MB",
+          "CPUPerc": "79.57%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.48%",
+          "MemUsage": "390.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "2.52MB / 2.1MB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:09.806Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "199.91%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.29%",
+          "MemUsage": "360.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "73.7MB / 66.7MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "204.53%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.42%",
+          "MemUsage": "381.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "74.7MB / 72MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.4GB",
+          "CPUPerc": "306.96%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "908.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 47MB",
+          "CPUPerc": "61.97%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.49%",
+          "MemUsage": "392.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "2.93MB / 2.5MB",
+          "PIDs": "227"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:15.050Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "216.08%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.29%",
+          "MemUsage": "360.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "81.3MB / 75MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "231.81%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.42%",
+          "MemUsage": "381.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "82.4MB / 81.3MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.4GB",
+          "CPUPerc": "316.38%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "908MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 47MB",
+          "CPUPerc": "94.82%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.50%",
+          "MemUsage": "393.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "3.46MB / 3MB",
+          "PIDs": "232"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:19.818Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "189.74%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.30%",
+          "MemUsage": "362.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "88MB / 82.1MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "190.71%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.42%",
+          "MemUsage": "381.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "89.4MB / 89.6MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.4GB",
+          "CPUPerc": "308.85%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "907.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 55.1MB",
+          "CPUPerc": "114.15%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "3.55%",
+          "MemUsage": "558.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "3.98MB / 3.51MB",
+          "PIDs": "270"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:25.009Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "165.30%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.30%",
+          "MemUsage": "363MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "95.8MB / 90.5MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "177.63%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.43%",
+          "MemUsage": "382.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "97.4MB / 99.1MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "203MB / 24.5GB",
+          "CPUPerc": "267.14%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "908.7MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 55.2MB",
+          "CPUPerc": "56.35%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.49%",
+          "MemUsage": "391.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "4.52MB / 4.02MB",
+          "PIDs": "228"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:29.810Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "173.58%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.31%",
+          "MemUsage": "363.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "101MB / 96.3MB",
+          "PIDs": "109"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "175.38%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.43%",
+          "MemUsage": "383.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "105MB / 108MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "204MB / 24.5GB",
+          "CPUPerc": "254.90%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "908.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 55.3MB",
+          "CPUPerc": "46.26%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.54%",
+          "MemUsage": "399.2MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "5.17MB / 4.64MB",
+          "PIDs": "228"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:34.973Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "187.94%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.31%",
+          "MemUsage": "363.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "111MB / 106MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "202.62%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.44%",
+          "MemUsage": "383.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "113MB / 117MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "204MB / 24.6GB",
+          "CPUPerc": "295.62%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "907.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 38.9GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 59.7MB",
+          "CPUPerc": "52.05%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.54%",
+          "MemUsage": "400.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "5.71MB / 5.17MB",
+          "PIDs": "228"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:39.835Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "156.83%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.31%",
+          "MemUsage": "364.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "118MB / 114MB",
+          "PIDs": "109"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "205.66%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.44%",
+          "MemUsage": "383.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "121MB / 126MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "204MB / 24.6GB",
+          "CPUPerc": "243.06%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "908.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.8GB / 39GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 59.7MB",
+          "CPUPerc": "54.20%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.53%",
+          "MemUsage": "399.1MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "6.13MB / 5.57MB",
+          "PIDs": "228"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:44.990Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "188.22%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.31%",
+          "MemUsage": "364.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "124MB / 120MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "226.75%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.44%",
+          "MemUsage": "383.5MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "129MB / 135MB",
+          "PIDs": "110"
+        },
+        {
+          "BlockIO": "204MB / 24.6GB",
+          "CPUPerc": "289.46%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.77%",
+          "MemUsage": "909.4MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.9GB / 39GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 59.8MB",
+          "CPUPerc": "114.62%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.55%",
+          "MemUsage": "402.3MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "6.79MB / 6.2MB",
+          "PIDs": "228"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T15:17:49.787Z",
+      "containers": [
+        {
+          "BlockIO": "258kB / 0B",
+          "CPUPerc": "13.91%",
+          "Container": "chujian-chat-complete-gateway-a-1",
+          "ID": "34481cc7f239",
+          "MemPerc": "2.34%",
+          "MemUsage": "367.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-a-1",
+          "NetIO": "128MB / 124MB",
+          "PIDs": "109"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "103.86%",
+          "Container": "chujian-chat-complete-gateway-b-1",
+          "ID": "f16f9202b064",
+          "MemPerc": "2.45%",
+          "MemUsage": "385.8MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-gateway-b-1",
+          "NetIO": "133MB / 140MB",
+          "PIDs": "125"
+        },
+        {
+          "BlockIO": "204MB / 24.7GB",
+          "CPUPerc": "52.42%",
+          "Container": "chujian-chat-complete-mysql-1",
+          "ID": "3d986f3ae232",
+          "MemPerc": "5.76%",
+          "MemUsage": "907.6MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-mysql-1",
+          "NetIO": "19.9GB / 39GB",
+          "PIDs": "107"
+        },
+        {
+          "BlockIO": "53.2kB / 59.9MB",
+          "CPUPerc": "8.27%",
+          "Container": "chujian-chat-complete-broker-1",
+          "ID": "a5123c2f20d3",
+          "MemPerc": "2.55%",
+          "MemUsage": "400.9MiB / 15.38GiB",
+          "Name": "chujian-chat-complete-broker-1",
+          "NetIO": "6.9MB / 6.31MB",
+          "PIDs": "228"
+        }
+      ]
+    }
+  ],
+  "durability": {
+    "syncBinlog": 1,
+    "innodbFlushLogAtTrxCommit": 1
+  },
+  "storageDelta": [
+    {
+      "event": "wait/io/file/sql/binlog",
+      "writes": 8260,
+      "writeMs": 704.130379215,
+      "miscCalls": 5443,
+      "miscMs": 66403.7553018,
+      "writtenBytes": 25251485
+    },
+    {
+      "event": "wait/io/file/sql/binlog_cache",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/sql/binlog_index",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/sql/binlog_index_cache",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_dblwr_file",
+      "writes": 185,
+      "writeMs": 369.692234515,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 207372288
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_tablespace_open_file",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_data_file",
+      "writes": 12663,
+      "writeMs": 139.94090876,
+      "miscCalls": 830,
+      "miscMs": 3796.390000105,
+      "writtenBytes": 211599360
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_log_file",
+      "writes": 70322,
+      "writeMs": 3157.113904015,
+      "miscCalls": 13249,
+      "miscMs": 70053.31311987,
+      "writtenBytes": 79580160
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_temp_file",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_arch_file",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/innodb/innodb_clone_file",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    },
+    {
+      "event": "wait/io/file/innodb/meb::redo_log_archive_file",
+      "writes": 0,
+      "writeMs": 0,
+      "miscCalls": 0,
+      "miscMs": 0,
+      "writtenBytes": 0
+    }
+  ],
+  "scope": "Same-host 500 connections, 50 senders, five receivers, 100 aggregate messages/s. SQL timestamps use one database clock; insert-to-audit intervals include transaction work and are not exact commit or device timestamps. SQL digests cover connection setup and sync too. Other Docker workloads are retained."
+}

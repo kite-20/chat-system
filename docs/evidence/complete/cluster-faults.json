@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": [
+    "killed gateway recovers with a new process ID; offline message sync succeeds; stale process notification is rejected",
+    "Redis outage rejects new sends without saving; recovery rebuilds subscriptions and original-ID retry works",
+    "MQ outage preserves committed message; exhausted outbox event replays and reaches the other gateway after recovery"
+  ],
+  "recoveries": [
+    {
+      "dependency": "gateway-b",
+      "recoveryMs": 12275.523,
+      "measurement": "SIGKILL request through restart, reconnect and SQL sequence recovery",
+      "recoveredMessages": 1
+    },
+    {
+      "dependency": "redis",
+      "recoveryMs": 14271.738199999998,
+      "measurement": "Redis restart request through fresh subscriptions and real-time original-ID retry receipt",
+      "rejectedBeforeRecovery": true
+    },
+    {
+      "dependency": "rocketmq",
+      "recoveryMs": 20573.546199999997,
+      "measurement": "Broker restart request through manual FAILED replay, PUBLISHED and receiver real-time frame",
+      "manualReplayRequired": true,
+      "replayCount": 1
+    }
+  ],
+  "checkedAt": "2026-12-05T15:12:41.654Z"
+}

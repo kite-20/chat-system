@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "sourceDirectory": "fresh source snapshot",
+  "project": "chat-clean-1796483625541",
+  "copiedFiles": 386,
+  "retainedExistingDemoData": true,
+  "scope": "Fresh source directory and new Compose volumes on the same Windows Docker Desktop host; Linux container compilation; Docker image/build caches may be reused. Not native Linux/macOS host validation.",
+  "checks": [
+    "No existing project data volumes",
+    "No copied dependencies, application binaries or local credentials",
+    "Source container build and all services healthy on separate ports",
+    "All seven actual dual-gateway scenarios, including per-connection reply routing, passed on new database",
+    "Built frontend served through isolated Nginx entry"
+  ],
+  "finishedAt": "2026-12-05T15:15:32.779Z"
+}

@@ -1,0 +1,14 @@
+.git
+**/.idea
+**/node_modules
+**/target
+**/test-results
+**/*.log
+**/*.env
+**/.env*
+docs
+loadtest
+.tools/*
+!.tools/stack-artifacts/
+.tools/stack-artifacts/*
+!.tools/stack-artifacts/backend.jar

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Protocol-injected RATE_LIMITED preserves content; retry sends the original ID and receives a real saved response",
+    "Saved message and authenticated session survive reload through the two-gateway Nginx entry",
+    "390px mobile layout has no horizontal overflow and the composer remains usable"
+  ],
+  "pageErrors": [],
+  "checkedAt": "2026-12-05T15:11:34.077Z"
+}

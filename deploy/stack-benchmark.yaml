@@ -1,0 +1,5 @@
+# Temporary measurement overlay. Resource limits and persistent volumes stay in stack-compose.yaml.
+services:
+  backend:
+    environment:
+      APP_DELIVERY_METRICS_ENABLED: 'true'

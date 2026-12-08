@@ -1,0 +1,202 @@
+﻿[
+    {
+        "path":  ".dockerignore",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/pom.xml",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/DemoAccountInitializer.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/auth/UserMapper.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatDtos.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatException.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatMapper.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatService.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatSocketAuthorization.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/ChatSocketController.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/chat/UserSendLimiter.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/health/MetricsController.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/mq/RocketMqTransport.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/LocalMessageDelivery.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxMapper.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxPublisher.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxQueue.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/outbox/OutboxWorker.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/ConnectionRegistry.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/CrossGatewayRelay.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/main/java/com/example/chat/routes/SharedRedisClient.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/main/resources/application.properties",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/main/resources/routes/token-bucket.lua",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/ChatIntegrationTest.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/ChatSocketRecipientTest.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/chat/UserSendLimiterTest.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/outbox/OutboxDispatchCapacityTest.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/outbox/OutboxIntegrationTest.java",
+        "change":  "modified"
+    },
+    {
+        "path":  "backend/src/test/java/com/example/chat/routes/CrossGatewayRelayTest.java",
+        "change":  "added"
+    },
+    {
+        "path":  "backend/src/test/resources/application.properties",
+        "change":  "modified"
+    },
+    {
+        "path":  "deploy/cluster/broker.conf",
+        "change":  "added"
+    },
+    {
+        "path":  "deploy/cluster/frontend.Dockerfile",
+        "change":  "added"
+    },
+    {
+        "path":  "deploy/cluster/nginx.conf",
+        "change":  "added"
+    },
+    {
+        "path":  "deploy/cluster-compose.yaml",
+        "change":  "added"
+    },
+    {
+        "path":  "frontend/package.json",
+        "change":  "modified"
+    },
+    {
+        "path":  "frontend/src/api/chat.ts",
+        "change":  "modified"
+    },
+    {
+        "path":  "frontend/src/views/ChatView.vue",
+        "change":  "modified"
+    },
+    {
+        "path":  "frontend/tests/cluster.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "frontend/tests/cluster-client.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "frontend/tests/cluster-faults.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "frontend/tests/cluster-load.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "frontend/tests/cluster-ui.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "README.md",
+        "change":  "modified"
+    },
+    {
+        "path":  "README-history.md",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/cluster-env.ps1",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/cluster-outbox.mjs",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/package-source.ps1",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/start-cluster.ps1",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/stop-cluster.ps1",
+        "change":  "added"
+    },
+    {
+        "path":  "scripts/verify-complete.ps1",
+        "change":  "added"
+    }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Operations credential without a login is rejected",
+    "Ordinary authenticated user and wrong operations credential are rejected",
+    "Login plus operations credential reads counters without credential disclosure",
+    "Revoked login cannot read metrics even with operations credential"
+  ],
+  "checkedAt": "2026-12-05T15:10:50.898Z"
+}
